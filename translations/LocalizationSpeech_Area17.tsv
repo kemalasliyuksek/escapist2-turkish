@@ -1,0 +1,325 @@
+row	id	en_sha	tr
+3	&Text.Inmates.Gym	47a7bdd758be	*Ikınır*
+4	&Text.Guards.RollCallStart	16754953ea11	Dikkat!
+5	&Text.Inmates.FoodHall	098ea15db842	Üç midem de bundan nefret ediyor
+6	&Text.Inmates.GuardBanter	8677c01034c0	Bütün deneklerin numarası var
+7	&Text.Guards.RollCallStart	e6266fc115e9	Pekâlâ o zaman…
+8	&Text.Inmates.Showers	c103b05aaf19	Görünüşe göre iki hidrojen atomu ve bir oksijen atomu
+9	&Text.Inmates.JobChat	0f77db49c845	Aşırı kalifiye olmak dedikleri bu işte!
+10	&Text.Visitor.Greet	8077f7630ce0	Kayıt başlıyor…
+11	&Text.Inmates.FoodHall	a681c1cfb7e5	Gözlerini kapatmak işe yarıyor
+12	&Text.Inmates.AttackedRunsAway	565edc4dff03	Işınla beni!
+13	&Text.Guards.RollCallStart	58159cc0012e	Başlayalım!
+14	&Text.Inmates.GuardBanter	c9bd53240c5e	Onları rehine olarak düşün
+15	&Text.Visitor.Banter	978ed4f9a9b1	Gerçek misin sen?
+16	&Text.Visitor.Banter	ad1d9b67cf7f	Bekâr mısın?
+17	&Text.Visitor.Banter	20ecfdb20bde	Lütfen kendi gezegenine dön
+18	&Text.Guards.RollCallMain	1331e208b817	Lütfen köpeklerle iletişim kurmaya çalışmayı bırak
+19	&Text.Inmates.Showers	9522d8a09ff7	Lütfen beni rahat bırak
+20	&Text.Inmates.AttackedRunsAway	e96ef223411c	Lütfen hayır…
+21	&Text.Inmates.FoodHall	339e5db56e61	Bunun üstünde bir şey büyüyor
+22	&Text.NPC.MedicCarrying	4f3b5709c635	Bunun için yardım gerekebilir
+23	&Text.Inmates.FoodHall	3922ae42ff3d	Buraya bunun için mi geldik?
+24	&Text.Guards.FoodHall	6342e2993d7f	Onunla oynamayı kes
+25	&Text.NPC.Medic	f93f07263d5e	Bugün hâlâ pişmanım
+26	&Text.Inmates.Gym	dba97b489bb3	Bunun beyne hiçbir faydası yok
+27	&Text.Inmates.FoodHall	9d97a1fdf47a	Bunun yeri çöp bacası
+28	&Text.Guards.Showers	570852b89b71	Buna su deniyor
+29	&Text.Inmates.Banter	8acc4d31540b	Omicron Persei 8'deki o seferden beri geçirdiğim en kötü tatil bu
+30	&Text.Inmates.Showers	6b73eef6693b	Bu tuhaf bir gelenek
+31	&Text.Visitor.Leave	a137871f29cd	Bugünlük bu kadar yeter
+32	&Text.Inmates.Gym	206a43e5438c	Gereksiz bir faaliyet bu
+33	&Text.Inmates.Gym	7d71b10a9a93	Buna hiç gerek yok
+34	&Text.Visitor.Leave	857f55cb64be	Bunu bloguma yazacağım
+35	&Text.Inmates.Banter	695c77940443	Ana Gemi "n'aber?" diyor
+36	&Text.Visitor.Greet	6e7b4aa50ca3	Uzay gemisi yine tuhaf sesler çıkarıyor
+37	&Text.Inmates.Banter	d76ce70d47b4	Gemiyi tamir edebileceğimize eminim
+38	&Text.Inmates.FoodHall	f2b9ea357822	Hepsinin tadı berbat
+39	&Text.NPC.MedicCarrying	cf56085e041e	Bu ilginç olacak…
+40	&Text.Inmates.AttackedRunsAway	9619626022ec	Acıdı!
+41	&Text.NPC.Medic	43817838d04a	Yakın temas dedikleri buydu işte
+42	&Text.Guards.Showers	913cc5317b63	Bütün sıcak suyu biz kullandık
+43	&Text.Guards.Gym	011037dd779e	Bu viral olurdu
+44	&Text.Inmates.FoodHall	6e42100b6bf2	Bununla yaşayamayız…
+45	&Text.Inmates.Banter	180f2340b79e	Geminin otopilotu sıkılmış olmalı
+46	&Text.NPC.Medic	5a3a3135d04c	O bunu hak etti…
+47	&Text.Guards.RollCallMain	c7dcfc5fb561	Bu gezegen düşmanca
+48	&Text.Inmates.Banter	93e744fe8efc	Yerçekimi farkı midemi bulandırıyor
+49	&Text.Inmates.Banter	8d2f0ef19bf9	Bu gezegenin atmosferi bozuk
+50	&Text.Guards.RollCallMain	f977e442587f	Dışarıdaki atmosfer zehirli
+51	&Text.NPC.Medic	230e2fe2545f	Otopsi viral oldu
+52	&Text.Inmates.FoodHall	5258e0d87738	Dünya mutfağı yetersiz
+53	&Text.Inmates.Showers	2e59faecfb9e	Buna bayılıyorlar
+54	&Text.Inmates.Banter	04170e0b2767	Daha ışık hızına bile ulaşamamışlar!
+55	&Text.Inmates.Banter	15a989ed4fe9	Köpekler bana kaçış konusunda harika ipuçları verdi
+56	&Text.Inmates.GuardBanter	066615de646d	Halk neye inanacağını asla bilemeyecek…
+57	&Text.Inmates.Banter	21cd250f86ae	Bu gezegendeki bilimkurgu filmleri hatalarla dolu
+58	&Text.Visitor.Banter	7eb4d16d30e4	O sonda hâlâ rüyalarıma giriyor…
+59	&Text.Inmates.Banter	d6cc9ab1b637	Sadece teknolojimizi çalmak istiyorlar
+60	&Text.Inmates.JobChat	5e707e355d42	Bu maaş Rigel Kredisi'ne çevrilince acınası kalıyor
+61	&Text.Inmates.Banter	887fefa5d2de	Bu Dünya günleri beni gerçekten yıpratıyor
+62	&Text.NPC.MedicCarrying	73c4223fefe6	Bunlar göründüklerinden ağır!
+63	&Text.Guards.FoodHall	9f41f30f970b	Bu şeyler her şeyi yer
+64	&Text.Inmates.AttackedRunsAway	6a16e3542201	Bu gezegen çok şiddet dolu
+65	&Text.Inmates.Banter	1e8807bd3d89	Bu gezegen tuhaf kokuyor
+66	&Text.Guards.RollCallMain	0758b2c091ab	Yanlış gezegene çakıldın!
+67	&Text.Guards.Showers	e349bad9ba57	Temizsin ama hâlâ çirkinsin!
+68	&Text.Visitor.Greet	15ddf333274c	Bana güvenebilirsin
+69	&Text.Visitor.Greet	356395982cc4	Sırlarını bizimle paylaşabilirsin
+70	&Text.Visitor.Leave	a0ca828ff3bb	Çok inandırıcı anlatıyorsun
+71	&Text.Visitor.Leave	fe5f8da35e71	Atıp tutuyorsun…
+72	&Text.Guards.Gym	a538eff90f71	Oraya varacaksın
+73	&Text.Visitor.Greet	0031d560cd4e	Tuhaf görünüşlü birisin, değil mi?
+74	&Text.Guards.Gym	eaafcc0ae29e	Onu kaldırman gerekiyor
+75	&Text.Visitor.Banter	7b45ab5e74b8	Müdürün peruğunu kimin kaçırdığını biliyor olmazsın, değil mi?
+76	&Text.Guards.RollCallStart	4081f2c9ab06	Dünya gezegeninde bir gün daha!
+77	&Text.Inmates.FoodHall	9145be1860b6	Kaçmak için bir sebep daha
+78	&Text.Guards.RollCallMain	bbd75eed69f5	Siz şanslı azınlıktan biri yakında deneye tabi tutulabilir
+79	&Text.Guards.FoodHall	a97317ff29d0	Biri Müdür'ün cüzdanını yemiş
+80	&Text.Inmates.GuardBanter	05b3f81b6a51	Bir gün onların gezegenini ziyaret etmek isterim
+81	&Text.Inmates.GuardBanter	244430d8461f	Kaçır beni de gör bak ne oluyor
+82	&Text.Guards.RollCallMain	ac5ecc9aa192	Kaçırmak kesinlikle yasaktır
+83	&Text.Guards.RollCallStart	be0fb4eec90a	Dünya'dan Mars'a!
+84	&Text.Inmates.Showers	0103ad02481b	Bundan Ana Gemi'ye bahsetme
+85	&Text.Inmates.GuardBanter	d198bdd75b1a	Her şey dezenformasyonla ilgili
+86	&Text.Inmates.Gym	0891f710b661	Durdurun şunu…
+87	&Text.Inmates.GuardBanter	17974c356f85	Ele veren bayraktaki rüzgârdı
+88	&Text.Guards.FoodHall	217a77ef6674	Büyüleyici!
+89	&Text.NPC.MedicCarrying	68725adb1dfd	Dayan dostum
+90	&Text.Inmates.AttackedRunsAway	1a0c3873380e	Kötü kalpli…
+91	&Text.Guards.Showers	bf8ef729348e	Bu senin bir parçan mı?
+92	&Text.Guards.RollCallMain	f34c7c21a1e9	Satış konuşmalarını bırak!
+93	&Text.Guards.FoodHall	13263503ecb0	Onlara 'köpek yumurtası' servis et, bakalım fark edecekler mi…
+94	&Text.Inmates.Showers	3a0f013e21ab	Biraz boşluk ver bana
+95	&Text.Guards.Showers	3190dccc27ed	Sizin gezegeninizde su yok mu?
+96	&Text.Inmates.FoodHall	f3229aad9419	O bisküvilerden kaldı mı?
+97	&Text.NPC.MedicCarrying	87bf187cc515	Seni tuttum!
+98	&Text.Inmates.AttackedRunsAway	7dcb79bc74f9	Ben buna kaydolmadım!
+99	&Text.Guards.Showers	c501345c42a5	Onlarda yok mu?
+100	&Text.Inmates.FoodHall	2f06b0cf35bb	Gemi enkazında hiç artık kalmadı mı?
+101	&Text.Visitor.Banter	49e84e3ef0f6	Piramitleri siz mi yaptınız yoksa yapmadınız mı?
+102	&Text.Guards.RollCallStart	9b2e2c157cab	Merhaba varlıklar!
+103	&Text.Inmates.AttackedRunsAway	6f446c681121	Dur!
+104	&Text.Guards.Showers	c22623e20a3f	Bir yeri atlamışsın
+105	&Text.Inmates.Banter	45994b6c2f67	Ana Gemi'yle temas kurdun mu?
+106	&Text.Visitor.Banter	d2e8685cddf1	Ninemi sen mi kaçırdın? Sende kalsın…
+107	&Text.Inmates.Banter	4c7d7264e605	Köpeklerle az önce harika bir sohbet ettim
+108	&Text.Inmates.JobChat	a70ee2d559ef	Vakit geçsin de ne olursa
+109	Text.Escape.Outfit.TooManyPlayers	b2b9a1815679	Buradan ancak tek başıma gizlice çıkabilirim..
+110	&Text.Inmates.JobChat	950e7d45fdf8	Yeteneklerim bunun için harcanıyor
+111	&Text.Inmates.Showers	37c52e1e95b3	Al, bunu ilet
+112	&Text.Inmates.AttackedRunsAway	cd9b8e680471	İmdat!
+113	&Text.Inmates.Banter	04fd35401eda	Umarım ben yokken evcil Snozzwozzler'ımı besleyen biri vardır
+114	&Text.Guards.FoodHall	f95d2a4d02fa	Düşüncelerimi okumaya çalışmayı bırak!
+115	&Text.Guards.RollCallMain	93e622312976	Bize galaksiler arası hizmet abonelikleri satmaya çalışmayı bırakın
+116	&Text.Inmates.JobChat	ad5eb62b8002	Ben satışta çalışıyordum, bu iş bana göre değil
+117	&Text.Inmates.Gym	2b66bf09bd25	Bu bitince sevineceğim
+118	&Text.Visitor.Greet	7b6b8440f7e8	Merak ediyorum…
+119	&Text.Inmates.GuardBanter	3641790364c1	Ucubelerle çevriliyim!
+120	&Text.NPC.MedicCarrying	e2540013904c	Elimden geleni yapacağım
+121	&Text.Inmates.Banter	76caa19b0992	Bizi buradan çıkarırsan sana 25 şmekıl veririm!
+122	&Text.Inmates.Banter	ffce81158620	Bence burada patron köpekler
+123	&Text.Visitor.Leave	ae793257846a	Sanırım ihtiyacım olanı aldım
+124	&Text.NPC.Medic	d66260a9f7ef	Otopsiyi ben çektim
+125	&Text.Inmates.Banter	94217ebf4776	Gemimizi söktüklerini duydum
+126	&Text.Visitor.Leave	20b389ec60aa	Bundan bıktım artık
+127	&Text.Visitor.Greet	38dd4bcfce02	Gizlice girdim, kısa kesmem lazım…
+128	&Text.NPC.Medic	9b3647367c61	Göçüp gitmesini kolaylaştırdım…
+129	&Text.Inmates.Showers	06308a50e77a	Düşüncelerini okudum ve şimdi tedirginim!
+130	&Text.Inmates.Gym	63216c719dce	Bu ayin hakkında bir şeyler okumuştum
+131	&Text.Inmates.JobChat	294b4d375b0c	Bedensel işlerden kaçmak için Tuccana IX'da 4 devir boyunca okudum
+132	&Text.Visitor.Greet	2b9b3fdd1df9	Bu soruları sormaktan yoruldum
+133	&Text.Guards.RollCallMain	ef6366865465	Sıla hasretine ilacım var: botum
+134	&Text.Inmates.Banter	e096f58830b5	Henüz larva evresinde bir insan görmedim
+135	&Text.Inmates.JobChat	7525398681f7	Kendi sebeplerim var
+136	&Text.Inmates.Banter	34b21b37f9a6	Şirket merdiveninde yükseliyordum, şimdi halime bak…
+137	&Text.Guards.Gym	fd5b29cd4e14	Konuşmaya izin verdiğimi hatırlamıyorum
+138	&Text.Inmates.FoodHall	862e4dc4fa43	Bu Dünya yemeği yüzünden sürekli hazımsızlık çekiyorum
+139	&Text.Inmates.Banter	58c49d251fac	Umarım warp çekirdeklerinin parasını masraf olarak geri alabiliriz!
+140	&Text.Inmates.Banter	36797b279ea3	Suçu hava balonlarına attıklarını duydum!
+141	Text.Escape.UFO.TooFewPlayers	7664fca14895	Gemiyi tek başıma uçuramam!
+142	&Text.Inmates.GuardBanter	0dcba9450dcb	Sondalanmayı reddediyorum
+143	&Text.Guards.FoodHall	c5734449372b	Yemek yeme şekillerinden hoşlanmıyorum…
+144	Text.Escape.UFO.Stage4.Wrong	78735dfdb86a	Bir Enerji Modülü üretmem lazım…
+145	Text.Escape.UFO.Stage1.Wrong	a8bb61686934	Bir Devre Kartı bulmam lazım…
+146	Text.Escape.UFO.Stage2.Wrong	a8bb61686934	Bir Devre Kartı bulmam lazım…
+147	Text.Escape.Outfit.Stage1.Wrong	83f699421300	Bir Güvenlik Kartı üretmem gerekecek…
+148	&Text.Guards.Showers	308de854d33b	Gözümü alamıyorum
+149	&Text.NPC.Medic	aa81acc170e4	Birkaç kesi yapmam gerekti
+150	&Text.Guards.Showers	9b865525d09c	Üstündeki pisliği dövüp çıkaracağım
+151	&Text.Guards.FoodHall	68105ed32347	İzliyorum…
+152	&Text.Visitor.Greet	b1b5586ddd45	Burada olmamam gerekiyor…
+153	Text.Escape.Outfit.WrongOutfit	f601ce734c14	Sivil Kıyafet giymem lazım…
+154	&Text.Inmates.JobChat	1d815dd7c6f1	Yapmam gerekeni yapıyorum
+155	&Text.Inmates.AttackedRunsAway	31874baa2173	Seni unutmayacağım!
+156	&Text.Visitor.Leave	dcdf5335f193	Bu hikâyeyi gazetelere satacağım
+157	&Text.Inmates.FoodHall	d12f189c2c31	Evdeki yemekleri özlüyorum
+158	&Text.Inmates.Banter	552ad0720286	Bahse girerim Ana Gemi çoktan başkasına verilmiştir, ofisim üstüne iddiaya girerim
+159	&Text.NPC.Medic	8db5d2f4c14a	Buna nasıl davranacağımdan tam emin değilim…
+160	&Text.Inmates.GuardBanter	c386ee2c456d	Kendimi nasıl tuttuğumu bilmiyorum!
+161	&Text.Inmates.JobChat	4d5bfcd124ba	Yakında burayı ben yöneteceğim
+162	&Text.Guards.Gym	958182ba6387	Seni kırıp geçirmek istiyorum!
+163	&Text.Guards.Showers	2fc47e5250cc	Onun ne olduğunu bilmek bile istemiyorum…
+164	&Text.Inmates.Banter	260f7fc7a597	Artık bu gezegende yaşamak istemiyorum…
+165	&Text.Inmates.Banter	22f2b715c14f	Kazada hepsi yok olmasaydı sana kartvizitimi verirdim
+166	&Text.Inmates.FoodHall	a30fc4346c59	Iyy!
+167	&Text.Visitor.Banter	b50726d2db91	Ekin çemberleriyle artık o kadar ilgilenmiyor musun?
+168	&Text.Guards.RollCallMain	a2982322c9d2	Hepiniz yerçekimine iyi alışmış görünüyorsunuz!
+169	&Text.Guards.RollCallMain	591495d8607a	Gerçekten tuhaf görünüşlü bir topluluksunuz…
+170	&Text.Guards.RollCallMain	2f02b11ae263	Hepiniz bizim küçük sırrımızsınız
+171	&Text.Guards.RollCallMain	08c619546c90	Hepiniz evinizden çok uzaktasınız
+172	&Text.Visitor.Banter	730067c529c9	Dünya'nın sonu mu geldi?
+173	&Text.Inmates.Showers	7335165b6e8e	İzlemeleri normal mi?
+174	&Text.Inmates.FoodHall	1565ffdd284f	Yine mi 1 Nisan?
+175	&Text.Inmates.JobChat	63705da4d0c3	Evet, biz de terleriz
+176	&Text.Inmates.Banter	71718aa9254c	Gemiyi ne kadar erken tamir edersek o kadar iyi!
+177	&Text.Inmates.Showers	95986dbfa7d5	Ben öyle duydum en azından…
+178	&Text.Guards.RollCallMain	cd408347bb8e	Biri sürekli müdürü sondalamaya çalışıyor…
+179	Text.Escape.UFO.Stage2.Succeed	3f702756a8f9	Şimdi bir Boş Tüp bulmam lazım…
+180	Text.Escape.UFO.Stage3.Wrong	3f702756a8f9	Şimdi bir Boş Tüp bulmam lazım…
+181	Text.Escape.UFO.Stage1.Succeed	aaa2dd9c71b6	Şimdi bir Radyo Alıcısı bulmam lazım…
+182	&Text.Inmates.Gym	496e582dfbd9	Bunun için biraz yardım alabilir miyim?
+183	&Text.Guards.RollCallMain	4b3c9612b4b1	Kimse evi aramıyor!
+184	&Text.Inmates.Banter	b686f5020381	Evet efendim, dans edebilirim! Ama belli bir şarkı lazım…
+185	&Text.Inmates.Gym	3ea2a3092c0c	Tuhaf hissettiriyor, değil mi?
+186	&Text.NPC.MedicCarrying	258360ba30fe	Yaşamak istiyorsan benimle gel
+187	&Text.Inmates.Banter	ce606dda3a4a	Ana Gemi gitmiş olabilir mi?
+188	&Text.Inmates.JobChat	8cbfd74223f1	Sıkıcı…
+189	&Text.Guards.FoodHall	b32ef83309a2	Sakın onu bırakmaya kalkma
+190	&Text.Guards.RollCallStart	773a2f430092	Sessiz olun!
+191	&Text.Inmates.FoodHall	62fcb512996d	Bizim gezegen galaksiler arası kargo göndermiyor mu?
+192	&Text.Guards.RollCallMain	e4ee5f13adeb	Aklımı oku da senin hakkında ne kadar az düşündüğümü gör
+193	&Text.Inmates.GuardBanter	1e3d28512a40	Aklımı okur musun?
+194	&Text.Inmates.FoodHall	0727bdd28df5	Doğru mu yapıyorum?
+195	&Text.Inmates.Showers	0727bdd28df5	Doğru yapıyor muyum?
+196	&Text.Guards.FoodHall	066d8198053a	Tabaklarınızı temizleyin sizi ucubeler
+197	&Text.Inmates.Banter	91be39fd0d56	Bir gecede galaksiler arası satış uzmanı olunmuyor
+198	&Text.Visitor.Leave	0971638ebee2	Kayıt cihazımın şarjı azalıyor
+199	&Text.Inmates.Banter	055df77e8402	Kazadan beri sırtım hâlâ ağrıyor
+200	&Text.Inmates.Gym	aa9be8f44b6b	Belim tutuldu…
+201	&Text.Inmates.JobChat	a9d90688df82	Daha iyisini yapabileceğini mi sanıyorsun?
+202	&Text.Guards.FoodHall	3b2d11e85b55	Köpek maması olduğunu anlayabilirler mi?
+203	&Text.Inmates.Banter	7a4d07b9c785	Memleketimin turuncu göklerini ve yeşil denizlerini özlüyorum….
+204	&Text.Inmates.Gym	54322709aea9	Başım dönüyor
+205	Text.LunarLander.Interact	941f27e3456c	Ay Modülü Dekoru
+206	&Text.Inmates.Gym	2bb83eacc1b4	Kaslar abartılıyor
+207	&Text.Inmates.AttackedRunsAway	f0aab2f7d8ad	Ana Gemi'ye sesleniyorum!
+208	&Text.Inmates.Banter	932df4d289fe	Evi ara
+209	&Text.Inmates.GuardBanter	0fc8c266e35e	Evi aramak mı? Yok
+210	&Text.Guards.Gym	c79653155f52	Kolay değil, değil mi!
+211	&Text.Inmates.GuardBanter	f092369ae6e6	Gizlilik sözleşmemi bozmaya cesaret edemem
+212	&Text.Visitor.Banter	060b74e938a3	Beni de yanında götür
+213	&Text.Guards.Showers	f1678a435374	Ve şimdi biliyorum…
+214	&Text.Guards.RollCallMain	f8713e3064f5	Dostane bir hatırlatma: YERALTINDA KALIN!
+215	Text.LunarLander.Opening	f4b13e93df07	Açılıyor
+216	&Text.Inmates.FoodHall	b9d4aa41b217	Ayy, ben daha çok 'köpek yumurtası' umuyordum!
+217	&Text.Visitor.Greet	5942643e298a	Pekâlâ, bir daha soracağım…
+218	&Text.Inmates.Showers	a1ca944e8294	Şu sabunun tadına bak
+219	Text.Escape.UFO.Interact	0c12b81fde53	Uzay Gemisini Tamir Et
+220	&Text.Guards.RollCallStart	0c42e03900b9	Yolcular…
+221	&Text.Inmates.FoodHall	c5d6efb6c3ab	Kokla şunu…
+222	&Text.Inmates.Showers	4bec608656df	Ara beni
+223	&Text.Guards.RollCallMain	1b7cdcc87553	Ana geminize eve dönmesini söyleyin
+224	&Text.Inmates.Banter	104c5f471c0a	Onlara hiçbir şey söyleme!
+225	&Text.Guards.RollCallMain	b05d17ce6182	Bilmek istediklerimizi söyle…
+226	&Text.Guards.RollCallMain	66419a5c543b	Gemiyi nasıl kullanacağımızı söyle!
+227	&Text.Guards.RollCallMain	9a9b33bf0859	Arkadaşlarının nerede olduğunu söyle!
+228	&Text.Inmates.FoodHall	252de5f67a46	Onlara beğenmediğimizi söyleyelim gitsin
+229	&Text.Inmates.GuardBanter	b12fa42e0830	Söyle bakalım, kanıyor musun?
+230	&Text.Guards.Gym	f59156738986	Nasıl debelendiklerine bakın!
+231	&Text.Inmates.JobChat	a101b68665a7	Bana neler yaptırıyorlar, bak!
+232	Text.Escape.UFO.Stage3.Succeed	a25d72645a3e	Son olarak bir Enerji Modülü üretmem lazım…
+233	&Text.Guards.FoodHall	e8bc192cf109	Dünya yemeklerimiz damak zevkinize uygun mu?
+234	&Text.Inmates.Banter	c116b6b1e300	Çabuk, bakmıyorlarken...
+235	&Text.Guards.FoodHall	cdb7ac6e14df	Acele et, iş var!
+236	&Text.Guards.Showers	5fdd3ffb287b	Ovala... her neyse o
+237	&Text.Guards.Showers	2282ad679170	İyice ovalan
+238	&Text.Guards.Gym	41dad399dd9b	Sen terliyor musun ki?
+239	&Text.Inmates.Showers	cb15807ee1a8	Düşünceleri temiz değil
+240	&Text.NPC.Medic	0f9ac7a0b89c	Üstlerine yapıştırdığımız yara bantlarını yiyip duruyorlar
+241	&Text.Inmates.GuardBanter	3f64fc51347d	Hâlâ Ay'a inildiğine inanıyorlar
+242	&Text.NPC.Medic	2a4721b4b551	Sonunda beni iyileştirdiler
+243	&Text.Inmates.GuardBanter	119f633f79ea	Burayı çok seviyorlar
+244	&Text.Guards.FoodHall	38c1775276eb	Bayılıyorlar
+245	&Text.Inmates.Banter	06ea75daa6c8	Gezegenden gezegene satışın güvenli bir kariyer olduğunu söylemişlerdi…
+246	&Text.NPC.Medic	9a7914e2b1a4	Görünüşe göre kendi kendilerini iyileştiriyorlar
+247	&Text.NPC.Medic	0beab7b60356	Genetik olarak tuhaflar
+248	&Text.Inmates.GuardBanter	57f471c84e1d	Atış talimi için iyi hedef oluyorlar
+249	&Text.Inmates.GuardBanter	a82fd5fd177f	Ne küçükler ne de yeşil
+250	&Text.Inmates.GuardBanter	72938c381310	Sinyalleri bozup duruyorlar
+251	&Text.Inmates.GuardBanter	e98f64474060	Hâlâ ana gemileriyle iletişim kurmaya çalışıyorlar
+252	&Text.Guards.FoodHall	0b332cfad9b8	Çöp imhasından tasarruf sağlıyor
+253	&Text.Inmates.Showers	a316d9e7e986	Bu kadar soğuk olması normal mi?
+254	&Text.Guards.RollCallMain	95668a0851bc	Telepatiye müsamaha gösterilmeyecek!
+255	&Text.Inmates.JobChat	7cbf5ead8bcc	Bunca yolu bunun için mi geldim?
+256	&Text.Guards.Gym	7e36b72ebb48	Seni dövüp forma sokmama ne dersin
+257	&Text.Inmates.Banter	376b6931689d	Rigel 6'ya döndüğümüzde patronumuz küplere binecek
+258	&Text.NPC.Medic	7e23c2448178	Eğitimimiz onlarda hiçbir işe yaramadı
+259	&Text.NPC.Medic	a8619c10b67e	Elimiz kolumuz bağlı
+260	&Text.Inmates.JobChat	f96320f95bf2	Yargılama…
+261	&Text.NPC.Medic	0fe6e4c9cc84	Bildiklerini unut…
+262	&Text.Visitor.Banter	0b8063b42581	Su sana gerçekten zarar veriyor mu?
+263	&Text.Visitor.Banter	5614fc36ea96	Hangi gezegendensin?
+264	&Text.Inmates.Gym	5d4a3868f274	Zil mi çaldı?
+265	&Text.Visitor.Banter	214dfd78f88e	O video sahte miydi?
+266	&Text.Inmates.FoodHall	bd6860aced0d	Neden gülüyorlar?
+267	&Text.Inmates.Banter	57d3ab784479	Ben neden tamir edeyim?
+268	&Text.Inmates.AttackedRunsAway	5d8a995a6fa7	Neden?
+269	&Text.Inmates.AttackedRunsAway	8f2e9fa1516f	Ben ne yaptım?
+270	&Text.Visitor.Banter	f3e385032cba	Geleceğimiz ne olacak?
+271	&Text.Guards.RollCallMain	26f85a6b79f4	Buraya gelerek neyi başarmayı umuyordun?
+272	&Text.Visitor.Banter	595b858071ae	Şu kristal kafataslarının olayı ne?
+273	&Text.NPC.Medic	94803f14dad2	Havalandırmada buldukları kişiye ne oldu?
+274	&Text.NPC.Medic	bbf8e06dfc96	Ne yapabiliriz?
+275	&Text.Guards.Showers	670d6e0f0444	Neye bakıyorum ben
+276	&Text.Inmates.JobChat	d0d5361ca44a	Bensiz nasıl idare ederler bilmem
+277	&Text.Inmates.Gym	606f7320905e	O ses neydi?
+278	&Text.Inmates.JobChat	f1354006988b	Memlekettekiler ne derdi
+279	&Text.Inmates.Showers	93183d19341c	Şu Dünya kokusunu yıkayıp at
+280	&Text.Guards.Showers	9c60d6059428	Az telepati, çok ovalama
+281	&Text.Guards.RollCallMain	8d6bdc4b0773	Biri burayı bulursa saklanın
+282	&Text.Inmates.GuardBanter	b884de698ecf	Keşke biraz işbirliği yapsalar
+283	&Text.Inmates.FoodHall	b436c12e1850	Bunu bile doğru yapamıyorlarsa...
+284	&Text.Inmates.FoodHall	bb973964c7a2	Benimkini kim yedi?
+285	&Text.NPC.Medic	0772dbff5293	Şırıngaları kim yiyip duruyor?!
+286	&Text.Guards.RollCallMain	8835cb5fa253	Ortak alandaki DVD'leri kim çalıp duruyor?
+287	&Text.Visitor.Banter	f82a25701202	Buraya nasıl geldin?
+288	&Text.Visitor.Banter	52534e3d3775	Işık hızının sırrı ne?
+289	&Text.Guards.RollCallMain	25a5a2d16f32	Gezegenimizi ne zamandır biliyorsunuz?
+290	&Text.Inmates.FoodHall	41665604e2b5	Bunu ne kadar çiğnemem gerekiyor?
+291	&Text.Guards.Showers	c3e150743cf5	Peki onlar nasıl…
+292	&Text.Guards.RollCallStart	74d1b8d005aa	Senin dilinde merhaba nasıl denir?
+293	&Text.Inmates.Banter	7db40abaefae	Burada mahsur kalmışken satış kotamızı nasıl dolduracağız?
+294	&Text.Inmates.Showers	96643cf969bb	Ne, böyle mi?
+295	&Text.Visitor.Banter	cb6414026d0f	Şu sondalama olayı ne?
+296	&Text.Guards.RollCallStart	c9636f0b7e55	Dünya'ya hoş geldin!
+297	&Text.Inmates.GuardBanter	bde39734a685	Dünya'ya hoş geldiniz
+298	&Text.Inmates.JobChat	98f445925fa5	Devralmak ister misin?
+299	&Text.Inmates.GuardBanter	523cfda00f66	Dayak yemek ister misin?
+300	&Text.Guards.RollCallMain	9e8a6bd458f8	Sizi kendi güvenliğiniz için burada, aşağıda tutuyoruz
+301	&Text.Guards.RollCallMain	a6e9a962621f	Wifi'ımızı tamir edecek bir gönüllü lazım
+302	&Text.Visitor.Banter	ef84d5c36b6b	Bu binanın üstünden sürekli sinyal alıyoruz
+303	&Text.Visitor.Leave	21a4eb248931	Buna başka bir gün devam edeceğiz
+304	&Text.Inmates.GuardBanter	a42bdff116ef	Bütün dünyayı kandırdık
+305	&Text.Guards.Gym	41613a84c2f3	Zayıf noktalarını bulduk
+306	&Text.Guards.RollCallMain	5e203491a8cf	Getirdiğiniz teknoloji sayesinde birkaç patent başvurumuz daha var!
+307	&Text.Inmates.Banter	22efecf9363b	Buraya gelmemeliydik
+308	&Text.Guards.RollCallMain	6db24f4f1514	Bilgiyi dayakla almamız gerekebilir
+309	&Text.NPC.Medic	fc735cd3d54e	Onlar için kural kitabını yeniden yazmak zorunda kaldık
+310	&Text.Inmates.GuardBanter	4a0443f2a343	Düşmanca olduklarına inanmak için sebeplerimiz var
+311	&Text.Guards.RollCallMain	1fc4f89d59b8	Teknolojinize biz göz kulak oluruz, söz!
+312	&Text.Inmates.Gym	1a909dc6efcd	Biz bunun için yaratılmadık
+313	&Text.Inmates.Banter	a8f3e48112b3	Çölün ortasındayız!
+314	&Text.Visitor.Banter	c4b5daba653b	Uzay geminizin sırlarını çözmeye çok yakınız…
+315	&Text.Guards.RollCallMain	b5bb96ccd53d	Merak ediyoruz; neden Dünya?
+316	&Text.Inmates.FoodHall	1607190829ac	Çöplerini biz mi atıyoruz?
+317	&Text.Inmates.JobChat	d371a7810948	Kendi gezegenimde kim olduğumu biliyorlar mı?
+318	&Text.NPC.Medic	eb8470234d79	Sahte olduğunu biliyorlar mı?
+319	&Text.Inmates.Gym	76d85a8350a7	Takım olalım mı?
+320	&Text.Inmates.Showers	525aab8fe04c	Ne bekliyorsun?
+321	&Text.Visitor.Leave	b34b5b128c24	Büroya rapor verme vakti…
+322	Text.Escape.UFO.Stage4.Succeed	4777c92f161e	Bu gezegenden gitme vakti!
+323	&Text.Inmates.JobChat	5f671f226f8b	Memlekette bu işi robotlar yapıyor
+324	&Text.Inmates.Showers	88a0e42cce24	Memlekettekiler buna inanmayacak
+325	Text.Escape.UFO.ProximityDialogue	3235327b8272	Gitmek için hepimizin burada olması lazım!
+326	&Text.NPC.MedicCarrying	fbf5655294c4	Geçiyorum!

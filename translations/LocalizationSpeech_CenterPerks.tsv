@@ -1,0 +1,155 @@
+row	id	en_sha	tr
+3	&Text.Guards.RollCallStart	4bd4d2e8213c	Her şey yolunda mı, canlarım?
+4	&Text.Guards.RollCallMain	866a6b3b9590	O yüzden size yumuşak davranacağız
+5	&Text.Guards.Gym	3144bf14d80e	Etkileyici!
+6	&Text.Guards.Gym	ab359a48a730	Lütfen sakin olun
+7	&Text.Guards.FoodHall	1d7101965539	Bizim yediğimizden iyi
+8	&Text.Inmates.GuardBanter	8f8d8ac48e70	Bana sarılabilirsiniz
+9	&Text.Guards.Showers	fb2e99a70122	Lütfen yakınlaşmayalım
+10	&Text.Guards.RollCallMain	93ba5ea46fd3	Lütfen müdür hakkında artık şaka yapmayın
+11	&Text.Inmates.GuardBanter	47fd5c1ce1f3	Lütfen koşmayın, kendinizi yaralarsınız!
+12	&Text.Guards.FoodHall	e4548ae1296b	Lütfen, çatal bıçak birbirinizi dürtmek için değil
+13	&Text.Guards.Showers	6f1c30afb086	Müdür için ışıl ışıl olun!
+14	&Text.Guards.Showers	9f239d64a2a7	Ne kadar da parlak!
+15	Text.Escape.Civillian.IncorrectOutfit	30d0dace8ef1	Aralarına karışmak istiyorsam sivil kıyafet lazım…
+16	&Text.Guards.FoodHall	60f8ebfad377	Bardağınızı doldurayım mı?
+17	&Text.Guards.Gym	ae8e06d27c52	Size bir bardak su getireyim mi?
+18	&Text.Guards.Showers	ce1fe864d0f4	İzin verir misiniz?
+19	&Text.Inmates.GuardBanter	a28e4dbe9283	Bu… tuhaf kokuyor
+20	Text.Escape.Crate.Stage3.Succeed	a30365d11775	İşte bu! Artık kaçabiliriz!
+21	&Text.Guards.RollCallMain	3d680b1b4427	Lütfen göleti tuvalet olarak kullanmayın!
+22	&Text.Guards.Gym	0cb437185b7d	Kameraman şu karın kaslarını çeksin
+23	&Text.Guards.RollCallStart	f6d9599910a9	Eğlence başlasın!
+24	&Text.Guards.RollCallMain	4220c1779e76	Müdür çok memnun
+25	&Text.Guards.RollCallMain	2f84d98a32ca	Dış dünya acımasız bir yer
+26	&Text.Guards.Gym	07ca8fef7cea	O kaslar gelişiyor
+27	&Text.Guards.RollCallStart	757aabc37fdd	Günün en sevdiğim saati!
+28	&Text.Guards.FoodHall	192d92e0b58a	İsterseniz daha alabilirsiniz
+29	&Text.Guards.RollCallStart	4934c3b65d80	Ne güzel bir topluluk!
+30	&Text.Guards.Showers	a566583184cf	Sıcaklık için kusura bakmayın
+31	&Text.Guards.RollCallMain	f0c0f6b4027b	Bazı ilginç gelişmeler var
+32	&Text.Guards.FoodHall	f4a9f1905dec	Biraz şarap, efendim?
+33	&Text.Inmates.GuardBanter	2959a41e67b7	Seni yaramaz!
+34	&Text.Inmates.GuardBanter	37c123291b49	Az önce müdürün önünde reverans yapmayı unutmadım, değil mi?
+35	&Text.Guards.RollCallStart	58c4b3abc5de	Merhaba canlarım!
+36	&Text.Guards.RollCallStart	ac8c38018b0e	Herkese merhaba!
+37	&Text.Inmates.GuardBanter	5b00b964a59d	Eğleniyor musunuz?
+38	&Text.Inmates.GuardBanter	da77520b949c	Ortalığı fena dağıttı ama!
+39	&Text.Guards.FoodHall	17d22f3e93eb	Hey, israf etmeyin
+40	&Text.Inmates.GuardBanter	7a47b3e0edd2	Ben aşığım, savaşçı değil
+41	&Text.Guards.FoodHall	eea12d121693	Biraz kıskandım
+42	&Text.Guards.RollCallStart	4fb727b00bc8	Ooo, çok heyecanlıyım!
+43	&Text.Guards.Gym	5abdd3b72836	Çok kıskandım!
+44	&Text.Inmates.GuardBanter	18e8f0b10859	Bu copa ihtiyacım bile yok
+45	&Text.Guards.Gym	ef66a8508492	Size bir havlu getireyim
+46	&Text.Guards.FoodHall	1cb162cf5cd5	Size bir peçete daha getireyim
+47	&Text.Guards.Showers	48058d14b4f3	İzin verin
+48	&Text.Inmates.GuardBanter	40af69b8d56b	Şimdiden özür dilerim
+49	&Text.Inmates.GuardBanter	8ae7f0d49f4f	Onlara sevgi yağdırdım
+50	&Text.Guards.RollCallMain	01ea3c35693c	Heyecan verici haberlerim var…
+51	&Text.Guards.Gym	79f9b8d521d7	Keşke öyle bir vücudum olsaydı
+52	&Text.Inmates.GuardBanter	3979e02a9011	Umarım belgesele girmişimdir
+53	Text.Escape.Civillian.TooManyPlayers	3263b51ed321	Bu kaçışı ancak tek başıma yapabilirim!
+54	&Text.Guards.RollCallMain	d4fce8873baf	Hepinizi takdir etmek istiyorum
+55	Text.Escape.Crate.Stage2.Wrong	0b0459775a2d	Sırada bir Sandık Kapağı yapmam lazım…
+56	Text.Escape.Crate.Stage1.Wrong	7b6375553861	Bir Sandık Gövdesi yapmam lazım…
+57	Text.Escape.Crate.TooFewPlayers	99b5833d033f	Bu kaçışı tek başıma yapamam…
+58	&Text.Inmates.GuardBanter	2d648a3ba7eb	Temizlemek bana kaldı
+59	&Text.Guards.Showers	401ed12fddf0	Kızarıp bozarıyorum
+60	&Text.Inmates.GuardBanter	df01c286dfd6	Onları dövmek istemedim ama elim kolum bağlıydı
+61	&Text.Inmates.GuardBanter	ff664b054971	Sizi sonra dışarı davet ederdim ama…
+62	&Text.Guards.RollCallMain	f6483ff78822	Tek ihtiyacınız bir kucaklamaydı
+63	&Text.Guards.RollCallMain	9fcea7923a3c	Hepiniz iyi ilerleme kaydettiniz
+64	&Text.Guards.RollCallMain	6262202cbc18	Hepiniz topluma yeniden katılmaya hazır görünüyorsunuz
+65	&Text.Guards.Showers	8d41222dcb67	Güzel kokuyorsunuz
+66	&Text.Guards.Showers	28ed6822b95c	Hepiniz tertemiz görünüyorsunuz!
+67	&Text.Guards.RollCallStart	e5c663656d29	Bugün hepiniz harika görünüyorsunuz!
+68	&Text.Guards.RollCallMain	998eaec3fd1a	Kendinizle gurur duymalısınız
+69	&Text.Guards.FoodHall	927edf12c34f	Eğer kalırsa…
+70	Text.Escape.Crate.Stage3.Wrong	cb8d78a1a8a7	Birinin masasında bir Posta Adresi olmalı…
+71	Text.Escape.Crate.Stage2.Succeed	e895af234d5e	Şimdi sadece bir Posta Adresi bulmamız lazım…
+72	&Text.Guards.Gym	e5d9fe408e85	Alnınızı bu havluyla silebilir miyim?
+73	&Text.Guards.FoodHall	d21a6576cb83	İçecek bir şey getireyim mi?
+74	&Text.Guards.Showers	5ecf15934939	Lütfen üstünüzü örtebilir misiniz
+75	&Text.Guards.Showers	2c1008307f90	Lütfen dokunmayın
+76	Text.Escape.Crate.Interact	420a3668eef1	Sandık Yap
+77	&Text.Guards.RollCallMain	c363a999af45	Kütüphaneyi dağıtmanın eğlenceli olduğunu anlıyorum ama lütfen yapmayın
+78	&Text.Guards.Showers	5a07ec985835	Yetişebiliyor musunuz?
+79	&Text.Guards.Showers	dd4ed0dc0f15	Dur, ben alayım onu
+80	&Text.Guards.FoodHall	6e23d437ba32	Lezzetli, değil mi?
+81	&Text.Guards.RollCallMain	d6172dda2478	Bazen sert sevgi göstermemiz gerekir
+82	&Text.Inmates.GuardBanter	a61ccfbdde11	Bazen biraz yaramazlar
+83	&Text.Inmates.GuardBanter	c371663c27cc	Kötü bir niyetleri yok
+84	&Text.Guards.RollCallMain	3b774d4f4e60	Bu gece yorgana sarılmak isteyen olursa bize gelsin
+85	&Text.Guards.RollCallMain	e8b9025d8acb	Bana mahkûmun her zaman haklı olduğu söylendi
+86	Text.Escape.Civillian.Stage1.Wrong	3530de22bb6f	Sahte Ses Ekipmanı üretmem lazım…
+87	&Text.Guards.Showers	8ade56a0467e	Kaymayın
+88	&Text.Guards.Gym	639753e4465c	Birkaç tane alın
+89	&Text.Guards.FoodHall	63dffb72f815	Lütfen istediğiniz kadar alın!
+90	&Text.Guards.FoodHall	3f6b77eb1cc7	En iyisinden başkası yok!
+91	&Text.Guards.RollCallMain	ee42df3464bb	Potansiyelinizi kullanın
+92	&Text.Guards.RollCallStart	9767a8309a50	Ayyy, şu güzel küçük yüzlerinize bakın!
+93	&Text.Guards.FoodHall	17b59cb48955	Şerefe!
+94	&Text.Guards.Gym	e1e461dbc880	Yavaş olun!
+95	&Text.Guards.Showers	8c6e477acfe5	Çok sert ovalamayın!
+96	&Text.Guards.RollCallMain	f5e765f8a5d9	Ne kadar yol kat ettiğimize bakın!
+97	&Text.Guards.Gym	dd504f486364	Lütfen dikkatli olun
+98	&Text.Guards.Showers	c1f31703a102	Nazik olun
+99	&Text.Inmates.GuardBanter	7372d91dc119	Hepsi beni seviyor
+100	&Text.Inmates.GuardBanter	b26019653726	Sadece benimle şakalaşıyorlar
+101	&Text.Guards.Gym	4c9bcb9e6dec	Çok güçlü!
+102	&Text.Guards.Showers	27e1d00c3704	Sırtınızı ovalayayım mı?
+103	&Text.Guards.FoodHall	a12d778d31e8	Tatlı tepsisini getireyim mi?
+104	&Text.Guards.Gym	4fa5c46693ed	Size yardımcı olayım mı?
+105	&Text.Inmates.GuardBanter	ac9d1c7463be	Canınızı yaktıysam özür dilerim
+106	&Text.Guards.Gym	0001c8e98a10	Benim için kaslarınızı germeyin
+107	&Text.Guards.RollCallMain	ba6a6e7165ff	Lavabolar tuvalet değildir, her kimse o
+108	&Text.Guards.RollCallMain	b64ef30a02d9	Ortalıkta dolanan film ekibine aldırmayın!
+109	Text.Escape.Crate.Stage1.Succeed	93f44d8d3688	Harika! Sırada bir Sandık Kapağı üretip eklemek var!
+110	&Text.Guards.Gym	53c4a3091107	Kendinizi sakatlayacaksınız
+111	&Text.Guards.RollCallMain	37d4a7c8ccae	Sizi cezalandırmak zorunda kalırsak özür dileriz
+112	&Text.Inmates.GuardBanter	c44a88401f64	Göletten başka her yer…
+113	&Text.Guards.FoodHall	0856bf3cb133	Abartmayın!
+114	&Text.Guards.Gym	690193bb66cf	Abartmayın
+115	&Text.Guards.RollCallStart	57b771c5ebb4	Yine başlıyoruz millet!
+116	&Text.Guards.Gym	17d6920f7d60	Kendinizi fazla yormayın
+117	&Text.Guards.Gym	b76f2fd9d4c5	Nefes almayı unutmayın
+118	&Text.Guards.RollCallStart	1b4634c63a49	Ne güzel bir gün...
+119	&Text.Inmates.GuardBanter	98f48db13b7d	Kimi takdir edeyim
+120	&Text.Guards.RollCallMain	72c60aeb8ded	Müdürü sonra görürseniz teşekkür etmeyi unutmayın
+121	&Text.Guards.RollCallStart	a8198bb42f9e	Bir dakikalığına dikkatinizi rica edebilirsek…
+122	&Text.Guards.RollCallMain	1f1340c27b30	Hepiniz nasıl alıştınız?
+123	&Text.Guards.FoodHall	525cdd2bcbdb	Nasıl, beğendiniz mi?
+124	&Text.Guards.FoodHall	edc8eabd11b7	Havyar nasıl?
+125	&Text.Guards.RollCallMain	7b56e0d0b308	Nasıl yardımcı olabiliriz?
+126	&Text.Inmates.GuardBanter	c5e1767ba855	Bunun hakkında konuşmak ister misiniz?
+127	&Text.Guards.RollCallMain	ceed7a830f7b	Jakuzi önerisinin fiyatını hâlâ araştırıyoruz
+128	&Text.Guards.RollCallMain	13a3ef522f10	Yine harika yorumlar aldık
+129	&Text.Guards.RollCallMain	d3b3b005e7eb	Yardım için yapabileceğimiz her şey…
+130	Text.Escape.Crate.ProximityDialogue	b8d7c2654fcb	Herkes burada olmadan gidemeyiz!
+131	&Text.Inmates.GuardBanter	7f68761b834f	Bir hasret giderelim
+132	&Text.Guards.RollCallMain	e28b0f031c3b	Devrimci tekniklerle sizi ıslah ediyoruz
+133	&Text.Guards.RollCallMain	aeb2c0d0a004	Sizi sevgimizden dövüyoruz
+134	&Text.Guards.RollCallMain	69fd18fa671e	Bizi ağlayacak bir omuz olarak görün
+135	&Text.Guards.RollCallMain	d650cef05836	Size hizmet etmek için buradayız
+136	&Text.Guards.RollCallMain	c70258ad83cc	Bir belgeselde yer alacağız
+137	&Text.Guards.RollCallMain	a7c39c2e9466	İyi insanlar olduğunuzu biliyoruz
+138	&Text.Guards.FoodHall	3ab98bab0cd7	Lütfen atmayın
+139	&Text.Guards.Gym	4a7d6d3e8888	Vay!
+140	&Text.Guards.RollCallMain	6a4991b51123	İnsanların buraya gelmek için sıraya girdiğini biliyor muydunuz?
+141	&Text.Guards.Showers	47ddfd0d9b9e	Bunu da mı belgeselde çekiyorlar?
+146	&Text.Robinson.Banter	ba3780993325	Buradan nasıl çıkılacağını *tam olarak* biliyorum…
+147	&Text.Robinson.Banter	e538e026bd10	Burayı avucumun içi gibi bilirim
+148	&Text.Robinson.Banter	05a3d9024996	Kolay bir çıkış yolu arayan var mı?
+149	&Text.Robinson.Banter	aadd449ae549	Her yerden kaçabilirim!
+150	&Text.Robinson.Banter	2edbe6ec69e8	Bende bilgi var!
+151	&Text.Robinson.Banter	98db29ffc2b8	Buralarda kazmak için mükemmel bir yer var…
+152	&Text.Robinson.Banter	ce2f4a16e162	Kesici aletler hep hafife alınır…
+153	&Text.Robinson.Banter	e1341ee70f2b	Alet Sapı çok yönlü bir şey…
+154	&Text.Robinson.Banter	0a9f1d364358	Kaçmak için yardım mı lazım? Robinson'a gel!
+155	&Text.Robinson.Banter	560aada31216	Hazır bir kaçış planım var
+156	&Text.Robinson.Banter	ea99b743d610	Gardiyan devriyelerinde kör bir nokta var
+157	&Text.Robinson.Banter	838188cfd136	Hesapladım, bir Sağlam Kürek işi görür…
+158	&Text.Robinson.Banter	a3114b3d0310	Duvarları delip geçeceğini asla tahmin etmezler!
+159	&Text.Robinson.Banter	a970da7e5d21	Hiç gardiyan girdiğini görmediğim bir oda var…
+160	&Text.Robinson.Banter	0fa46e3e317b	Kaçış denince akla gelen adam benim

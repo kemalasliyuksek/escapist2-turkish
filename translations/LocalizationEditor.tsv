@@ -1,0 +1,917 @@
+row	id	en_sha	tr
+1	Text.Editor.MyPrisons	6cfc98c26b9b	HAPİSHANELERİM
+2	Text.Editor.Subscribed	97ce01b5b823	ABONE OLUNANLAR
+3	Text.Editor.BrowseGames	842bdacf4cc9	OYUNLARA GÖZ AT
+4	Text.Editor.SteamWorkshop	3dd71287c7e1	STEAM ATÖLYESİ
+5	Text.Menu.LevelEditorDescription	faed07cd9cae	Kendi özel hapishanelerini yarat ve oyna. Diğer oyuncularla oynamak için Steam Atölyesi üzerinden paylaş ve sunucu ol.
+6	Text.Editor.SubscribedInfo	8d9a38815023	Steam Atölyesi üzerinden abone olduğun tüm hapishaneleri burada bulabilirsin.
+7	Text.Editor.BrowseGamesInfo	09295e2b3f69	Sunucusu açık tüm özel hapishanelere göz at. Oyunlara katıl ve diğer oyuncularla birlikte oyna.
+8	Text.Editor.SteamWorkshopInfo	04cd3cabcefe	Tüm topluluk içeriğine eriş ve diğer oyuncuların eserlerine abone ol!
+9	Text.Editor.CustomPrisons	ffa74cb4d341	ÖZEL HAPİSHANELER
+10	Text.Editor.CreatePrison	5117b0cfc198	HAPİSHANE YARAT
+11	Text.Editor.Delete	65daeb378bde	SİL
+12	Text.Editor.Publishing	e28962df0ec6	YAYIMLAMA
+13	Text.Editor.EditPrison	c553f5d5a255	HAPİSHANEYİ DÜZENLE
+14	Text.Editor.PrisonTools	68954a5639c1	HAPİSHANE ARAÇLARI
+15	Text.Editor.MyPrisonsDescription	8618839918bd	Hapishanelerini hem yerel hem çevrim içi olarak yarat, paylaş, sunucusu ol ve oyna!
+16	Text.Editor.SubscribedDescription	ce93c075454e	Abone olduğun hapishaneleri hem yerel hem çevrim içi olarak oyna.
+17	Text.Editor.CustomPrisonsDescription	aa693f3ba1b8	Steam Atölyesi üzerinden özel hapishaneler yarat, paylaş, sunucusu ol, abone ol ve oyna.
+19	Text.Editor.Presence.FrontEndGeneral	37387a37306d	Bir hapishane inşa etmeyi düşünüyor.
+21	Text.Editor.GrassTile.Name	84573c57ccfd	Çimen
+22	Text.Editor.PathTile.Name	62fa5a5b0d3c	Patika
+23	Text.Editor.WaterTile.Name	7ca7dea90680	Su
+24	Text.Editor.RoofTile.Name	c2f6a4d9ec76	Çatı
+25	Text.Editor.WallTile.Name	f76ea921edc2	Duvar
+26	Text.Editor.FenceTile.Name	96c0727e4b12	Çit
+27	Text.Editor.WindowsTile.Name	19734a1b58ca	Pencere
+28	Text.Editor.CellBarsTile.Name	8698b2c9a2d1	Hücre Parmaklıkları
+29	Text.Editor.FakeStepsTile.Name	1de3df70ddf4	Basamaklar
+30	Text.Editor.GlassWallTile.Name	c0bee6ce7bc7	Cam Duvar
+31	Text.Editor.GuardTowerTile.Name	a1d35be579fa	Gözetleme Kulesi
+32	Text.Editor.CorridorTile.Name	5ff30619e9df	Koridor
+33	Text.Editor.ConcreteTile.Name	fbb34a2104d8	Beton
+34	Text.Editor.RedCheckTile.Name	79235768de75	Kırmızı Damalı
+35	Text.Editor.WoodTile.Name	38d823d62559	Ahşap
+36	Text.Editor.BlueCheckTile.Name	648fa4b29b9e	Mavi Damalı
+37	Text.Editor.YellowCheckTile.Name	7fc01f18f79b	Sarı Damalı
+38	Text.Editor.GreenCheckTile.Name	288d259f4fac	Yeşil Damalı
+39	Text.Editor.GratingTile.Name	7d97d378b629	Izgara
+40	Text.Editor.ShowersTile.Name	6f5298dde569	Islak Zemin
+41	Text.Editor.VentTile.Name	dfc0c15480ad	Havalandırma
+42	Text.Editor.DirtTile.Name	a97acef78b2b	Toprak
+44	Text.Editor.GrassTile.Desc	e320b8eef664	Gür, yeşil inek yemeği.
+45	Text.Editor.PathTile.Desc	5e6c6c9912f3	Yalnız bir yolda yürüyorum.
+46	Text.Editor.WaterTile.Desc	4e5effdd3145	Mahkûmların fazla uzaklaşmasını engeller.
+47	Text.Editor.RoofTile.Desc	73b36e551f12	Hapishanen için bir kapak.
+48	Text.Editor.WallTile.Desc	00525e903b7d	Vazgeçilmez yapı bloğu. Delme aletleriyle hasar görebilir.
+49	Text.Editor.FenceTile.Desc	1ebf5793e39a	Duvar gibi ama daha çürük. Kesici aletlerle hasar görebilir.
+50	Text.Editor.WindowsTile.Desc	ce0338615737	İkisi bir arada pencere ve duvar.
+51	Text.Editor.CellBarsTile.Desc	49430fd2b78e	Laftan anlamaz... Yok da edilemez ama üstü çarşafla örtülebilir.
+52	Text.Editor.FakeStepsTile.Desc	221a2d4328d9	Basamaklara dikkat.
+53	Text.Editor.GlassWallTile.Desc	f8199e8e92bc	Bunlar şeffaf, o yüzden ne yaptığına dikkat et. Çok yüksek sesle şarkı da söyleme.
+54	Text.Editor.GuardTowerTile.Desc	49845362e388	Bu adamlar azgın mahkûmları vurur. Geceleri projektörlerden uzak dur.
+55	Text.Editor.CorridorTile.Desc	c0674bb04543	Günlük kullanım için ucuz zemin karosu.
+56	Text.Editor.ConcreteTile.Desc	168889dd42fc	Dayanıklı malzeme; ama güzellik ödülü kazanacağı yok.
+57	Text.Editor.RedCheckTile.Desc	5da655f95d42	Gri ve kırmızı desenli bir zemin karosu.
+58	Text.Editor.WoodTile.Desc	65aade53ab24	Ağaç gibi ama düz. Hem de dümdüz.
+59	Text.Editor.BlueCheckTile.Desc	71908f0a8e21	Gri ve mavi desenli karo.
+60	Text.Editor.YellowCheckTile.Desc	827433e84fc0	Sarı ve gri düzenli bir zemin karosu.
+61	Text.Editor.GreenCheckTile.Desc	5ef6d8f22e6f	Yeşil ve griden oluşan bir zemin karosu.
+62	Text.Editor.GratingTile.Desc	b7ee739ff531	Metal zemin. Mangal yapılmaz, merak etme.
+63	Text.Editor.ShowersTile.Desc	f6f7d36ca9ff	En iyi ıslak koşullarda kullanılır.
+64	Text.Editor.VentTile.Desc	57c7f2bdde46	Havalandırma sistemleri yapmak için kullanılır. Muhtemelen.
+65	Text.Editor.DirtTile.Desc	471585540efc	Bakımsız bir dış zemin.
+68	Text.Editor.Door_H.Name	fbf247e43d37	Kapı
+69	Text.Editor.Door_H_Cyan.Name	c7c26c9e2c06	Turkuaz Kapı
+70	Text.Editor.Door_H_Green.Name	9419dfabe8b9	Yeşil Kapı
+71	Text.Editor.Door_H_Guard.Name	a4311888ebcd	Kaçak Eşya Odası Kapısı
+72	Text.Editor.Door_H_Medic.Name	a2024f0b72a8	Revir Malzeme Kapısı
+73	Text.Editor.Door_H_Purple.Name	6b5bcbe24187	Mor Kapı
+74	Text.Editor.Door_H_Red.Name	5f1f95e4a27e	Kırmızı Kapı
+75	Text.Editor.Door_H_Solitary.Name	f9c5b888763a	Tecrit Kapısı
+76	Text.Editor.Door_H_Yellow.Name	79ae95fb938f	Sarı Kapı
+77	Text.Editor.Door_V.Name	fbf247e43d37	Kapı
+78	Text.Editor.Door_V_Cyan.Name	c7c26c9e2c06	Turkuaz Kapı
+79	Text.Editor.Door_V_Green.Name	9419dfabe8b9	Yeşil Kapı
+80	Text.Editor.Door_V_Guard.Name	a4311888ebcd	Kaçak Eşya Odası Kapısı
+81	Text.Editor.Door_V_Medic.Name	a2024f0b72a8	Revir Malzeme Kapısı
+82	Text.Editor.Door_V_Purple.Name	6b5bcbe24187	Mor Kapı
+83	Text.Editor.Door_V_Red.Name	5f1f95e4a27e	Kırmızı Kapı
+84	Text.Editor.Door_V_Solitary.Name	f9c5b888763a	Tecrit Kapısı
+85	Text.Editor.Door_V_Yellow.Name	79ae95fb938f	Sarı Kapı
+86	Text.Editor.DoubleDoor_H.Name	e6d44edf42f6	Çift Kapı
+87	Text.Editor.DoubleDoor_H_Cyan.Name	1591595bd5bc	Turkuaz Çift Kapı
+88	Text.Editor.DoubleDoor_H_Green.Name	133a1b449582	Yeşil Çift Kapı
+89	Text.Editor.DoubleDoor_H_Purple.Name	8d5c9e7b270f	Mor Çift Kapı
+90	Text.Editor.DoubleDoor_H_Red.Name	1bfb7bcda390	Kırmızı Çift Kapı
+91	Text.Editor.DoubleDoor_V.Name	e6d44edf42f6	Çift Kapı
+92	Text.Editor.DoubleDoor_V_Cyan.Name	1591595bd5bc	Turkuaz Çift Kapı
+93	Text.Editor.DoubleDoor_V_Green.Name	133a1b449582	Yeşil Çift Kapı
+94	Text.Editor.DoubleDoor_V_Purple.Name	8d5c9e7b270f	Mor Çift Kapı
+95	Text.Editor.DoubleDoor_V_Red.Name	1bfb7bcda390	Kırmızı Çift Kapı
+97	Text.Editor.Door_H.Desc	290b117fe4af	Sıradan bir hapishane kapısı.
+98	Text.Editor.Door_H_Cyan.Desc	fe7899d47470	Turkuaz anahtarla açılan bir kapı. Rengi: Tecrit Turkuazı.
+99	Text.Editor.Door_H_Green.Desc	da2f17dd90e9	Yeşil anahtarla açılan bir kapı. Rengi: Yargı Yeşili.
+100	Text.Editor.Door_H_Guard.Desc	3deaff0406e0	Yalnızca yetkili personel (Gardiyanlar).
+101	Text.Editor.Door_H_Medic.Desc	1b5791d211b2	Yalnızca yetkili personel (Sağlıkçılar).
+102	Text.Editor.Door_H_Purple.Desc	fba64837a746	Işıklar Söndü vaktinde kilitlenen, herkese açık kapı. Rengi: Mahkûm Moru.
+103	Text.Editor.Door_H_Red.Desc	887967bc7376	Kırmızı anahtarla açılan bir kapı. Rengi: Kodes Kırmızısı.
+104	Text.Editor.Door_H_Solitary.Desc	f4505c943f1c	Bu kapı genelde tecrit bölümünde bulunur.
+105	Text.Editor.Door_H_Yellow.Desc	27c60686daca	Mahkûmların en sevdiği kapı. Işıklar Söndü vaktinde kilitlenir. Rengi: Sayım Sarısı.
+106	Text.Editor.Door_V.Desc	290b117fe4af	Sıradan bir hapishane kapısı.
+107	Text.Editor.Door_V_Cyan.Desc	fe7899d47470	Turkuaz anahtarla açılan bir kapı. Rengi: Tecrit Turkuazı.
+108	Text.Editor.Door_V_Green.Desc	99b988d80d62	Yeşil anahtarla açılan bir kapı. Rengi: Yargı Yeşili.
+109	Text.Editor.Door_V_Guard.Desc	3deaff0406e0	Yalnızca yetkili personel (Gardiyanlar).
+110	Text.Editor.Door_V_Medic.Desc	1b5791d211b2	Yalnızca yetkili personel (Sağlıkçılar).
+111	Text.Editor.Door_V_Purple.Desc	fba64837a746	Işıklar Söndü vaktinde kilitlenen, herkese açık kapı. Rengi: Mahkûm Moru.
+112	Text.Editor.Door_V_Red.Desc	887967bc7376	Kırmızı anahtarla açılan bir kapı. Rengi: Kodes Kırmızısı.
+113	Text.Editor.Door_V_Solitary.Desc	f4505c943f1c	Bu kapı genelde tecrit bölümünde bulunur.
+114	Text.Editor.Door_V_Yellow.Desc	27c60686daca	Mahkûmların en sevdiği kapı. Işıklar Söndü vaktinde kilitlenir. Rengi: Sayım Sarısı.
+115	Text.Editor.DoubleDoor_H.Desc	86848b7d7b4f	Sıradan bir çift kapı.
+116	Text.Editor.DoubleDoor_H_Cyan.Desc	77712ec4d4a4	Turkuaz anahtarla açılan bir çift kapı. Rengi: Tecrit Turkuazı.
+117	Text.Editor.DoubleDoor_H_Green.Desc	fe17add80cc8	Yeşil anahtarla açılan bir çift kapı. Rengi: Yargı Yeşili.
+118	Text.Editor.DoubleDoor_H_Red.Desc	7fcd3344ffb8	Kırmızı anahtarla açılan bir çift kapı. Rengi: Kodes Kırmızısı.
+119	Text.Editor.DoubleDoor_V.Desc	86848b7d7b4f	Sıradan bir çift kapı.
+120	Text.Editor.DoubleDoor_V_Cyan.Desc	43b980657bff	Turkuaz anahtarla açılan bir çift kapı. Rengi: Tecrit Turkuazı.
+121	Text.Editor.DoubleDoor_V_Green.Desc	fe17add80cc8	Yeşil anahtarla açılan bir çift kapı. Rengi: Yargı Yeşili.
+122	Text.Editor.DoubleDoor_V_Red.Desc	c2b7f2f01646	Kırmızı anahtarla açılan bir çift kapı. Rengi: Kodes Kırmızısı.
+124	Text.Editor.Bin.Name	ffceb073a8b0	Çöp Kutusu
+125	Text.Editor.Bush_Large.Name	fe9799100741	Çalı (6)
+126	Text.Editor.Coffee_Table.Name	b3370d9b00b5	Sehpa
+127	Text.Editor.Coffee_Table_01.Name	b3370d9b00b5	Sehpa
+128	Text.Editor.Coffee_Table_02.Name	ceb93a711c17	Sehpa (3)
+129	Text.Editor.Coffee_Table_03.Name	77db43a563df	Sehpa (4)
+130	Text.Editor.CrateLarge.Name	274b95a145b9	Sandık (1)
+131	Text.Editor.CrateSingle.Name	fca38f21d3bc	Sandık
+132	Text.Editor.CrateStack.Name	9fb39ac86ac2	Sandık Yığını (1)
+133	Text.Editor.Filing_Cabinet.Name	937edaa8fb99	Dosya Dolabı
+134	Text.Editor.InmateDesk.Name	d0368c5a79f3	Mahkûm Masası
+135	Text.Editor.Locker.Name	5d37d431109d	Dolap
+136	Text.Editor.MedicalBay_BedsideCupboard.Name	70c6877bac9a	Komodin
+137	Text.Editor.MedicalBay_Trolly.Name	e7004fe55ce1	Tıbbi Servis Arabası
+138	Text.Editor.MedicalBay_Table.Name	f97c522d4a47	Tıbbi İdare Masası
+139	Text.Editor.OfficeChair.Name	9ceb29000bd2	Ofis Koltuğu
+140	Text.Editor.Potted_Plant.Name	2e98c98dffd2	Saksı Çiçeği
+141	Text.Editor.Seat.Name	20e307b9ede2	Plastik Sandalye
+142	Text.Editor.Shrub.Name	2db40f700739	Fundalık
+143	Text.Editor.Sofa_2_Seater.Name	defba2e620d9	Kanepe (2 Kişilik)
+144	Text.Editor.Sofa_3_SeaterChesterfield.Name	dd5bd3220572	Kanepe (3 Kişilik)
+145	Text.Editor.Table.Name	c7198191b287	Masa (1)
+146	Text.Editor.Table_CoffeeBooks.Name	16d1c9050a0b	Masa
+147	Text.Editor.Table_CoffeePhotos.Name	44abbb0d9025	Masa (3)
+148	Text.Editor.Table_Donuts.Name	ad6416f8012c	Masa (4)
+149	Text.Editor.Table_PaintingStuff.Name	aa7d5f500568	Masa (5)
+150	Text.Editor.Table_OfficeLampFolder.Name	0e38d8e19092	Ofis Çalışma Masası
+151	Text.Editor.Table_OfficeLampPhone.Name	7e8e1195e90f	Ofis Çalışma Masası (2)
+152	Text.Editor.VentCover.Name	5b42fdfab03e	Havalandırma Kapağı
+153	Text.Editor.VentFloor.Name	197e16bce95d	Zemin Havalandırması
+154	Text.Editor.WoodenBench.Name	11d327eb9cb2	Ahşap Bank
+155	Text.Editor.Gym_Treadmill.Name	81c24350d2cd	Koşu Bandı
+156	Text.Editor.Gym_WeightBench.Name	48107ac1f3d4	Ağırlık Sehpası
+157	Text.Editor.Bookcase_Down.Name	cb16f9032986	Kitaplık
+158	Text.Editor.Wardens_Chair.Name	142dc6257cec	Lüks Koltuk
+159	Text.Editor.Sun_Lounger_Left.Name	ada38f83b64a	Şezlong
+160	Text.Editor.BBQ_Down.Name	8a6edc61846a	Mangal
+161	Text.Editor.Patio_Table_2x2.Name	006341219835	Ahşap Masa
+162	Text.Editor.Security_Light.Name	c753f96a6c3c	Güvenlik Lambası
+163	Text.Editor.Bush_01.Name	16b42a765232	Çalı (1)
+164	Text.Editor.Bush_02.Name	75a21c293816	Çalı (2)
+165	Text.Editor.Bush_03.Name	7d11c839def2	Çalı (3)
+166	Text.Editor.Bush_04.Name	245083c5799a	Çalı
+167	Text.Editor.Bush_05.Name	622805f036b2	Çalı (5)
+168	Text.Editor.CCTVCamera.Name	27b27d788ae2	Güvenlik Kamerası
+169	Text.Editor.Contraband.Name	b6aa1e7ad210	Kaçak Eşya Dedektörü
+170	Text.Editor.Fountain.Name	56420df8f996	Fıskiye
+171	Text.Editor.Rubbish_Sack_01.Name	fc7d44687914	Çöp Çuvalı
+172	Text.Editor.Rubbish_Sack_02.Name	8f284a543fde	Çöp Çuvalı (2)
+173	Text.Editor.Rubbish_Sack_03.Name	3e02b3a00c0a	Çöp Çuvalı (3)
+174	Text.Editor.Tree_01.Name	bcace8e4a7b6	Ağaç (1)
+175	Text.Editor.Tree_02.Name	0a98e6b522fe	Ağaç (2)
+176	Text.Editor.GuardDesk_3x1_Right	de76cd84d566	Gardiyan Masası (1)
+177	Text.Editor.GuardDesk_2x1	0536cebff56e	Gardiyan Masası (2)
+178	Text.Editor.CrateStack_02.Name	bc0e38cfed81	Sandık Yığını (2)
+179	Text.Editor.Cupboard_Wooden.Name	9e78fe9a1220	Ahşap Dolap
+180	Text.Editor.StairsUpwards.Name	c06bdff0eae1	Merdiven (Yukarı)
+181	Text.Editor.StairsDownwards.Name	f74e2b2413fa	Merdiven (Aşağı)
+182	Text.Editor.Cutlery.Name	bd2fd1b7c64a	Çatal Bıçak Çekmecesi
+183	Text.Editor.GuardDesk.Name	57efa03814ce	Gardiyan Masası
+184	Text.Editor.Wardens_Desk.Name	96c5e740f1d5	Müdürün Masası
+186	Text.Editor.Bin.Desc	6bd7ce18b67d	Eh, bu bir çöp kutusu…
+187	Text.Editor.Bush_Large.Desc	dc2c3c804420	Biraz fazla büyümüş bitki örtüsü.
+188	Text.Editor.Coffee_Table.Desc	3b7a0af575b1	Sosyal toplantılar için bir sehpa.
+189	Text.Editor.Coffee_Table_01.Desc	6b77eaaa4ab7	Ayaklarını sehpadan çek!
+190	Text.Editor.Coffee_Table_02.Desc	e2249e19715f	Büyük, sağlam ama asla derli toplu değil.
+191	Text.Editor.Coffee_Table_03.Desc	268cd43be6bf	Pislik ve kasetlerle kaplı.
+192	Text.Editor.CrateLarge.Desc	04eaa076b3a0	Büyük bir tahta sandık.
+193	Text.Editor.CrateSingle.Desc	20e8c435ee79	Küçük bir tahta sandık.
+194	Text.Editor.CrateStack.Desc	ab4c28c6753b	Üst üste dizilmiş tahta sandıklar.
+195	Text.Editor.Filing_Cabinet.Desc	9174370d2f70	Bir dosya dolabı.
+196	Text.Editor.InmateDesk.Desc	2a4463a16236	Klasik mahkûm masası. Bir şeyler saklamak için birebir.
+197	Text.Editor.Locker.Desc	a55eddbc0715	Bulunmak istemediğinde. Mahkûmlara saklanacak bir yer sunar.
+198	Text.Editor.MedicalBay_BedsideCupboard.Desc	88f6c3e2c030	Genelde Revir'de bulunan dekoratif bir dolap.
+199	Text.Editor.MedicalBay_Trolly.Desc	1a74bbd70d0d	Genelde Revir'de bulunan dekoratif bir servis arabası.
+200	Text.Editor.MedicalBay_Table.Desc	ccdeac6bd6b5	Masaüstü bilgisayarlı ve biraz tıbbi ıvır zıvırlı bir ofis masası.
+201	Text.Editor.OfficeChair.Desc	447c6b4e9bb6	Sıradan bir ofis koltuğu. Üstüne oturunca Enerji yenilenmesini hızlandırır.
+202	Text.Editor.Potted_Plant.Desc	260310e7a94c	Güzel bir bitki.
+203	Text.Editor.Seat.Desc	44ad2d344a5c	Biraz rahatsız ama idare eder. Enerji toplamak için otur.
+204	Text.Editor.Shrub.Desc	85f9d00ef826	Biraz çalı çırpı!
+205	Text.Editor.Sofa_2_Seater.Desc	5f89cbf0ea73	İki kişilik bir kanepe. Burada dinlen ey yorgun mahkûm ve Enerjini tazele.
+206	Text.Editor.Sofa_3_SeaterChesterfield.Desc	f2e9ebb14f5a	Üç kişilik bir kanepe. Fazla rahatına düşkün olma ama Enerji yenileyen etkisinin tadını çıkar.
+207	Text.Editor.Table.Desc	affa26b68f58	Bu bir masa…
+208	Text.Editor.Table_CoffeeBooks.Desc	652f8cdef3d4	Kahvesi ve kitaplarıyla birlikte.
+209	Text.Editor.Table_CoffeePhotos.Desc	b313a0c0ef2d	Kahve ve fotoğraflarla birlikte gelir.
+210	Text.Editor.Table_Donuts.Desc	045c5c83cafc	Çek ellerini donutlarımdan ahbap!
+211	Text.Editor.Table_PaintingStuff.Desc	06aa96c94d45	Konuşma, sadece boya... bırak fırçan dolaşsın.
+212	Text.Editor.Table_OfficeLampFolder.Desc	dc4691435761	Profesyonel görünümlü bir çalışma masası.
+213	Text.Editor.Table_OfficeLampPhone.Desc	3242cdce0730	Gerçekten de özden çok gösteriş.
+214	Text.Editor.VentCover.Desc	f39f81cadb93	Havalandırma deliklerini örter, garip ama gerçek… Havalandırmaya girmek için vidalarını sök ya da kır.
+215	Text.Editor.VentFloor.Desc	c35ade4785cb	Bir havalandırma.
+216	Text.Editor.WoodenBench.Desc	ad057c671d49	El yapımı ahşap bir bank.
+217	Text.Editor.Gym_Treadmill.Desc	913413cb9e16	Kondisyonu artırmak için kullan.
+218	Text.Editor.Gym_WeightBench.Desc	365d93dc9a49	Gücü artırmak için kullan.
+219	Text.Editor.Bookcase_Down.Desc	2a5bb6e76377	Zekânı artırmak için kitap oku.
+220	Text.Editor.Wardens_Chair.Desc	ce5af5d3df1e	Mahkûmun Enerji yenilenmesini artıran, döşemeli güzel bir mobilya.
+221	Text.Editor.Sun_Lounger_Left.Desc	6796c2491670	Üstüne uzanıp güneşin tadını minnetle çıkar ve Enerji topla.
+222	Text.Editor.BBQ_Down.Desc	5cac04bdd4fc	Et olsaydı, bunda pişirilirdi.
+223	Text.Editor.Patio_Table_2x2.Desc	e620446e96d5	Dekoratif ahşap bir masa.
+224	Text.Editor.Security_Light.Desc	96ab5ca3670d	Bu lambalar bir milyon (mikroskobik) mum gücünde.
+225	Text.Editor.Bush_01.Desc	631bcd01b208	Bu yeşil bir çalı.
+226	Text.Editor.Bush_02.Desc	9397e90c129b	Bu bir çalı ve yeşil.
+227	Text.Editor.Bush_03.Desc	8e3b1e50048f	Yeşil bir çalıya benziyorsa muhtemelen öyledir.
+228	Text.Editor.Bush_04.Desc	847d17621305	Yeşil ve gür olan ne? Bir çalı.
+229	Text.Editor.Bush_05.Desc	023ee17ec8d8	Çalı. Bu kadar.
+230	Text.Editor.CCTVCamera.Desc	aaf90d74d7dd	Büyük Birader seni izliyor. Mahkûmlar yaramazlık yaparken görülürse gardiyanları uyarır.
+231	Text.Editor.Contraband.Desc	d52cf7fc8bea	Kaçak eşyaları tespit eder. Yakalanırsan hastanelik olman neredeyse garanti.
+232	Text.Editor.Fountain.Desc	f6dcaf3043ec	Bakteri yuvası. Sakın içinden su içme.
+233	Text.Editor.Rubbish_Sack_01.Desc	59a2c81b9707	Bunları ortalıkta bırakarak mekânı dağınık gösterebilirsin.
+234	Text.Editor.Rubbish_Sack_02.Desc	0bd4475d327b	Biri çöpü çıkarmayı mı unuttu?
+235	Text.Editor.Rubbish_Sack_03.Desc	098d3e1d2601	Burası yanık saçla kaplı eski bir çorap gibi kokmaya başladı.
+236	Text.Editor.Tree_01.Desc	8e8a343ed8b3	Büyük bir ağaç.
+237	Text.Editor.Tree_02.Desc	c6772dcd0760	Küçük bir ağaç.
+238	Text.Editor.GuardDesk_3x1_Right.Desc	af4ca3c9545d	Önemli görünsün diye süslenmiş büyük bir masa.
+239	Text.Editor.GuardDesk_2x1.Desc	993de7f6986d	Küçük bir masa.
+240	Text.Editor.CrateStack_02.Desc	ab4c28c6753b	Üst üste dizilmiş tahta sandıklar.
+241	Text.Editor.Cupboard_Wooden.Desc	2c54ddad9cd3	Bir dolap. Tahtadan yapılmış.
+242	Text.Editor.StairsUpwards.Desc	9cd80a97a3f1	Yukarı çıkan merdiven…
+243	Text.Editor.StairsDownwards.Desc	bc7a53e32471	Aşağı inen merdiven…
+244	Text.Editor.Cutlery.Desc	7e0623f15ca0	Basit delme, kesme ve kazma aletleri olarak kullanılabilen plastik çatal bıçaklar.
+245	Text.Editor.GuardDesk.Desc	986950d470a3	Gardiyanlar için bir masa.
+246	Text.Editor.Wardens_Desk.Desc	8be6e8fc3e92	Hayaller tam da bu masada kurulur ya da yıkılır.
+248	Text.Editor.Room.Blacksmith_01.Name	7d0331b37c8e	Metal Atölyesi
+249	Text.Editor.Room.Blacksmith_02.Name	e6ac8a7d713f	Metal Atölyesi (2)
+250	Text.Editor.Room.ContrabandRoom.Name	51214e48e03e	Kaçak Eşya Odası
+251	Text.Editor.Room.ContrabandRoom_01.Name	51214e48e03e	Kaçak Eşya Odası
+252	Text.Editor.Room.ControlRoom_01.Name	097258c350c0	Hapishane Kontrol Odası
+253	Text.Editor.Room.GeneratorRoom_01.Name	8df7b83a73c1	Jeneratör Odası
+254	Text.Editor.Room.GuardQuarters_01.Name	e5a06f006265	Gardiyan Koğuşu
+255	Text.Editor.Room.GuardQuarters_02.Name	535a296c4a9a	Gardiyan Koğuşu (2)
+256	Text.Editor.Room.GuardRoom_01.Name	9c9c87480c0e	Gardiyan Odası
+257	Text.Editor.Room.GuardRoom_02.Name	fd3fff3552de	Gardiyan Odası (2)
+258	Text.Editor.Room.GuardRoom_03.Name	422321fe2dc9	Gardiyan Odası (3)
+259	Text.Editor.Room.Gym_01.Name	fbeb6d88367e	Spor Salonu
+260	Text.Editor.Room.Gym_02.Name	57b2bd75253d	Spor Salonu (2)
+261	Text.Editor.Room.Gym_03.Name	09a1064d257d	Spor Salonu (3)
+262	Text.Editor.Room.Infirmary_01.Name	d0bedcbfd5a0	Revir
+263	Text.Editor.Room.Infirmary_02.Name	9ac550062dc6	Revir (2)
+264	Text.Editor.Room.Infirmary_03.Name	e46fd0fa5b62	Revir (3)
+265	Text.Editor.Room.InmateCell_01.Name	e43ac2f3d26b	Mahkûm Hücresi
+266	Text.Editor.Room.InmateCell_02.Name	4280a5192e6b	Mahkûm Hücresi (2)
+267	Text.Editor.Room.InmateCell_03.Name	7a36a13e4be8	Mahkûm Hücresi (3)
+268	Text.Editor.Room.IRU_01.Name	0ece5a1d8da4	Revir: Küçük
+269	Text.Editor.Room.IRU_02.Name	99d36c7832a1	Revir: Küçük (2)
+270	Text.Editor.Room.JobOffice_01.Name	d71db9e870a8	İş Ofisi
+271	Text.Editor.Room.Kennels_01.Name	abff9cc76375	Köpek Kulübeleri
+272	Text.Editor.Room.Kennels_02.Name	8c3b1ecf789b	Köpek Kulübeleri (2)
+273	Text.Editor.Room.Kitchen_01.Name	d98e82ae3ccb	Mutfak
+274	Text.Editor.Room.Kitchen_02.Name	f7fa1adae1f4	Mutfak (2)
+275	Text.Editor.Room.Library_01.Name	dc20b3d5d2cd	Kütüphane
+276	Text.Editor.Room.Library_02.Name	14f81afaaec5	Kütüphane (2)
+277	Text.Editor.Room.MaintenanceRoom_01.Name	5bd3474ec8d8	Bakım Odası
+278	Text.Editor.Room.MaintenanceRoom_02.Name	4501e2e0ae4c	Bakım Odası (2)
+279	Text.Editor.Room.MealHall_01.Name	b9c6f7c403d7	Yemekhane
+280	Text.Editor.Room.MealHall_02.Name	d6b95b9bff5c	Yemekhane (2)
+281	Text.Editor.Room.MealHall_03.Name	6383196f897f	Yemekhane (3)
+282	Text.Editor.Room.RollCall_01.Name	ef331e3b9e7c	Sayım
+283	Text.Editor.Room.Showers_01.Name	0f506f2470a1	Duş Odası
+284	Text.Editor.Room.Showers_02.Name	df544df626d2	Duş Odası (2)
+285	Text.Editor.Room.Showers_03.Name	74956457d8a4	Duş Odası (3)
+286	Text.Editor.Room.SocialArea_01.Name	11f1eecc9a95	Sosyal Alan
+287	Text.Editor.Room.SocialArea_02.Name	bb1de753a886	Sosyal Alan (2)
+288	Text.Editor.Room.SocialArea_03.Name	38a00a041bcd	Sosyal Alan (3)
+289	Text.Editor.Room.SolitaryBlock_01.Name	a074994d3538	Tecrit Bölümü
+290	Text.Editor.Room.WardenOffice_01.Name	9811211fdda0	Müdürün Odası
+291	Text.Editor.Room.Woodwork_01.Name	dc3d9c157473	Marangozhane
+292	Text.Editor.Room.Woodwork_02.Name	11323d93465a	Marangozhane (2)
+293	Text.Editor.Room.Blacksmith_01.Desc	6fcad5b9d81b	Biraz ek para için burada çalış. Aman kendini yakma.
+294	Text.Editor.Room.ContrabandRoom_01.Desc	e58122ebaac6	Gardiyanların el koyduğu mallar bu odadaki masada saklanır. Tam bir altın madeni.
+295	Text.Editor.Room.ControlRoom_01.Desc	599fd336e50c	Gardiyanlar bu odanın rahatlığında bütün hapishaneye göz kulak olur.
+296	Text.Editor.Room.GeneratorRoom_01.Desc	17dbff27254b	Jeneratör elektronik sistemlere güç verir. Kapatmayın. Lütfen kapatmayın.
+297	Text.Editor.Room.GuardQuarters_01.Desc	32ccac9828f3	Gardiyanların diğer gardiyanlarla kaynaştığı yer burası.
+298	Text.Editor.Room.GuardQuarters_02.Desc	32ccac9828f3	Gardiyanların diğer gardiyanlarla kaynaştığı yer burası.
+299	Text.Editor.Room.GuardRoom_01.Desc	2782344ad135	Gardiyanların da uykuya ihtiyacı var, bilesin.
+300	Text.Editor.Room.GuardRoom_02.Desc	2782344ad135	Gardiyanların da uykuya ihtiyacı var, bilesin.
+301	Text.Editor.Room.GuardRoom_03.Desc	2782344ad135	Gardiyanların da uykuya ihtiyacı var, bilesin.
+302	Text.Editor.Room.Gym_01.Desc	2dd818994586	Güç ve Kondisyonunu burada geliştir. Kas yapma vakti.
+303	Text.Editor.Room.Gym_02.Desc	2dd818994586	Güç ve Kondisyonunu burada geliştir. Kas yapma vakti.
+304	Text.Editor.Room.Gym_03.Desc	2dd818994586	Güç ve Kondisyonunu burada geliştir. Kas yapma vakti.
+305	Text.Editor.Room.Infirmary_01.Desc	e069f2e52457	Bayıltıldıktan sonra kendini burada bulursun.
+306	Text.Editor.Room.Infirmary_02.Desc	e069f2e52457	Bayıltıldıktan sonra kendini burada bulursun.
+307	Text.Editor.Room.Infirmary_03.Desc	e069f2e52457	Bayıltıldıktan sonra kendini burada bulursun.
+308	Text.Editor.Room.InmateCell_01.Desc	00e4d809b02c	Sıradan mahkûm için mütevazı bir yuva.
+309	Text.Editor.Room.InmateCell_02.Desc	00e4d809b02c	Sıradan mahkûm için mütevazı bir yuva.
+310	Text.Editor.Room.InmateCell_03.Desc	00e4d809b02c	Sıradan mahkûm için mütevazı bir yuva.
+311	Text.Editor.Room.IRU_01.Desc	e069f2e52457	Bayıltıldıktan sonra kendini burada bulursun.
+312	Text.Editor.Room.IRU_02.Desc	e069f2e52457	Bayıltıldıktan sonra kendini burada bulursun.
+313	Text.Editor.Room.JobOffice_01.Desc	2a82725e6816	Biraz ek para kazanmak ister misin? İçeri buyur.
+314	Text.Editor.Room.Kennels_01.Desc	c838009c6bf3	Köpeklerin mekânı.
+315	Text.Editor.Room.Kennels_02.Desc	c838009c6bf3	Köpeklerin mekânı.
+316	Text.Editor.Room.Kitchen_01.Desc	33cc2d22687f	Hapishane lapasının uydurulduğu, pardon, pişirildiği yer.
+317	Text.Editor.Room.Library_01.Desc	dbb7e2060be2	Biraz kitap okuyarak zekânı artır.
+318	Text.Editor.Room.Library_02.Desc	dbb7e2060be2	Biraz kitap okuyarak zekânı artır.
+319	Text.Editor.Room.MaintenanceRoom_01.Desc	019401eccf45	Hapishanenin tamircisi burada yaşar.
+320	Text.Editor.Room.MaintenanceRoom_02.Desc	019401eccf45	Hapishanenin tamircisi burada yaşar.
+321	Text.Editor.Room.MealHall_01.Desc	d4682e1c3661	Biraz lapa kap ve bir sıraya kurul.
+322	Text.Editor.Room.MealHall_02.Desc	d4682e1c3661	Biraz lapa kap ve bir sıraya kurul.
+323	Text.Editor.Room.MealHall_03.Desc	d4682e1c3661	Biraz lapa kap ve bir sıraya kurul.
+324	Text.Editor.Room.RollCall_01.Desc	81caaffe24a5	Ya orada ol ya da Tecritte (Revir üzerinden). Seçim senin.
+325	Text.Editor.Room.Showers_01.Desc	2aeda8a38132	Kimse kokan bir mahkûmu sevmez.
+326	Text.Editor.Room.Showers_02.Desc	2aeda8a38132	Kimse kokan bir mahkûmu sevmez.
+327	Text.Editor.Room.Showers_03.Desc	2aeda8a38132	Kimse kokan bir mahkûmu sevmez.
+328	Text.Editor.Room.SocialArea_01.Desc	37e5be025ace	Takılmak ve karanlık işler çevirmek için burayı kullan.
+329	Text.Editor.Room.SocialArea_02.Desc	37e5be025ace	Takılmak ve karanlık işler çevirmek için burayı kullan.
+330	Text.Editor.Room.SocialArea_03.Desc	37e5be025ace	Takılmak ve karanlık işler çevirmek için burayı kullan.
+331	Text.Editor.Room.SolitaryBlock_01.Desc	39061f02fc74	Patates soymayı seviyorsan burada biraz vakit geçir.
+332	Text.Editor.Room.WardenOffice_01.Desc	dd70d117a7d8	Büyük patronun odası.
+333	Text.Editor.Room.Woodwork_01.Desc	3d9124ec397f	Bir iş yeri. Yine de kıymıklara dikkat.
+335	Text.Editor.Outside	0c2c025aa339	DIŞARISI
+336	Text.Editor.Inside	39d82e239f2f	İÇERİSİ
+337	Text.Editor.Rooms	a469f540a6cc	ODALAR
+338	Text.Editor.Objects	34caa1c368e7	NESNELER
+339	Text.Editor.Checklist	37e4295e1f58	KONTROL LİSTESİ
+340	Text.Editor.FloorRoof	c2f6a4d9ec76	Çatı
+341	Text.Editor.FloorVents02	694a73d1a11e	Havalandırma 2
+342	Text.Editor.FloorVents01	afe617dbdb4e	Havalandırma 1
+343	Text.Editor.Floor01	5ae8deef6e00	Kat 1
+344	Text.Editor.Floor02	0d299fa3a73c	Kat 2
+345	Text.Editor.PrisonName	9a552f5ee4fd	Hapishane Adı
+346	Text.Editor.PrisonDescription	7aa7b5ef6e48	Hapishane Açıklaması
+347	Text.Editor.PrisonImage	54674553d2d6	Hapishane Görseli
+348	Text.Editor.PrisonDifficulty	ba42eac043e3	Hapishane Zorluğu
+349	Text.Editor.ItemSpawn1	9189cc33453f	Masa Eşya Çıkışı 01
+350	Text.Editor.ItemSpawn2	347ac2bc2edc	Masa Eşya Çıkışı 02
+351	Text.Editor.ItemSpawn3	c70e526c05e8	Masa Eşya Çıkışı 03
+352	Text.Editor.ItemSpawn4	595543b28ec9	Masa Eşya Çıkışı 04
+353	Text.Editor.ItemSpawn5	40955132ec2a	Masa Eşya Çıkışı 05
+354	Text.Editor.PrisonRoutine	10451e98586f	HAPİSHANE PROGRAMI
+355	Text.Editor.PrisonSettings	a43fdcba6cbb	HAPİSHANE AYARLARI
+356	Text.Editor.PrisonInfo	a2d11a55fdf8	HAPİSHANE BİLGİSİ
+358	Text.Editor.PLP.Bin.Name	be177b9402a3	Çöp Kutusu
+359	Text.Editor.PLP.Computer.Name	76ed42d22129	Bilgisayar
+360	Text.Editor.PLP.Cup_01.Name	1fb9305ec9b1	Fincan
+361	Text.Editor.PLP.Cup_02.Name	34a3a598a406	Fincan (2)
+362	Text.Editor.PLP.Cup_Spill.Name	343ba09f3172	Dökülmüş Fincan
+363	Text.Editor.PLP.DeskLamp_Modern.Name	ef4bdc307320	Masa Lambası
+364	Text.Editor.PLP.DeskLamp_Ornate.Name	c08cde4d89f8	Masa Lambası (2)
+365	Text.Editor.PLP.DonutBox.Name	197d9373330f	Donut Kutusu
+366	Text.Editor.PLP.FireExtinguisher.Name	849ad17781e1	Yangın Söndürücü
+367	Text.Editor.PLP.FloorToiletRoll_01.Name	04fadaccc3c0	Tuvalet Kâğıdı
+368	Text.Editor.PLP.FloorToiletRoll_02.Name	a341ca7df446	Tuvalet Kâğıdı (2)
+369	Text.Editor.PLP.Magazine_01.Name	9042ee84d0a2	Dergi
+370	Text.Editor.PLP.Magazine_02.Name	9320ce36e5a1	Dergi (2)
+371	Text.Editor.PLP.MopBucket.Name	2b8120f4187f	Paspas ve Kova
+372	Text.Editor.PLP.PaintBrush_01.Name	97d8bc628ca2	Boya Fırçası
+373	Text.Editor.PLP.PaintBrush_02.Name	d2ac65c3c38f	Boya Fırçası (2)
+374	Text.Editor.PLP.PaintBrush_03.Name	37b0c836ab8b	Boya Fırçası (3)
+375	Text.Editor.PLP.PaintPot_Large_01.Name	8627543186f9	Boya Kutusu
+376	Text.Editor.PLP.PaintPot_Large_02.Name	696ae32a423e	Boya Kutusu (2)
+377	Text.Editor.PLP.Paperback_01.Name	5945dba6b1a5	Cep Kitabı
+378	Text.Editor.PLP.Paperback_02.Name	ffc1ebbc5b7d	Cep Kitabı (2)
+379	Text.Editor.PLP.Polaroid_01.Name	22c90b340c74	Polaroid
+380	Text.Editor.PLP.Radio.Name	2a7dfeb2f2b0	Radyo
+381	Text.Editor.PLP.SheetMusic_01.Name	b43f5e7e1467	Nota Kâğıdı
+382	Text.Editor.PLP.SheetMusic_02.Name	62d708760cc4	Nota Kâğıdı (2)
+383	Text.Editor.PLP.SheetMusic_03.Name	9a663b744600	Nota Kâğıdı (3)
+384	Text.Editor.PLP.Trash_01.Name	c560122ac470	Çöp
+385	Text.Editor.PLP.WastePaper_01.Name	be7ac44e20e6	Atık Kâğıt
+386	Text.Editor.PLP.WastePaper_02.Name	05a687796844	Atık Kâğıt (02)
+387	Text.Editor.PLP.WetFloorSign.Name	f9bf2361abc0	Islak Zemin Tabelası
+389	Text.Editor.PLP.Bin.Desc	6867b439cd9a	Tipik bir kâğıt çöp kutusu.
+390	Text.Editor.PLP.Computer.Desc	bd9643339805	Düşük kaliteli işlemcili ve dahili ekran kartlı bir kişisel bilgisayar.
+391	Text.Editor.PLP.Cup_01.Desc	aaba353224a5	Bir fincan. Masada da yerde de güzel durur.
+392	Text.Editor.PLP.Cup_Spill.Desc	5efedd19c8e2	Birinin bunu gerçekten temizlemesi lazım.
+393	Text.Editor.PLP.DeskLamp_Modern.Desc	cdeded73874d	Sıradan bir masa lambası.
+394	Text.Editor.PLP.DeskLamp_Ornate.Desc	71816be0d404	Sıradan bir masa lambası… 1930'lardan kalma.
+395	Text.Editor.PLP.DonutBox.Desc	382340ad8844	Bir kutu şekerli kötülük.
+396	Text.Editor.PLP.FireExtinguisher.Desc	f9c0e33d42e1	İş güvenliği çığırından çıkmış.
+397	Text.Editor.PLP.FloorToiletRoll_01.Desc	f485adc309b9	Eh, her zaman çoraplarını kullanabilirsin…
+398	Text.Editor.PLP.Magazine_01.Desc	6f0a3db0f1b8	'Aylık Mahkûm' dergisi. İçinde kazı-kokla tıraş losyonu numunesi var.
+399	Text.Editor.PLP.MopBucket.Desc	48477fec53cd	Havalı temizlik aletleri. Dedi hiç kimse.
+400	Text.Editor.PLP.PaintBrush_01.Desc	4f0bad6eead4	Ooo, görünüşe göre aramızda bir Picasso var.
+401	Text.Editor.PLP.PaintPot_Large_01.Desc	40e9b2782214	Bir kutu cırtlak renkli boya.
+402	Text.Editor.PLP.Paperback_01.Desc	e135f73b3398	Berbat bir kitap.
+403	Text.Editor.PLP.Polaroid_01.Desc	9b0f7d3c12aa	Birinin ailesinin rastgele bir fotoğrafı.
+404	Text.Editor.PLP.Radio.Desc	e418b00ede84	Bir çeşit ucuz müzik çalar. Çalıştığından şüpheliyim.
+405	Text.Editor.PLP.SheetMusic_01.Desc	ff2758a84ae8	Bir konçerto parçasına benziyor. Birinin fazla boş vakti var.
+406	Text.Editor.PLP.Trash_01.Desc	4b5ef9c3360d	Sıradan bir çöp.
+407	Text.Editor.PLP.WastePaper_01.Desc	7c1c64e10b53	Buruşturulmuş kâğıt. Muhtemelen önemsiz bir şey, erken tahliye evrakı falan.
+408	Text.Editor.PLP.WetFloorSign.Desc	e1a73e2ef2f1	Kimse bu tabelaları umursamaz; ta ki revirde kendine gelene kadar.
+410	Text.Editor.Error.NotEnoughOfRoomType	5554b10bb9cb	Bundan yeterince yok: %Object%
+411	Text.Editor.Error.RoomNotAccessible	9de12c626687	Şuraya erişilemiyor: %RoomName%
+413	Text.Editor.JobRoom.Name	a1ef9012d302	İş Odası
+414	Text.Editor.Guard.Name	84087bfad7af	Gardiyan
+415	Text.Editor.Inmate.Name	d5673f550377	Mahkûm
+416	Text.Editor.Dog.Name	0eb129bf9459	Köpek
+417	Text.Editor.Maintenance.Name	17ccfa5b681e	Bakımcı
+418	Text.Editor.Medic.Name	25877b98fccb	Sağlıkçı
+419	Text.Editor.RiotGuard.Name	df244752d381	Çevik Kuvvet
+422	Text.Editor.Guard.Desc	d0a35f03c978	Gardiyanlar her hareketini izler; hapşırsan bile burnunu silmek için oradadırlar.
+423	Text.Editor.Inmate.Desc	308ed4a98492	Hapishanenin sakinleri.
+424	Text.Editor.Dog.Desc	ad8e0f2bff26	Hapishanenin şüphe seviyesi tavan yapınca köpekler salınır. Bunu istemezsin.
+425	Text.Editor.Maintenance.Desc	b411f03a6c53	Klozete bir şeyler atıp sifon çekmek sık sık tıkanmaya yol açar. Bu adam onları açar.
+429	Text.Editor.Menu.Exit	d17d84a60499	Çık
+430	Text.Editor.Menu.Help	b79cac926e0b	Yardım
+431	Text.Editor.Menu.Play	628c94b755c3	Bölümü Oyna
+432	Text.Editor.Menu.Save	1509f561f241	Kaydet
+433	Text.Editor.Menu.Undo	a8283ade3185	Geri Al
+434	Text.Editor.Menu.Redo	74273989b096	Yinele
+435	Text.Editor.Menu.PrisonInfo	43701803fa8f	Hapishane Bilgisine Git
+436	Text.Editor.Menu.PrisonSettings	8711b89170b5	Hapishane Ayarlarına Git
+437	Text.Editor.Menu.PrisonInfo	41449bebb202	Hapishane Programına Git
+439	Text.Editor.PrisonSettings.Easy	d6915875decb	Kolay
+440	Text.Editor.PrisonSettings.Medium	8e588cd18774	Orta
+441	Text.Editor.PrisonSettings.Hard	9e73f8fa9cb7	Zor
+443	Text.Editor.Reset	e6844c4e1471	BÖLÜMÜ SIFIRLA
+444	Text.Edit.OkToReset	9015cedfc22b	Bölümü sıfırlamak istediğine emin misin?
+446	Text.Editor.PublishAs	26458c8580e7	Farklı Yayımla
+447	Text.Editor.Visibility	7448611d5f93	Görünürlük
+448	Text.Editor.ViewTerms	bf127131f49c	KOŞULLARI GÖR
+449	Text.Editor.Publish	61f89af83afb	YAYIMLA
+450	Text.Editor.PrisonImageDesc	f1771c82480e	Önizleme görseli olarak kullanmak için hapishanenin bir anlık görüntüsünü al. Kamerayı editörde görüntünün alınmasını istediğin yere yerleştir.
+451	Text.Editor.PrisonDifficultyInfo	2c66fd125985	Hapishane zorluğunu değiştirmek gardiyanları, satıcıları ve diğer mahkûmların sana karşı sempatisini etkiler.
+452	Text.Editor.ItemSpawnInfo	e02f3d3008b0	Eşya çıkışlarını değiştirmek eşya türünü ve nadirliğini etkiler.
+454	Text.Editor.Escape.Name	a786d3695f7a	Kaçış Alanı
+455	Text.Editor.Escape.Ambulance.Name	78ad4fc4ff90	Ambulans Kaçışı
+456	Text.Editor.Escape.Bike_01.Name	c47b7d2da0d6	Motosiklet Kaçışı
+457	Text.Editor.Escape.BinTruck.Name	6765bab9ee5e	Çöp Kamyonu Kaçışı
+458	Text.Editor.Escape.Boat_01.Name	4d88e624ba89	Tekne Kaçışı
+459	Text.Editor.Escape.Boat_02.Name	d24f8adaee63	Tekne Kaçışı (2)
+460	Text.Editor.Escape.Car_01.Name	d94ed84ee53a	Araba Kaçışı
+461	Text.Editor.Escape.Car_02.Name	54666c8bf634	Araba Kaçışı (2)
+462	Text.Editor.Escape.Car_03.Name	5a1d2d27d00f	Araba Kaçışı (3)
+463	Text.Editor.Escape.Helicopter_01.Name	be7a999ca079	Helikopter Kaçışı
+464	Text.Editor.Escape.Jeep.Name	ed0db4ff84df	Cip Kaçışı
+465	Text.Editor.Escape.Jetski.Name	46e314b35bde	Jet Ski Kaçışı
+466	Text.Editor.Escape.MilitaryTruck.Name	5aa8ed747f37	Askeri Kamyon Kaçışı
+467	Text.Editor.Escape.PoliceCar.Name	c1307f2ecb71	Polis Arabası Kaçışı
+468	Text.Editor.Escape.PoliceVan.Name	61ef1a204f89	Polis Minibüsü Kaçışı
+471	Text.Editor.LandEscapes.Name	429035b173f6	Kara Kaçışları
+472	Text.Editor.WaterEscapes.Name	c520e23b62a5	Su Kaçışları
+473	Text.Editor.AirEscapes.Name	0613c03a7a41	Hava Kaçışları
+474	Text.Editor.Escape.Desc	15d1260878e3	Kaçmak istiyorsan bu araca ulaş!
+476	Text.Editor.DefaultPrisonTitle.Name	18997cfeddf9	Hapishanem
+478	Text.Editor.Rules	fda8c6bc13b0	KURALLAR
+479	Text.Editor.Controls	e910f44e38d3	KONTROLLER
+480	Text.Editor.Hints	66882d22afd1	İPUÇLARI
+481	Text.Editor.Save	c210bfdf28ce	KAYDET
+482	Text.Editor.SaveAs	db5d085d7311	YENİ KAYIT
+483	Text.Editor.Reload	d7c21cdc4ec0	BÖLÜMÜ YENİDEN YÜKLE
+485	Text.Editor.Common	309955e00850	Yaygın
+486	Text.Editor.Uncommon	ce9b9e6a2b75	Az Bulunur
+487	Text.Editor.Rare	291d2a97565f	Nadir
+488	Text.Editor.Weapons	aafc7b0e9b9e	Silahlar
+489	Text.Editor.Tools	ea93d6a262ec	Aletler
+491	Text.Editor.NoMoreBlocks	fcfdd525f779	Bölümünde bunlardan koyabileceğin en fazla sayıya ulaştın.
+493	Text.Editor.NoPrisonsCreated	f4229a11e5db	Henüz yarattığın özel bir hapishane yok. Başlamak için aşağıdaki 'Hapishane Yarat' düğmesine bas.
+494	Text.Editor.NoPrisonsSubscribed	e82740147836	Henüz abone olduğun bir içerik yok. Mevcut tüm hapishaneleri görmek için The Escapists 2 Steam Atölyesi sayfasını ziyaret et.
+496	Text.Editor.PrisonChecker	dfa25240aec9	HAPİSHANE GÜVENLİK KONTROLLERİ
+497	Text.Editor.Preview	504551bfcff1	HAPİSHANEYİ ÖNİZLE
+498	Text.Editor.CheckingPrison	91dc527028b9	Hapishane güvenlik açıkları için taranıyor …
+500	Text.Editor.Floor.Ground	7fe2bd9c1323	Zemin Kat
+501	Text.Editor.Floor.Vent	ca854cecffbc	Havalandırmalar
+502	Text.Editor.Floor.First	a01c2270f5a2	Birinci Kat
+503	Text.Editor.Floor.Roof	c2f6a4d9ec76	Çatı
+505	Text.Editor.CheckerPassed	c6a5ab545b62	Hapishanen tüm güvenlik kontrollerinden geçti, keyifli bir konaklama dileriz.
+507	Text.Editor.WelcomeTitle	7a9dc675128b	HAPİSHANE EDİTÖRÜNE HOŞ GELDİN
+508	Text.Editor.WelcomeBody	b7ff42517f51	The Escapists 2 Hapishane Editörü'ne hoş geldin! \n\n - Yapı Blokları: Bütün inşaat ihtiyaçların için sol taraftaki panele bak. Hapishaneni inşa etmek için içerisi, dışarısı, odalar ve nesneler arasından seçim yap. \n\n - Kontrol Listesi: Hapishanenin oynanabilir olması için şartları karşıla. Kontrol listesi sağ alt köşedeki panelde. \n\n - Kat Seçimi: 2 kat, 2 havalandırma katmanı ve çatı üzerinde inşa et. Kat değiştirmek, sağ üst köşedeki panelde istediğin kata tıklamak kadar kolay. \n\n - Araçlar: Çık, Yardım, Önizle, Dosya Yönetimi, Geri Al ve Yinele sol alt köşede. \n\n - Hapishane Ayarları: Hapishanenin adını, açıklamasını ve görselini belirle; program dilimlerini ve çıkacak eşyaları seç. Bu özelliklere erişmek için sağ alt köşedeki 3 düğmeden birine tıkla.
+509	Text.Editor.DontShowAgain	79c025e4ceb6	Bu mesajı bir daha gösterme
+514	Text.Editor.Controls.Rotation	125fd55e6b39	TAB
+515	Text.Editor.DefaultPrisonDescription	79c0bbdcb5f9	Hapishanen için buraya bir açıklama gir!
+516	Text.Editor.DefaultPrisonName	e55c80a2e7e0	Hapishanem $PrisonCount
+518	Text.Editor.ControlAction01	b911dac35a40	Blok Yerleştir
+519	Text.Editor.ControlAction02	e2d0a54968ea	Sil
+520	Text.Editor.ControlAction03	7070113d7126	Kamerayı Kaydır
+521	Text.Editor.ControlAction04	9f0addeb6c04	Yakınlaş/Uzaklaş
+522	Text.Editor.ControlAction05	839cb1d93d0c	Bloğu Döndür
+523	Text.Editor.ControlAction06	437641989f00	Haritayı Ortala
+524	Text.Editor.ControlAction07	62c5faf89717	Üst Kat
+525	Text.Editor.ControlAction08	dc7f4c19c153	Alt Kat
+526	Text.Editor.ControlAction09	5ae8deef6e00	Kat 1
+527	Text.Editor.ControlAction10	afe617dbdb4e	Havalandırma 1
+528	Text.Editor.ControlAction11	0d299fa3a73c	Kat 2
+529	Text.Editor.ControlAction12	694a73d1a11e	Havalandırma 2
+530	Text.Editor.ControlAction13	c2f6a4d9ec76	Çatı
+531	Text.Editor.ControlAction14	1509f561f241	Kaydet
+532	Text.Editor.ControlAction15	a8283ade3185	Geri Al
+533	Text.Editor.ControlAction16	74273989b096	Yinele
+534	Text.Editor.ControlAction17	d17d84a60499	Çık
+535	Text.Editor.ControlAction18	37c082cc2286	Blok Seçimini Kaldır
+536	Text.Editor.ControlAction19	a398f5998241	Arayüzü Aç/Kapat
+537	Text.Editor.ControlAction20	bb25edb25b34	Izgarayı Aç/Kapat
+539	Text.Editor.Control01	70740eed5346	[SOL TIK]
+540	Text.Editor.Control02	461aad020965	[SAĞ TIK]
+541	Text.Editor.Control03	ef4a9ea56fe8	[ORTA TIK] [Ok Tuşları] [W, A, S, D]
+542	Text.Editor.Control04	bc2ef0d18eb3	[Fare Tekerleği] [+] [-]
+543	Text.Editor.Control05	32120a44983d	[TAB]
+544	Text.Editor.Control06	ae343ec35023	[C]
+545	Text.Editor.Control07	845fe688b8aa	[PAGE UP]
+546	Text.Editor.Control08	030e45e419c2	[PAGE DOWN]
+547	Text.Editor.Control09	92d7e7663b66	[F1]
+548	Text.Editor.Control10	07d2c65837c5	[F2]
+549	Text.Editor.Control11	ce9e8042dbfb	[F3]
+550	Text.Editor.Control12	f83cc8c165e7	[F4]
+551	Text.Editor.Control13	f3d263c63f06	[F5]
+552	Text.Editor.Control14	db5cd7d76480	[CTRL + S]
+553	Text.Editor.Control15	5c31f9785645	[CTRL + Z]
+554	Text.Editor.Control16	e91545410c52	[CTRL + Y]
+555	Text.Editor.Control17	dde100d9cae4	[ESC]
+556	Text.Editor.Control18	dde100d9cae4	[ESC]
+557	Text.Editor.Control19	1213a64e0919	[BOŞLUK]
+558	Text.Editor.Control20	74c17e2a340b	[T]
+560	Text.Editor.RulesDesc	ae1bec3bf91a	- Hapishaneni inşa etmek için 120 x 120 karelik bir ızgaran var.\n\n- İnşa etmek için 2 kat, 2 havalandırma katmanı ve bir çatın var.\n\n- Hapishanen iki tür alana ayrılır: içerisi ve dışarısı. Hangi karo, oda ve nesnenin nereye inşa edilebileceğini bu belirler.\n\n- Üst kata inşa etmek için önce altına temel olacak bir içeri alanı inşa etmen gerekir.\n\n- Hazır odalara nesne ekleyemez ya da onlardan nesne çıkaramazsın.\n\n- Bir hapishanenin çalışması için gereken asgari bir oda listesi vardır. Bazı odalar yalnızca onlar için bir program dilimi varsa gereklidir.\n\n- Bütün odaların hapishanenin Sayım alanına engelsiz erişimi olmalıdır.\n\n- Odalar diğer odalarla ve koridorlarla aynı duvarı paylaşabilir.\n\n- Bütün karo, oda ve nesnelerin yerleştirilebilecek en fazla bir sayısı vardır.\n\n- Kaçış bölgeleri haritanın çevresindedir.\n\n- Bir hapishanenin en son sürümünü oynamak için yeni bir kayıt başlatmalısın. Eski kayıtlarını hapishanelerinin eski sürümlerinde oynamaya devam edebilirsin.
+561	Text.Editor.HintsDesc	da7232b2c378	\n\n- Program dilimlerinde yeterince Serbest Zaman olduğundan emin ol.\n\n- İlk 4 Mahkûm Hücresi 4 insan oyuncuya ayrılmıştır. Diğer bütün hücrelerde yapay zekâlı bir mahkûm doğar.\n\n- Mahkûm ve Gardiyan masalarının içeriğini Ayarlar menüsünden değiştirebilirsin.\n\n- Hapishanenin temel zorluğunu Ayarlar menüsünden değiştirebilirsin.\n\n- Kontrol listesindeki bir girişe tıklamak o türden bir odayı hızlıca seçer.\n\n- Odaların birden fazla çeşidi ve dönüşü vardır.\n\n- Dünyadaki bir karoya, odaya ya da nesneye tıklayarak onu taşıyabilir, silebilir ya da kopyalayabilirsin.
+562	Text.Editor.FileManagement	38422a1d26a2	DOSYA YÖNETİMİ
+564	Text.Editor.Block.Group.1	559aead08264	A
+565	Text.Editor.Block.Group.2	df7e70e50215	B
+566	Text.Editor.Block.Group.3	6b23c0d5f35d	C
+567	Text.Editor.Block.Group.4	3f39d5c348e5	D
+569	Text.Editor.Visibility.Public	591935b15b1c	Herkese Açık
+570	Text.Editor.Visibility.FriendsOnly	d6ebf1f9b7d7	Yalnızca Arkadaşlar
+571	Text.Editor.Visibility.Hidden	7e6fefff0f0a	Gizli
+572	Text.Editor.PublishAsNew	d278e3fc6400	Yeni Olarak Yayımla
+573	Text.Editor.InvalidTitle	a940b13c7748	GEÇERSİZ İSİM
+574	Text.Edit.TitleIsInvalid	2465cf0c840d	Hapishanene verdiğin isim geçersiz. Lütfen başka bir isim dene.
+575	Text.Editor.UploadingTitle	b79591b71931	YÜKLENİYOR
+576	Text.Editor.UploadingNotStarted	5ce44dd77dae	Yükleniyor…
+577	Text.Editor.UploadFailedTitle	5c4bf3b980cb	YÜKLEME BAŞARISIZ
+578	Text.Edit.UploadFailed	c8357cb41387	Hapishane Steam Atölyesi'ne yüklenemedi.
+579	Text.Editor.UploadCompleteTitle	e49e6ccd7130	YÜKLEME TAMAMLANDI
+580	Text.Edit.UploadComplete	2ad877a31819	Hapishane Steam Atölyesi'ne başarıyla yüklendi.
+581	Text.Editor.Uploading	892132c07150	Yüklenen: $BytesProcessed / $BytesTotal
+582	Text.Editor.BlueprintInfo	34267df3ac29	Centre Perks Hapishane Teknolojileri. Yüksek teknolojili güvenlik çözümleri bizim işimiz. 2017'den beri mahkûmları içeride tutuyoruz.
+583	Text.Editor.BlueprintControls	73fdec2d9bbd	Sol Tık - Yerleştir\n\nSağ Tık - Sil\n\nWASD - Kamera\n\nBoşluk - Arayüzü Aç/Kapat\n\nT - Izgarayı Aç/Kapat
+584	Text.Editor.ExitTooltip	d17d84a60499	Çık
+585	Text.Editor.HelpTooltip	b79cac926e0b	Yardım
+586	Text.Editor.CheckerTooltip	352928b15687	Hapishane Kontrolü
+587	Text.Editor.FileManagementTooltip	7e05284784b4	Dosya Yönetimi
+588	Text.Editor.UndoTooltip	a8283ade3185	Geri Al
+589	Text.Editor.RedoTooltip	74273989b096	Yinele
+590	Text.Editor.PrisonInfoTooltip	170322a32f3c	Bilgi
+591	Text.Editor.PrisonSettingsTooltip	74a883a037bc	Ayarlar
+592	Text.Editor.PrisonRoutinesTooltip	0b5baf309897	Program
+593	Text.Editor.Room.RollCall_02.Name	c614cf6f90a1	Sayım (2)
+594	Text.Editor.DeletePrison.Title	71270ef5c00e	HAPİSHANEYİ SİL
+595	Text.Editor.DeletePrison.Body	ebf33b69d7b7	Bu hapishaneyi silmek istediğine emin misin?
+597	Text.Workshop.Desciption	cf1fc01180ef	Hem çevrim dışı hem de arkadaşlarınla çevrim içi olarak özel hapishaneler yarat, paylaş ve oyna. Kaçış becerilerini topluluğun eserlerine karşı sına ya da kendi hapishaneni yükleyip başkalarına kaçabiliyorlarsa kaçsınlar diye meydan oku.
+598	Text.Workshop.Title	ed715342d855	KENDİ HAPİSHANELERİNİ YARAT!
+600	Text.Editor.TakeSnapshot	3a1e58cfe3de	Anlık Görüntü Al
+602	Text.Editor.Quit	ab530cd3fd58	Çıkmak istediğine emin misin? \n(Kaydedilmemiş ilerleme kaybolacak)
+603	Text.Editor.ContrabandWide.Name	ef415a3bfb73	Kaçak Eşya Dedektörü (Geniş)
+604	Text.Editor.EscapePossible.Room	ac78f56f6a6b	UYARI: Bu hapishaneden kaçmak çok kolay!
+605	Text.Editor.EscapePossible.Border	eb101b299977	UYARI: Mahkûmlar bu hapishaneden yürüyerek çıkıp gidebilir!
+607	Text.Menu.QuitEditor	d8e8250aa733	Çıkmak istediğine emin misin? Kaydedilmemiş tüm değişiklikler kaybolacak.
+608	Text.Editor.Unsubscribe	f288e3f20424	ABONELİKTEN ÇIK
+609	Text.Editor.UnsubscribeTitle	5df9aeb6fff4	ABONELİKTEN ÇIK/SİL
+610	Text.Editor.UnsubscribeBody	d1e807c2cc0b	Emin misin? Abonelikten çıkarsan bu hapishaneyi oynayamazsın.
+611	EscapeMethods.Editor_LandEscape	b041310d37c8	Araçla Kaçış
+612	EscapeMethods.Editor_SeaEscape	995d74e019cf	Denizden Kaçış
+613	EscapeMethods.Editor_AirEscape	58b67bc750a6	Havadan Kaçış
+615	TBC	7aa7b5ef6e48	Hapishane Açıklaması
+616	TBC	79c0bbdcb5f9	Hapishanen için buraya bir açıklama gir!
+617	TBC	eb116253eeaa	Center Perks Hapishane Teknolojileri. Yüksek teknolojili güvenlik çözümleri bizim işimiz. 2017'den beri mahkûmları içeride tutuyoruz.
+619	Text.Editor.Difficulty_Easy.Desc	467fe3dbf9cf	Kolay - Daha affedici bir deneyim. Masalarda daha çok eşya olur. Daha yüksek özelliklerle başlarsın; gardiyanlar ve mahkûmlar daha zayıftır ve sana karşı sempatileri daha yüksektir.
+620	Text.Editor.Difficulty_Normal.Desc	583abefa031e	Orta - Zorlu ama adil. Standart Escapists deneyimi.
+621	Text.Editor.Difficulty_Hard.Desc	7202ae713aed	Zor - Nihai ceza! Masalarda daha az eşya olur. Daha düşük özelliklerle başlarsın; gardiyanlar ve mahkûmlar daha güçlüdür ve sana karşı sempatileri daha düşüktür.
+623	Text.Editor.Door_Purple_OneWay.Desc	1100abf08414	Işıklar Söndü vaktinde tek yönlü kapıya dönüşür. Rengi: Mahkûm Moru.
+625	Text.Editor.BrushError.Invalid	25b2e5485fdf	Bu <color=#fdcd01>geçersiz bir karo konumu</color>.
+626	Text.Editor.BrushError.NoClearance	df2ca519a883	Yakındaki bir eşyanın <color=#fdcd01>boş alana ihtiyacı var</color>.
+627	Text.Editor.BrushError.InsideRequired	4e8b22b9cdc3	Bu eşya bir <color=#fdcd01>İçerisi</color> zemin karosunun üstüne yerleştirilmelidir.
+628	Text.Editor.BrushError.InsideAboveRequired	907154fff321	Bu karo konumunun <color=#fdcd01>üstünde</color> bir <color=#fdcd01>İçerisi</color> zemin karosu olmalı.
+629	Text.Editor.BrushError.InsideBelowRequired	83f6c004e613	Bu karo konumunun <color=#fdcd01>altında</color> bir <color=#fdcd01>İçerisi</color> zemin karosu olmalı.
+630	Text.Editor.BrushError.OutsideRequired	1a75b13805d2	Bu eşya bir <color=#fdcd01>Dışarısı</color> zemin karosunun üstüne yerleştirilmelidir.
+631	Text.Editor.BrushError.OutsideAboveRequired	018a9c98c3db	Bu karo konumunun <color=#fdcd01>üstünde</color> bir <color=#fdcd01>Dışarısı</color> zemin karosu olmalı.
+632	Text.Editor.BrushError.OutsideBelowRequired	8c9203e23969	Bu karo konumunun <color=#fdcd01>altında</color> bir <color=#fdcd01>Dışarısı</color> zemin karosu olmalı.
+633	Text.Editor.BrushError.Blocked	064082a59f47	Seçili karoda zaten bir nesne var.
+634	Text.Editor.BrushError.BlockedBelow	8575c114dcbb	<color=#fdcd01>Alt</color> kattaki bir <color=#fdcd01>Nesne</color> ya da <color=#fdcd01>Oda</color> bu konuma yerleştirmeyi engelliyor.
+635	Text.Editor.BrushError.BlockedAbove	4b39f61a5959	<color=#fdcd01>Üst</color> kattaki bir <color=#fdcd01>Nesne</color> ya da <color=#fdcd01>Oda</color> bu konuma yerleştirmeyi engelliyor.
+636	Text.Editor.BrushError.RoomBlocked	064082a59f47	Seçili karoda zaten bir nesne var.
+637	Text.Editor.BrushError.OutOfBounds	4c9f3d97ffc9	Bu karo konumu <color=#fdcd01>sınırların dışında</color>.
+638	Text.Editor.BrushError.OutOfStock	fcfdd525f779	Bölümünde bunlardan koyabileceğin en fazla sayıya ulaştın.
+639	Text.Editor.BrushError.InvalidFloor	c94f3ca01f85	Bu Oda şu an seçili kata yerleştirilemez.
+641	Text.Editor.Copy	dc26bc50abf8	KOPYALA
+642	Text.Editor.Copy.Message	b5c1a3add4b1	Bu bloğu çizim fırçan olarak ayarla.
+643	Text.Editor.Delete.Message	feb52ba4d17e	Bu bloğu bölümünden sil.
+644	Text.Editor.Move	fa865b0f430f	TAŞI
+645	Text.Editor.Move.Message	c1e21769a4ee	Taşıyabilmek için bu bloğu yerden al.
+647	Text.Escape.Submarine.ProximityDialogue	17f903daf500	Tek başıma gidemem!
+649	Text.HowToplayEditor.Title_01	52a614e8f139	Temel Kontroller
+650	Text.HowToplayEditor.Instruction_001	40316e67e155	[Sol Fare Tuşu] – Seç / Yerleştir
+651	Text.HowToplayEditor.Instruction_002	739289dcda6b	[Sağ Fare Tuşu] – Sil
+652	Text.HowToplayEditor.Instruction_003	d9e31eb6a352	[Orta Fare Tuşu] / [W, A, S, D] – Kamerayı kaydır
+653	Text.HowToplayEditor.Instruction_004	3452dfcbe231	[TAB] – Geçerli Odaların / Nesnelerin farklı dönüşlerini ya da çeşitlerini seç
+654	Text.HowToplayEditor.Instruction_005	d54a2ac9ea09	[ESC] – Karo seçimini kaldır
+655	Text.HowToplayEditor.Title_02	a4bd5e1e8eec	Zemin karoları
+656	Text.HowToplayEditor.Instruction_006	6de5bcf95b22	“İçerisi” ve “Dışarısı” menüleri hapishanenin her katına boyanabilecek karoları içerir.
+657	Text.HowToplayEditor.Instruction_007	b89ae48e2429	Karonun nereye uygulanacağını gösteren bir seçim alanı oluşturmak için sol tıklayıp sürükle. Onaylamak için fare tuşunu bırak.
+658	Text.HowToplayEditor.Instruction_008	823f2f8d185b	Üst katlara inşa edebilmek için seçili karo konumunun altındaki katta bir “İçerisi” karosu olmalı.
+659	Text.HowToplayEditor.Title_03	bd32f6cedb5f	Odalar
+660	Text.HowToplayEditor.Instruction_009	8cf5ceb4cb7d	“Odalar” menüsünde önceden tasarlanmış çeşitli odalar bulunur.
+661	Text.HowToplayEditor.Instruction_010	2b5b0ebbb9e0	Odalar, menüden bir oda seçip istediğin yere sol tıklayarak hapishaneye yerleştirilir.
+662	Text.HowToplayEditor.Instruction_011	fc7e460c54a3	Bazı odalar zorunludur. Bunlar “Kontrol Listesi” menüsünde (sağ alt köşe) listelenir ve doğrudan bu menüden seçilebilir.
+663	Text.HowToplayEditor.Instruction_012	2447466ec855	Odaların değiştirilemeyeceğini ve içlerine nesne eklenemeyeceğini unutma.
+664	Text.HowToplayEditor.Title_04	de5236ee1561	Nesneler
+665	Text.HowToplayEditor.Instruction_013	7001c393fb59	İşlevsel ve dekoratif nesneler “Nesneler” menüsünde bulunur.
+666	Text.HowToplayEditor.Instruction_014	89e942d5d566	Nesneler, menüden bir nesne seçip istediğin karoya sol tıklayarak hapishaneye yerleştirilir.
+667	Text.HowToplayEditor.Instruction_015	c4c810f956a8	Her karoda yalnızca tek bir nesne olabilir.
+668	Text.HowToplayEditor.Instruction_016	63210370df7c	Bazı nesneler birden fazla kata yayılır (örneğin “Merdiven”).
+669	Text.HowToplayEditor.Title_05	3f00c07e2b10	Kaçışlar
+670	Text.HowToplayEditor.Instruction_017	ee9da738598c	Oyuncular hapishanenin çevresinden kaçabilir.
+671	Text.HowToplayEditor.Instruction_018	ad5c4dfe9d24	Hapishanenin etrafına “Su” koyarak oyuncuların çevreden kaçmasını engelle. Su “Dışarısı” menüsünde bulunur.
+672	Text.HowToplayEditor.Instruction_019	cbe6ae03e50f	Hapishanene kaçış araçları yerleştirilebilir. Bunlar “Odalar” menüsünde bulunur.
+673	Text.HowToplayEditor.Title_06	f20080f98770	Katlar
+674	Text.HowToplayEditor.Instruction_020	97343f210b68	O katı düzenlemeye başlamak için Kat Menüsü'ndeki (sağ üst köşe) düğmelerden birine tıkla.
+675	Text.HowToplayEditor.Instruction_021	efb4f85b71b0	“Kat 2” ve “Çatı” üzerine ancak altında “İçerisi” karoları varsa inşa edilebilir (katlar arasındaki “Havalandırma” katmanları hariç).
+676	Text.HowToplayEditor.Instruction_022	b86ec03b42e9	Bazı Karolar/Odalar/Nesneler yalnızca belirli katlara yerleştirilebilir.
+677	Text.HowToplayEditor.Title_07	ca854cecffbc	Havalandırmalar
+678	Text.HowToplayEditor.Instruction_023	c12a2a4d83db	“Havalandırma” katmanları sağ üstteki menüden seçilebilir.
+679	Text.HowToplayEditor.Instruction_024	62cbc669975f	“İçerisi” menüsünden “Havalandırma” karosunu seçip düzenini çizerek havalandırmanı oluştur.
+680	Text.HowToplayEditor.Instruction_025	210676162858	“Havalandırma” karosunu yerleştirebilmek için seçili karonun altında bir “İçerisi” alanı olmalı.
+681	Text.HowToplayEditor.Instruction_026	8ce5ec54c97e	“Nesneler” menüsündeki “Havalandırma Kapağı” nesnesini kullanarak giriş/çıkış noktaları oluştur. Havalandırma kapaklarının altındaki katta boş alan olmalı.
+682	Text.HowToplayEditor.Title_08	aa8f3790a6a1	Merdivenler
+683	Text.HowToplayEditor.Instruction_027	d09966ba906f	“Merdiven” “Nesneler” menüsünde bulunur.
+684	Text.HowToplayEditor.Instruction_028	9423fc38436d	Düzenlediğin kata bağlı olarak merdivenin hangi yöne gideceğini (yukarı ya da aşağı) seçebilirsin.
+685	Text.HowToplayEditor.Instruction_029	6386f9071bb2	Seçtikten sonra [TAB] tuşuna basarak merdivenin dönüşünü seçebilirsin.
+686	Text.HowToplayEditor.Instruction_030	f9ced81d04a2	Merdiven, etkilenen iki katta da otomatik olarak bir merdiven boşluğu oluşturur. Bu yüzden iki katta da boş alan olmalı.
+687	Text.HowToplayEditor.Title_09	0b5baf309897	Program
+688	Text.HowToplayEditor.Instruction_031	27cb13be37c3	Hapishanenin saatlik programını “Program” menüsünden özelleştirebilirsin.
+689	Text.HowToplayEditor.Instruction_032	15e87e10351d	Bazı program dilimleri hapishanene belirli bir “Oda” yerleştirmeni gerektirir. Bu şart “Kontrol Listesi” menüsünde belirtilir.
+690	Text.HowToplayEditor.Title_10	4ea6bdd39b0d	Eşya Setleri
+691	Text.HowToplayEditor.Instruction_033	465da8c297b3	Bazı odalarda (örneğin “Mahkûm Hücresi”) bir “Masa” nesnesi bulunur.
+692	Text.HowToplayEditor.Instruction_034	077da70161c0	Bu masaların içeriğini “Ayarlar” menüsünde masalara dağıtılacak farklı eşya grupları seçerek değiştirebilirsin.
+693	Text.HowToplayEditor.Instruction_035	6ee8020132c6	Seçtiğin kategorilerin masa içeriklerinin yalnızca bir kısmını etkileyeceğini unutma.
+694	Text.HowToplayEditor.Title_11	b785ba115c2c	Hapishaneni kaydetmek
+695	Text.HowToplayEditor.Instruction_036	081c7da1210a	“Dosya Yönetimi” düğmesine tıklayarak hapishaneni kaydedebilirsin.
+696	Text.HowToplayEditor.Instruction_037	c5ccf8926245	“Kaydet” mevcut kayıt dosyanın (varsa) üzerine yazar.
+697	Text.HowToplayEditor.Instruction_038	1ae78be57784	“Yeni Kayıt” hapishanen için yeni bir kayıt dosyası oluşturur.
+698	Text.HowToplayEditor.Instruction_039	4855a973ed69	Hapishanenin adını, açıklamasını ve görselini “Bilgi” menüsünden değiştir.
+699	Text.HowToplayEditor.Title_12	922e4e37cedd	Hapishaneni önizlemek
+700	Text.HowToplayEditor.Instruction_040	e15b9fc9ec4a	“Hapishane Kontrolü” düğmesine tıklayarak hapishaneni önizleme modunda oynayabilirsin (yalnızca tek oyunculu).
+701	Text.HowToplayEditor.Instruction_041	5df6cd7a6167	Hapishanendeki olası hatalar konusunda uyarılırsın. Bu hatalardan bazıları, oynayabilmen için hapishanende değişiklik yapmanı gerektirir.
+702	Text.HowToplayEditor.Title_13	bcf25ab3e8a4	Hapishaneni yayımlamak
+703	Text.HowToplayEditor.Instruction_042	cf501331f854	“Hapishane Kontrolü” düğmesine tıklayarak hapishaneni yayımlayabilirsin.
+704	Text.HowToplayEditor.Instruction_043	e8775726ab5f	Hapishanendeki olası hatalar konusunda uyarılırsın. Bu hatalardan bazıları, yayımlayabilmen için hapishanende değişiklik yapmanı gerektirir.
+705	Text.HowToplayEditor.Instruction_044	5be7dc7cce45	Yayımlama ayarlarını düzenle ve “Yayımla”yı seç.
+706	Text.HowToplayEditor.Title_14	44a99da349f3	Özel hapishaneleri oynamak
+707	Text.HowToplayEditor.Instruction_045	6e1e09a84d6a	Bir hapishaneyi yayımladığında onu [Özel Hapishaneler > Hapishanelerim] menüsünden tek başına ya da arkadaşlarınla oynayabilirsin.
+708	Text.HowToplayEditor.Instruction_046	49c4bf3e13b1	Steam Atölyesi sayfasından topluluk hapishanelerine abone ol ve onlara [Özel Hapishaneler > Abone Olunanlar] menüsünden eriş.
+709	Text.HowToplayEditor.Instruction_047	3127f19b4cc3	[Özel Hapishaneler > Oyunlara Göz At] menüsünden özel hapishane oturumlarına göz at ve katıl.
+711	Text.HowToplayEditor.Instruction_008b	9afd4f197a21	Gözetleme kuleleri yalnızca "Dışarısı" zemin karolarında duran mahkûmlara ateş eder.
+713	Text.Editor.Menu.HelpUpper	37a6760fa43c	YARDIM
+716	Text.Menu.NewAddOn	41510ab227ac	Yeni Eklenti Mevcut
+717	Text.Menu.Editor.Welcome	e37d61a752f0	HAPİSHANE EDİTÖRÜ
+719	Text.Editor.MyPrisonsInfo	faed07cd9cae	Kendi özel hapishanelerini yarat ve oyna. Diğer oyuncularla oynamak için Steam Atölyesi üzerinden paylaş ve sunucu ol.
+722	Text.Editor.RS.Stone_01.Name	e742ee620483	Taşlar
+723	Text.Editor.RS.Cactus_01.Name	d3ba9ece936f	Kaktüs
+724	Text.Editor.RS.HayCart.Name	7a4c9f562bf1	Saman Arabası
+725	Text.Editor.RS.HayBale.Name	439f5c5cc672	Saman Balyası
+726	Text.Editor.RS.HayPile.Name	3020a040b088	Saman Yığını
+727	Text.Editor.RS.WoodenChair.Name	0a1446e217cd	Ahşap Sandalye
+728	Text.Editor.RS.Plant_Tall.Name	22778a741ee2	Uzun Bitki
+729	Text.Editor.RS.HorseTieUp.Name	58ca033f248b	At Bağlama Direği
+730	Text.Editor.RS.Barrel.Name	944b38f979b8	Ahşap Fıçı
+731	Text.Editor.RS.Skull.Name	67c9a72e7b8b	Hayvan Kafatası
+732	Text.Editor.RS.SignpostSkull.Name	f6db456e8d14	Uyarı Tabelası
+733	Text.Editor.RS.Trough.Name	00d85ce1af46	Yalak
+734	Text.Editor.RS.Dead_Bush.Name	a3c68a0316c8	Kuru Çalı
+735	Text.Editor.RS.DeadTree_01.Name	ff7ecd83b836	Kuru Ağaç
+736	Text.Editor.RS.GuardTowerTile.Name	6355d6a5eee2	Ahşap Gözetleme Kulesi
+737	Text.Editor.RS.Guard.Name	33f3830cb9a5	Şerif Gardiyan
+739	Text.Editor.RS.Stone_01.Desc	668ad4b096fe	Sakarlar için tökezleme tehlikesi.
+740	Text.Editor.RS.Cactus_01.Desc	515ad1e85fab	Sarılmaya kalkma.
+741	Text.Editor.RS.HayCart.Desc	7cf1cd523c71	Bir araba… samanla dolu.
+742	Text.Editor.RS.HayBale.Desc	9f693da46597	Saman balyaları.
+743	Text.Editor.RS.HayPile.Desc	e1b1b6fbb7f1	Bir saman yığını.
+744	Text.Editor.RS.WoodenChair.Desc	2dc407639b2e	Bele pek desteği yok. Enerji toplamak için otur.
+745	Text.Editor.RS.Plant_Tall.Desc	4fabfb2e6548	Güzel, uzun bir bitki.
+746	Text.Editor.RS.HorseTieUp.Desc	105819d22ac1	Atını bağlamak için birebir. At dahil değildir.
+747	Text.Editor.RS.Barrel.Desc	7cdaee06db36	Boş, sormadan söyleyeyim.
+748	Text.Editor.RS.Skull.Desc	c02b4f15052a	Kimliği belirsiz hayvan kalıntıları.
+749	Text.Editor.RS.SignpostSkull.Desc	e7d24e292587	Uyarıldın!
+750	Text.Editor.RS.Trough.Desc	d910214503ca	Yarı yemek kabı, yarı küvet.
+751	Text.Editor.RS.Dead_Bush.Desc	f613828262b9	Berbat bir saklanma yeri olur.
+752	Text.Editor.RS.DeadTree_01.Desc	fbd38c878050	Birisi buna iyi bakmamış.
+753	Text.Editor.RS.GuardTowerTile.Desc	ee912f50d562	Bu adamlar azgın mahkûmları vurur. Geceleri projektörlerden uzak dur.
+754	Text.Editor.RS.Guard.Desc	dec12bf435d7	Esir almazlar. Aslında tam olarak yaptıkları şey bu.
+756	Text.Editor.RS.WallTileWhite.Name	5de0e4218ebf	Beyaz Taş Duvar
+757	Text.Editor.RS.RoofTile.Name	d747a5f0f040	Beyaz Çatı
+758	Text.Editor.RS.DryLandLight.Name	5405932365e0	Kuru Toprak (Açık)
+759	Text.Editor.RS.DryLandDark.Name	c2df540cb727	Kuru Toprak (Koyu)
+760	Text.Editor.RS.Sand.Name	82855c11ae69	Kum
+761	Text.Editor.RS.WhiteTile.Name	38bba19ea987	Beyaz Mozaik
+762	Text.Editor.RS.WoodenFloorLarge.Name	cab32e22dc9a	Ahşap Döşeme
+764	Text.Editor.RS.WallTileWhite.Desc	c0a38e448c29	Öğle vakti kavurucu sıcağı yansıtmak için birebir. Delme aletleriyle hasar görebilir.
+765	Text.Editor.RS.RoofTile.Desc	535a2cb40508	Uzun süre bu kadar temiz kalmaz.
+766	Text.Editor.RS.DryLandLight.Desc	5943f78fda0a	Parlak ama cansız bir zemin.
+767	Text.Editor.RS.DryLandDark.Desc	64c3c3a0ac29	Tozlu, kirli ve çorak.
+768	Text.Editor.RS.Sand.Desc	646a1bbb9765	Kumu sevmem. Kaba, sert ve sinir bozucu.
+769	Text.Editor.RS.WhiteTile.Desc	1ebc8582a698	Kirin saklanacak yeri yok.
+770	Text.Editor.RS.WoodenFloorLarge.Desc	6e0e64beeabf	Kıymık dolu.
+772	Text.Editor.WallTile.Name	1ed54c1a20a4	Kırmızı tuğla duvar
+774	Text.Editor.Filter.CenterPerks	2aa4dde4a662	Center Perks
+775	Text.Editor.Filter.Rattlesnake	c2740c6ad60d	Rattlesnake Springs
+776	Text.Editor.Filter.Theme	efb52e7172b7	Tema
+778	Text.Editor.MusicTheme	01883fcb47a9	Hapishane Müzikleri
+779	Text.Editor.PrisonOutfits	1f7f8b549ee4	Hapishane Kıyafetleri
+781	Text.Editor.UpsellHeader01	2f7b335f8aea	Hapishane Editörü Güncellemesi
+782	Text.Editor.UpsellHeader02	e7cfc4146bf6	Rattlesnake Springs Paketi
+783	Text.Editor.UpsellBody01	767caafec97a	Yeni Rattlesnake Springs Nesneleri, Zemin Karoları ve Odalarıyla mahkûmlarına bir manzara değişikliği ısmarla! Kendine özgü bir ceza karışımı yaratmak için yeni ve mevcut eşyaları dilediğin gibi karıştır! Mevcut hapishanelerine bir kat boya at ya da baştan çizim masasına otur.
+785	Text.Editor.PrisonSoundtrackDesc	fbc10bb6842c	En sevdiğin hapishane temasının müzikleriyle havayı belirle.
+786	Text.Editor.PrisonOutfitsDesc	fef2a70f85ed	Mahkûmlara ve gardiyanlara en sevdiğin hapishane temasının kıyafetlerini giydir.
+792	Text.Editor.Zone.GymEquipment.Name	b5583225b820	Spor Aleti
+793	Text.Editor.Zone.SecurityWorkstation.Name	c0f2662e4f79	Güvenlik İş İstasyonu
+794	Text.Editor.Zone.HeartMonitor.Name	2a3c550eded3	Kalp Monitörü
+795	Text.Editor.Zone.GuardBed.Name	32d38b52e0c6	Gardiyan Yatağı
+796	Text.Editor.Zone.InmateBed.Name	646feb5a17ec	Mahkûm Yatağı
+797	Text.Editor.Zone.SolitaryBed.Name	ed4b108b929b	Tecrit Yatağı
+798	Text.Editor.Zone.InfirmaryBed.Name	385dafd80ece	Revir Yatağı
+799	Text.Editor.Zone.GuardLocker.Name	01a0974aa63d	Gardiyan Dolabı
+800	Text.Editor.Zone.MaintenanceDesk.Name	290d1c4c14f0	Bakım Masası
+801	Text.Editor.Zone.DogKennel.Name	d0d71932d177	Köpek Kulübesi
+802	Text.Editor.Zone.FeedingMat.Name	127caab58307	Mama Altlığı
+803	Text.Editor.Zone.AlertStation.Name	abab00b7d954	Alarm İstasyonu
+804	Text.Editor.Zone.ContrabandDesk.Name	be307199f77f	Kaçak Eşya Masası
+805	Text.Editor.Zone.DrainageHole.Name	af46187ad531	Gider Deliği
+806	Text.Editor.Zone.Generator.Name	1ade60abe93f	Jeneratör
+807	Text.Editor.Zone.FoodSmoker.Name	d5574de1a442	Et Tütsüleme Fırını
+808	Text.Editor.Zone.Oven.Name	47e7bdb23fe4	Fırın
+809	Text.Editor.Zone.RangeCooker.Name	51c910760f68	Ocaklı Fırın
+810	Text.Editor.Zone.Sink.Name	35d866910e25	Lavabo
+811	Text.Editor.Zone.LargeCabinet.Name	2458b36649f1	Büyük Dolap
+812	Text.Editor.Zone.MedicDesk.Name	a4743bd008f0	Sağlıkçı Masası
+813	Text.Editor.Zone.KitchenWorksurface.Name	5df35dbd8e84	Mutfak Tezgâhı
+814	Text.Editor.Zone.SmallWorksurface.Name	0a073bae90b8	Küçük Tezgâh
+815	Text.Editor.Zone.Fridge.Name	123cf5bddaca	Buzdolabı
+816	Text.Editor.Zone.BlacksmithFinishedContainer.Name	2fa9699c2b94	Kutu (Demircilik)
+817	Text.Editor.Zone.BlacksmithMaterials.Name	ae06fc70819b	Malzemeler (Demircilik)
+818	Text.Editor.Zone.BlacksmithMachine.Name	7c47a4c17084	Makine (Demircilik)
+819	Text.Editor.Zone.WoodworkFinishedContainer.Name	64d34fd3db9e	Kutu (Marangozluk)
+820	Text.Editor.Zone.WoodworkMaterials.Name	17a39ffff177	Malzemeler (Marangozluk)
+821	Text.Editor.Zone.WoodworkMachine.Name	f8d49ce421ef	Makine (Marangozluk)
+822	Text.Editor.Zone.RedArrowMarkings.Name	c24c04006e7e	Kırmızı Ok İşareti
+823	Text.Editor.Zone.FloorCrack.Name	9338fdd3bcaf	Zemin Çatlağı
+824	Text.Editor.Zone.WhiteFloorMarkings.Name	28b52b51ad16	Beyaz Zemin İşareti
+825	Text.Editor.Zone.WaterPatch.Name	742ad82df3fa	Toprak Lekesi
+826	Text.Editor.Zone.WaterSpill.Name	56548f4cff14	Su Birikintisi
+827	Text.Editor.Zone.LogPile.Name	1dff37dc76a5	Kütük Yığını
+828	Text.Editor.Zone.MotorbikeEscape.Name	7c2f0207d016	Kaçış (Motosiklet)
+829	Text.Editor.Zone.CarEscape.Name	193b5c2da367	Kaçış (Araba)
+830	Text.Editor.Zone.VanEscape.Name	d0baaeb932fe	Kaçış (Minibüs)
+831	Text.Editor.Zone.BoatEscape.Name	2884a2ac5e67	Kaçış (Tekne)
+832	Text.Editor.Zone.SpeedboatEscape.Name	85275428642c	Kaçış (Jet Ski)
+833	Text.Editor.Zone.HelicopterEscape.Name	8c3f150e56de	Kaçış (Helikopter)
+834	Text.Editor.Zone.Shower.Name	01db9e7c1967	Duş
+835	Text.Editor.Zone.JobNoticeBoard.Name	c62b1694f4d5	İş İlan Panosu
+836	Text.Editor.Zone.BlacksmithTutorialBoard.Name	08ec5ce4a9e0	Demircilik Eğitim Panosu
+837	Text.Editor.Zone.WoodworkTutorialBoard.Name	e50d2d9a32fa	Marangozluk Eğitim Panosu
+838	Text.Editor.Zone.GeneratorSwitch.Name	f288d39fa129	Jeneratör Şalteri
+839	Text.Editor.Zone.RollCallPosition.Name	d2530bf365c5	Sayım Noktası
+840	Text.Editor.Zone.RollCallPositionX1.Name	eb87e9c66fb4	Sayım Noktası (x1)
+841	Text.Editor.Zone.RollCallPositionX6.Name	55534039875b	Sayım Noktası (x6)
+842	Text.Editor.Zone.JobOfficeCounter.Name	c8fe7fd4f41b	İş Ofisi Tezgâhı
+843	Text.Editor.Zone.CellBars.Name	8698b2c9a2d1	Hücre Parmaklıkları
+845	Text.Editor.Zone.GymEquipment.Desc	e4584aa3d6d4	Güç ve Kondisyonunu artırmak için kullan.
+846	Text.Editor.Zone.SecurityWorkstation.Desc	69c6d05a9ade	Sıkı şifre korumalı. Çoğunlukla Solitaire oynamak için kullanılır.
+847	Text.Editor.Zone.HeartMonitor.Desc	8183458b9c83	Mahkûmlardan herhangi birinin kalbi olsaydı işe yarardı!
+848	Text.Editor.Zone.GuardBed.Desc	863c5f2553c2	Yeni yıkanmış çarşaflarıyla gelir. Enerji toplamak için üstüne uzan.
+849	Text.Editor.Zone.InmateBed.Desc	8be3d7fc5c03	Vakit geçirmenin harika bir yolu. Enerji toplamak için üstüne uzan.
+850	Text.Editor.Zone.SolitaryBed.Desc	8234769023c0	Yatak diye zor geçer. Enerji toplamak için üstüne uzan.
+851	Text.Editor.Zone.InfirmaryBed.Desc	d296975bd5eb	Bu rahatlık için neredeyse dayak yemeye değer. Enerji toplamak için üstüne uzan.
+852	Text.Editor.Zone.GuardLocker.Desc	ef385625e802	Çünkü gardiyanların da hapishane dışında bir hayatı var.
+853	Text.Editor.Zone.MaintenanceDesk.Desc	36aef01b98a5	İhtiyacın olan aleti asla bulamazsın!
+854	Text.Editor.Zone.DogKennel.Desc	f26fa4dc5a4a	Köpeklerin uyuduğu yer.
+855	Text.Editor.Zone.FeedingMat.Desc	f26db758efbc	Bir köpeğin en sevdiği yer!
+856	Text.Editor.Zone.AlertStation.Desc	2ab019eedd5d	Kazıların bildirilmesin istiyorsan gardiyanları bu makineden uzak tut.
+857	Text.Editor.Zone.ContrabandDesk.Desc	438efcbf6a94	Muhtemelen mahkûmların ulaşamayacağı bir yerde tutulmalı! İçinde el konulan eşyalar var.
+858	Text.Editor.Zone.DrainageHole.Desc	739a1c5550d6	Saçla tıkanmış.
+859	Text.Editor.Zone.Generator.Desc	9a1208c734cf	Yakındaki bir Jeneratör Şalteri ile eşleştir. Hapishanenin güvenlik ekipmanına güç sağlamak için hayati önem taşır.
+860	Text.Editor.Zone.FoodSmoker.Desc	9bf853a7ccce	En sıradan yemeklere bile lezzet katar!
+861	Text.Editor.Zone.Oven.Desc	c586591653bd	Olağanüstü vasat yemekler üretir!
+862	Text.Editor.Zone.RangeCooker.Desc	bf6d2bfe143e	Aşçıları iyi gösteren pahalı ekipman!
+863	Text.Editor.Zone.Sink.Desc	791dac7d4df9	Bulaşık sırası kimde?
+864	Text.Editor.Zone.LargeCabinet.Desc	d43340d5493e	Gereğinden büyük ve içinde önemli hiçbir şey yok.
+865	Text.Editor.Zone.MedicDesk.Desc	73c41c763589	Al götür tıbbi malzeme!
+866	Text.Editor.Zone.KitchenWorksurface.Desc	3954fb45930a	Son teknoloji yemek hazırlama yüzeyi.
+867	Text.Editor.Zone.SmallWorksurface.Desc	ef89d3493852	En küçük çalışma alanlarına bile sığar.
+868	Text.Editor.Zone.Fridge.Desc	eb6d28d8b6fd	İçi asla kaliteli ürünle dolmaz.
+869	Text.Editor.Zone.BlacksmithFinishedContainer.Desc	dbe3da17171d	Hatıra Tabaklarını tutar. Demircilik işi için kullanılır.
+870	Text.Editor.Zone.BlacksmithMaterials.Desc	724e76c0ddee	Metal Levhalar içerir. Demircilik işi için kullanılır.
+871	Text.Editor.Zone.BlacksmithMachine.Desc	dc8c60ec5fe9	Tavlama Makinesi. Demircilik işi için kullanılır.
+872	Text.Editor.Zone.WoodworkFinishedContainer.Desc	fffc253d5a63	Mobilyaları tutar. Marangozluk işi için kullanılır.
+873	Text.Editor.Zone.WoodworkMaterials.Desc	5d0c59ec5204	Mobilya malzemeleri içerir. Marangozluk işi için kullanılır.
+874	Text.Editor.Zone.WoodworkMachine.Desc	24d1802ee910	Cila Makinesi. Marangozluk işi için kullanılır.
+875	Text.Editor.Zone.RedArrowMarkings.Desc	80dd3251a2c5	Yol gösteren zemin işaretleri.
+876	Text.Editor.Zone.FloorCrack.Desc	9a84b2f35210	Birinin bunu doldurması lazım.
+877	Text.Editor.Zone.WhiteFloorMarkings.Desc	099b9dbe71f5	Bazen bir çizgi çekmek en iyisidir.
+878	Text.Editor.Zone.WaterPatch.Desc	9a556e815454	Ne rezalet!
+879	Text.Editor.Zone.WaterSpill.Desc	7225d4f8faa1	Birinin bunu gerçekten temizlemesi lazım!
+880	Text.Editor.Zone.LogPile.Desc	c5952ff847b6	Yeni kesilmiş kütüklerden gerçekten düzgün bir yığın.
+881	Text.Editor.Zone.MotorbikeEscape.Desc	45a11b880f1d	Tarzınla bas git! Hapishaneden kaçmak için kullan.
+882	Text.Editor.Zone.CarEscape.Desc	6c34c293d360	Buradan çıkış biletin! Hapishaneden kaçmak için kullan.
+883	Text.Editor.Zone.VanEscape.Desc	7aa74dc6627e	Hantal ama güvenilir! Hapishaneden kaçmak için kullan.
+884	Text.Editor.Zone.BoatEscape.Desc	4888125e9078	Gün batımına doğru yelken aç! Hapishaneden kaçmak için kullan.
+885	Text.Editor.Zone.SpeedboatEscape.Desc	8fbff590723b	Yunustan sonraki en iyi şey! Hapishaneden kaçmak için kullan.
+886	Text.Editor.Zone.HelicopterEscape.Desc	b14cae479de0	Şık bir kaçış! Hapishaneden kaçmak için kullan.
+887	Text.Editor.Zone.Shower.Desc	e830bbd6739d	İyi bir günde su o kadar da soğuk değildir! Enerji toplamak için kullan.
+888	Text.Editor.Zone.JobNoticeBoard.Desc	c5a7e4e69968	Hapishanedeki işlerin ve bunlardan kimin sorumlu olduğunun listesi.
+889	Text.Editor.Zone.BlacksmithTutorialBoard.Desc	75eef6849852	Demircilik işinin nasıl yapılacağını anlatır.
+890	Text.Editor.Zone.WoodworkTutorialBoard.Desc	15caf3d455e2	Marangozluk işinin nasıl yapılacağını anlatır.
+891	Text.Editor.Zone.GeneratorSwitch.Desc	5677c3fa25e8	Yakındaki Jeneratörü kapatır. Hapishanenin güvenlik ekipmanının elektriğini kesmek için kullan.
+892	Text.Editor.Zone.RollCallPosition.Desc	7f010f2ee178	Mahkûmlar Sayım sırasında bu noktalarda toplanır.
+893	Text.Editor.Zone.JobOfficeCounter.Desc	326d35ab0d4b	Oturup sohbet etmek için para al. İş bulmaktan kolay!
+894	Text.Editor.Zone.CellBars.Desc	441c6885d822	Mahkûmlara dayanıklı çelik parmaklıklar.
+895	Text.Editor.Zone.Error.IncorrectQuantity	3c906e939e8b	Gerekli nesnelerden birinin ya da birkaçının miktarı geçersiz.
+896	Text.Editor.Zone.Error.InsideOutside	b175595f3f66	Bu Bölgedeki Zemin Karolarının hepsi aynı türde (İçerisi ya da Dışarısı) olmalı.
+897	Text.Editor.Zone.Error.BlockedObject	3bcd3631ac1b	Gerekli bir nesneye Sayım Bölgesi'nden ulaşılamıyor.
+898	Text.Editor.Zone.Error.HalfInAndOut	b30d181e62c7	Gerekli nesneler Bölge sınırını aşmamalı.
+899	Text.Editor.Zone.Error.IslandsNotAllowed	ccf498994010	Bölgeler tek ve kesintisiz bir alandan oluşmalı.
+900	Text.Editor.Zone.Error.HolesNotAllowed	68c4e75404f5	Bölgelerin ortasında boşluk olmamalı.
+901	Text.Editor.Zone.Error.BrushOverZone	077d522a2558	Bu odadaki Bölge başka bir bölgenin üzerine yazılamaz.
+902	Text.Editor.Zone.Error.OverEmptySpace	8254a654202a	Bölgeler yalnızca Zemin Karoları (İçerisi ya da Dışarısı) olan yerlerde oluşturulabilir.
+903	Text.Editor.Zone.Error.OverZone	1b216867665d	Bölgeler diğer Bölgelerle çakışamaz.
+904	Text.Editor.Error.TooManyRoomType	df3b23a19f8a	Bundan çok fazla var: %Object%
+906	Text.Editor.StopEditing.Message	7dd4e0a03aa0	Bu Bölgeyi düzenlemeyi bitir. Bu Bölgeyi daha sonra da düzenleyebilirsin.
+907	Text.Editor.StopEditing	f53c77d46abc	Düzenlemeyi Bitir
+909	Text.Editor.Zones	609ead4cc7eb	BÖLGELER
+910	Text.Editor.Structural	36d1bf59ffbb	YAPISAL
+912	Text.Editor.Zone.EditZone	1fceb1a32ce2	Bölgeyi Düzenle
+913	Text.Editor.Zone.DeleteZone	4aef25544d9f	Bölgeyi Sil
+914	Text.Editor.Zone.EditZone.Desc	54cb89beb24e	Bu Bölgenin şeklini düzenle. Bölgeler ortasında boşluk olmayan tek ve kesintisiz bir alandan oluşmalı.
+915	Text.Editor.Zone.DeleteZone.Desc	7801d36a7ec3	Bu Bölgeyi sil. Bölgenin içindekiler silinmez.
+916	Text.Editor.Zone.SetAsActiveZone	e427e8c1d6fa	Bu Bölgeyi seç.
+917	Text.Editor.Zone.DeselectZone	f4c2a8a92a17	Bu Bölgenin seçimini kaldır.
+919	Text.Editor.Zone.InsideDesc	7d8033da70e1	İçerisi zemin karoları üstlerindeki kata inşa etmeni sağlar.
+920	Text.Editor.Zone.OutsideDesc	1466e408d082	Dışarısı zemin karolarındaki mahkûmlar Işıklar Söndü'den sonra gözetleme kulesi projektörlerine yakalanabilir. Dışarısı zemin karosunun üstündeki kata inşa edemezsin.
+922	Text.Editor.Zone.CreateNewZone	6d68e62c6cb0	Yeni Bölge Oluştur
+923	Text.Editor.Zone.CurrentlySelected	ca56c0e6b807	MEVCUT SEÇİM
+924	Text.Editor.Zone.InvalidZoneDesc	76b503dbba2f	Bu Bölge geçersiz. Lütfen şu sorunları düzelt:
+925	Text.Editor.Zone.ValidZoneDesc	aed438a5fbf7	Bu Bölge tüm şartları karşılıyor!
+926	Text.Editor.Zone.NoZoneSelected	a70d6fbca884	Seçili Bölge Yok
+927	Text.Editor.Zone.SelectAZone	7eaddc8c449a	Bir Bölgeyi seçmek için Bölgenin simgesine tıkla ya da Bölgenin üstündeyken Orta Fare Tuşu'na bas.
+928	Text.Editor.Zone.RequiredObjects	373dbf1197d7	GEREKLİ
+929	Text.Editor.Zone.Recommended	baa505ce432c	ÖNERİLEN
+930	Text.Editor.Zone.RequiredDesc	fea700ddfe3f	Bölgenin geçerli olması için Bölgenin nesne şartlarını karşılamalısın.
+932	Text.Editor.Zone.Boundaries	4c51821e1f5e	SINIRLAR
+933	Text.Editor.Zone.Inside	39d82e239f2f	İÇERİSİ
+934	Text.Editor.Zone.Outside	0c2c025aa339	DIŞARISI
+936	Text.SelectZoneToCreate	5b8d3b65f21a	Bir Bölge Seç
+938	Text.Editor.Zone.ObjectFamily01	3673e8eff68b	TEMEL
+939	Text.Editor.Zone.ObjectFamily02	aebb0c2f98e8	EŞYA MASALARI
+940	Text.Editor.Zone.ObjectFamily03	732a0b332d5b	KAPILAR
+941	Text.Editor.Zone.ObjectFamily04	4feb338820f6	YATAKLAR
+942	Text.Editor.Zone.ObjectFamily05	c3a409ae6f7e	GÜVENLİK
+943	Text.Editor.Zone.ObjectFamily06	42547366a65c	KAÇIŞLAR
+944	Text.Editor.Zone.ObjectFamily07	c7b278365543	İŞ
+945	Text.Editor.Zone.ObjectFamily08	51f6ddbdf027	MASALAR
+946	Text.Editor.Zone.ObjectFamily09	4708b8b31c3b	OTURMA
+947	Text.Editor.Zone.ObjectFamily10	eb03300faad8	BİTKİLER
+948	Text.Editor.Zone.ObjectFamily11	13a43ea25139	DEKORASYON
+949	Text.Editor.Zone.ObjectFamily12	f2f6f04b2fee	ZEMİN DEKORASYONU
+950	Text.Editor.Zone.ObjectFamily13	365feefa2df3	YÖNLENDİRME
+952	Text.Editor.Zone.Help.01	65fd08ff0524	Çoğu Odada bir Bölge bulunur. Bölgeler hapishanenin bölümlerinin işlevini belirlemeni sağlar.
+953	Text.Editor.Zone.Help.02	51069a0a48ab	Bölgeler hapishanenin bölümlerinin işlevini belirlemeni sağlar.
+954	Text.Editor.Zone.Help.03	48c7c1eda0d7	Bir Bölge oluşturmak için ya bir "Oda" yerleştir ya da "Bölgeler" menüsünden "Yeni Bölge Oluştur" düğmesini seç.
+955	Text.Editor.Zone.Help.04	5ce277a4650a	Bölgenin simgesi ve kenar rengi geçerli (mavi) ya da geçersiz (kırmızı) olduğunu gösterir. Seçili Bölgelerin kenarı sarıdır.
+956	Text.Editor.Zone.Help.05	ae9f33c6af5c	Bir Bölgeyi seçmek için simgesine tıkla ya da Orta Fare Tuşu'nu kullan. Böylece "Bölgeler" menüsünde Bölgenin şartlarını ve mevcut hatalarını görebilirsin.
+957	Text.Editor.Zone.Help.06	41fa8ea35d93	"Bölgeyi Düzenle" ve "Bölgeyi Sil" düğmelerine erişmek için imleci Bölgenin simgesinin üstüne getir.
+958	Text.Editor.ZoneFE.01	f854b0ffe4d0	Artık yeni "Bölgeler" özelliğiyle kendi Odalarını yaratabilir ya da mevcut olanları düzenleyebilirsin. Hapishanenin bölümlerinin işlevini belirlemek için Bölgeleri kullan.
+959	Text.Editor.ZoneFE.02	7baed917a0b8	Bölge Güncellemesi
+961	Text.Editor.Floor.VentsFamily	9fa42e01f197	HAVALANDIRMALAR
+962	Text.Editor.Zone.CreationInProgress	8d01e99d2c23	Bölge oluşturuluyor…
+964	Text.Editor.Zone.Legend.Delete	e2d0a54968ea	Sil
+965	Text.Editor.Zone.Legend.DrawMarquee	61517c08b3bf	Çiz
+966	Text.Editor.Zone.Legend.Deselect	142174c19457	Seçimi Kaldır
+967	Text.Editor.Zone.Legend.ZoneAdd	248c1555d5c3	Bölge alanına ekle
+968	Text.Editor.Zone.Legend.ZoneDelete	d972d78faf3c	Bölge alanını sil
+969	Text.Editor.Zone.Legend.ZoneSelectDeselect	68a13b46bd9a	Bölge Seç / Seçimi Kaldır
+970	Text.Editor.Zone.Legend.ZoneDeselect	ef5475c91533	Bölge Seçimini Kaldır
+971	Text.Editor.Zone.Legend.Place	e9463dccf054	Yerleştir
+972	Text.Editor.Zone.Legend.DrawZone	e886a2720845	Bölge Çiz
+973	Text.Editor.Zone.Legend.Select	2a78025de6aa	Seç
+974	Text.Editor.Zone.Legend.PanCameraHold	648684bbddf0	Kamerayı Kaydır (Basılı Tut)
+975	Text.Editor.Zone.Legend.DeleteArea	729ee82d20dc	Alanı Sil
+976	Text.Editor.Zone.Legend.DrawDrag	259c9581e55f	Alan Çiz
+977	Text.Editor.Zone.Legend.Cancel	19766ed6ccb2	İptal
+978	Text.Editor.Zone.Legend.ChooseVariation	3cb5a960b2b0	Sonraki Çeşit
+979	Text.Editor.Zone.Legend.Rotate	c3613b1704f5	Döndür
+980	Text.Editor.Zone.Legend.ZoomScroll	40f09c026244	Yakınlaştır (Tekerlek)
+982	Text.Editor.Zone.Help.07	40c56c3eeec1	"Yapısal" menüsünde "İçerisi" ve "Dışarısı" zemin karoları bulunur.
+983	Text.Editor.Zone.Help.08	caa7ad05278a	Bir Bölgeyi seçmek için simgesine tıkla ya da Orta Fare Tuşu'nu kullan.
+984	Text.Editor.Zone.Help.09	d989fa41fb8f	Hapishanenin etrafına "Su" koyarak oyuncuların çevreden kaçmasını engelle. Su "Yapısal" menüsünde bulunur.
+985	Text.Editor.Zone.Help.10	97a678cf2f2c	"Yapısal" menüsünden "Havalandırma" karosunu seçip düzenini çizerek Havalandırmanı oluştur.
+986	Text.Editor.Zone.Help.11	d5599d693884	Bazı Bölgeler zorunludur. Bunlar "Kontrol Listesi" menüsünde (sağ alt köşe) listelenir.
+987	Text.Editor.Zone.ErrorPreview.01	2bc3a49160e3	Yanlış Bölge miktarı: %Object%
+988	Text.Error.CantBeReached	dd7391b50d9b	Bölgeye ulaşılamıyor: %Object%
+989	Text.Error.Invalid	4ad7332e6de4	Geçersiz Bölge: %Object%
+990	Text.Error.Zone.ShowErrors	2671b8307f14	Bölge hatalarını görmek için tıkla.
+992	Text.Editor.Zone.InOutError_01	571961b867d9	Bu Bölge "Dışarısı" karolarından çok "İçerisi" karosu içerdiği için "İçerisi" ışıklandırmasıyla aydınlatılacak.
+993	Text.Editor.Zone.InOutError_02	0cf414b5f4c6	Bu Bölge "İçerisi" karolarından çok "Dışarısı" karosu içerdiği için "Dışarısı" ışıklandırmasıyla aydınlatılacak.
+994	Text.Editor.Zone.InOutWarning	e981ddae45d8	Uyarı
+996	Text.Editor.Toilet.Name	3e49ac277ce7	Tuvalet
+997	Text.Editor.Toilet.Desc	73f893556c0c	Klozete bir şeyler atıp sifon çekmek sık sık tıkanmaya yol açar.
+998	Text.Editor.Solitary_Potatoes.Name	61d3164b877d	Tecrit Patatesleri
+999	Text.Editor.Solitary_Potatoes.Desc	371955a98453	Bir patates, iki patates, üç patates, dört…
+1000	Text.Editor.Zone.InOutError_03	1f15c1de43c4	İçerisi Işıklandırması - Bu Bölgede Dışarısı karolarından çok İçerisi zemin karosu var.
+1001	Text.Editor.Zone.InOutError_04	1ef0ad63037d	Dışarısı Işıklandırması - Bu Bölgede İçerisi karolarından çok Dışarısı zemin karosu var.
+1002	Text.Editor.Zone.ClickSelectZone	18307091e6cf	Bölgeyi seçmek için tıkla.
+1003	Text.Editor.Zone.ClickDeselectZone	d56ac268ec70	Bölgenin seçimini kaldırmak için tıkla.
+1005	Text.Editor.ZonesLowerCase	a53aa373c5e2	Bölgeler
+1006	Text.Editor.Zones	609ead4cc7eb	BÖLGELER

@@ -1,0 +1,184 @@
+row	id	en_sha	tr
+3	&Text.Guards.FoodHall	0596a200aa81	*Öhö*
+4	&Text.Inmates.Banter	6e2656192116	Dünya'dan haber var mı?
+5	&Text.Guards.RollCallMain	1ef92de119d8	En ufak yaramazlıkta sizi bir sonraki gezegende indiririz
+6	&Text.Visitor.Leave	248ad1963b05	Neyse, benden bu kadar
+7	&Text.Inmates.Banter	f0ec24ed0460	Güya bu şey Kessel Rotası'nı 12 parsekten kısa sürede tamamlamış
+8	&Text.Visitor.Greet	05118172d84d	Sonunda geldik!
+9	&Text.Inmates.FoodHall	47ad073e5d76	En azından tadı kokusundan iyi
+10	&Text.Inmates.Banter	d8ecf115ed9f	Işınla beni aşağı…
+11	&Text.Guards.FoodHall	6e329f0413f9	Lezzetli yenilebilir harikalarla dolu bir kozmosa mı uçuruluyoruz?
+12	&Text.Inmates.Banter	777a4e5ab2e4	Kara delik, tam önümüzde!
+13	&Text.Visitor.Greet	a954bc13eb5f	Uzun kalamam, ocakta yumurtam var…
+14	&Text.Inmates.Banter	9d7ba305dac0	Bir asteroit kuşağından başarıyla geçme ihtimalimiz ne?
+15	&Text.Guards.FoodHall	7aaa276a8054	Hadi, elini çabuk tut
+16	&Text.Inmates.FoodHall	0bdd6c204f78	Bunu paket yapabilir misiniz?
+17	Text.Escape.Jetpack.Interact	1bb370243d79	Yerçekimini Kapat (Kaçış)
+18	&Text.Visitor.Greet	4a102b46d5f6	Seni beklettim mi?
+19	&Text.Guards.RollCallMain	c0f77ae72078	Sana çeneni kapamanı söylemedim mi?
+20	&Text.Guards.RollCallMain	39fa3ffe47fd	Ne kadar acınası olduğunun farkında mısın?
+21	&Text.Guards.FoodHall	6da92b52c250	Sana zorla yedirtme bana!
+22	&Text.Guards.RollCallMain	4b0064d297d8	Oksijeninizi kesmeye zorlamayın bizi!
+23	&Text.Guards.RollCallMain	0193fe67803e	Dünya seni sürgüne gönderdi
+24	&Text.Guards.FoodHall	97c6ddc5f42e	Dondurularak kurutulmuş uzay yemeğinizin tadını çıkarın!
+25	&Text.Guards.RollCallMain	001bddfc6d72	Bir sonraki yıldız kümesinden geçerken türbülans bekleyin
+26	&Text.Inmates.Banter	8b5c6aa8d8c8	Müthiş!
+27	Text.Escape.EscapePod.Interact	c9c23ce3651e	Kaçış Kapsülünü Tamir Et
+28	&Text.Inmates.FoodHall	6d926a6014a2	Bunun parasını geri al
+29	&Text.Inmates.FoodHall	46502997e740	Kurtul şundan!
+30	&Text.Visitor.Greet	cf7b12831988	Elimden geldiğince çabuk geldim
+31	Text.Escape.FixComputer.Stage1.Succeed	72b6af0ed782	Harika! Şimdi bir Enerji Modülü daha üretmem lazım!
+32	Text.Escape.EscapePod.Stage2.Succeed	f6deaafc0885	Harika! Şimdi bir Enerji Modülü üretme vakti!
+33	&Text.Visitor.Greet	e75398389833	Bu gemide hâlâ ışınlayıcı yok mu?
+34	&Text.Inmates.Banter	f56f67f634c3	Kafası uzayda gibi
+35	&Text.Inmates.Banter	f5f99788a6f9	Biraz boşluğa ihtiyacı olduğunu söyledi
+36	&Text.Guards.RollCallMain	c20ce5a72b51	Ağır olan el, sert olan darbe seni bulacak
+37	&Text.Visitor.Greet	25d2421f1066	Merhaba Dünyalı dostum!
+38	&Text.Inmates.Banter	7b6076a06142	İşte buradayım, teneke bir kutuda oturuyorum
+39	&Text.Inmates.Banter	d45e4fcb0aa3	Sıkı sarıl bana, bırakma
+40	&Text.Guards.FoodHall	a4a7a9bf928e	Umarım ağzımızda lokmayla bir göktaşına çarpmayız…
+41	&Text.Guards.RollCallMain	9888478fbe67	Kapıyı çalan benim!
+42	&Text.Visitor.Greet	a7977355b67e	Dünya'dan haber getirdim
+43	&Text.Visitor.Greet	6d28311cee78	Seni görmek için galaksiyi aştım
+44	Text.Escape.Jetpack.TooManyPlayers	6650babfa7b0	Bu şekilde ancak tek başıma kaçabilirim…
+45	Text.Escape.EscapePod.TooFewPlayers	edd3c00d4a42	Bunu tek başıma kullanamam…
+46	&Text.Visitor.Greet	b56e9995e6c9	Buraya gelmekten artık keyif bile almıyorum…
+47	&Text.Visitor.Greet	f39856d1a29e	Açıkçası neden geldiğimi unuttum. Hıı...
+48	&Text.Visitor.Leave	a4511c00ba17	Yetişmem gereken bir mekik var!
+49	&Text.Inmates.Banter	f61b3c12aca3	Yapay zekâ sistemlerini hackledim, lol!
+50	&Text.Visitor.Greet	c92254652dab	Buraya kadar gelmekten nefret ediyorum…
+51	&Text.Inmates.Banter	b04c6c4a34a7	Bu işten hiç hoşlanmadım
+52	&Text.Visitor.Greet	939e70447f42	Başardım!
+53	&Text.Inmates.Banter	e60cca3aaa24	Dünya'yı özledim!
+54	Text.Escape.EscapePod.Stage3.Wrong	78735dfdb86a	Bir Enerji Modülü üretmem lazım…
+55	&Text.Visitor.Leave	96a1fd76288e	Dünya'ya dönmem lazım
+56	&Text.Inmates.Banter	db3642aa44ae	Dünya'yı hatırlıyorum
+57	Text.Escape.FixComputer.Stage2.Wrong	835ed1dbcc8a	Hâlâ bir Enerji Modülü daha üretmem lazım…
+58	&Text.Guards.RollCallMain	f44536548034	Yerçekimi ayarlarıyla bir daha oynayan birini yakalarsak…
+59	&Text.Guards.RollCallMain	86149fc7bfa9	Biz gardiyanların sayborg olduğuna dair bir suçlama daha duyarsak...
+60	&Text.Inmates.Banter	9681bdc3d136	Kim olmamı istersen o olurum
+61	&Text.Visitor.Leave	25eb77f766e9	Bir dahaki sefere sana Dünya'dan güzel bir şey getiririm
+62	&Text.Inmates.FoodHall	dd41f0c16dd3	Sana yardım edeceğim
+63	&Text.Visitor.Leave	f98a4f85786b	Dünya'ya iyi olduğunu söylerim…
+64	&Text.Guards.RollCallMain	bfe4c7918b8e	Kendimi tekrarlamaktan bıktım ama…
+65	&Text.Inmates.Banter	fe9b1f41a330	Sorun ben miyim?
+66	&Text.Inmates.FoodHall	4834d15dad22	Her şeye varım
+67	&Text.Guards.RollCallMain	52d6d1d067e4	Uzayda kimse çığlığını duyamaz
+68	&Text.Guards.FoodHall	caedc9f876d8	En düşük kalitede galaksiler arası yemek…
+69	&Text.Inmates.FoodHall	782291990e3e	Bu zehirli mi?
+70	&Text.Visitor.Leave	809e4443a69a	Hepsi senin suçun!
+71	&Text.Inmates.FoodHall	fba7f8c9a9fe	Neredeyse toz gibi
+72	&Text.Inmates.FoodHall	e880bb0f40dc	Dokunaçları var
+73	&Text.Visitor.Leave	3939622ab7eb	Gitme vakti! Sonra görüşürüz, ezik!
+74	&Text.Visitor.Greet	ed953be764e2	Sadece evden çıkmak için geldim…
+75	&Text.Guards.RollCallMain	e70d8af4dceb	Dünya'dan az önce haber geldi. Seni unutmuşlar
+76	&Text.Guards.RollCallMain	445c6f19f96c	Gözünüzü kaçış kapsüllerinden uzak tutun
+77	&Text.Inmates.Banter	989443720aa7	Benimle birlikte ağıt yak
+78	&Text.Guards.RollCallMain	94a4653d9155	Açık konuşayım…
+79	&Text.Inmates.Banter	1f0a4427bc78	Uzun ve başarılı bir ömür sür
+80	&Text.Inmates.Banter	2179bceca36e	Yıldızlara bak!
+81	&Text.Guards.FoodHall	7c38efef0594	Şu uzay kayası pastasını nasıl da silip süpürüyorlar!
+82	Text.Escape.FixComputer.Stage1.Wrong	88a129e0b836	Belki iki Enerji Modülü üretirsem o güç alanını devre dışı bırakır…
+83	&Text.Inmates.FoodHall	0dfed7bac217	Yemeğim bana bakıyor
+84	&Text.Guards.FoodHall	c787d70a6ae3	Tatlı olarak çelik burunlu botum!
+85	&Text.Visitor.Greet	088ded3e5591	Buraya gelirken az kalsın başıboş bir göktaşı beni ezecekti!
+86	&Text.Guards.RollCallMain	bf7f4f706806	Dünya'da kimse seni sevmiyor, o yüzden buradasın
+87	&Text.Guards.FoodHall	a71b9768f6ae	Seçme şansın varmış gibi
+88	&Text.Inmates.FoodHall	4bb58c1f6c83	Şu yapay şeylere pek ısınamadım
+89	Text.Escape.FixComputer.Stage2.Succeed	815910095d48	Artık o Masanın içinde ne olduğunu görebilirim!
+90	Text.Escape.EscapePod.Stage1.Succeed	b6ab645074ff	Şimdi biraz Tıbbi Gazlı Bez bulmalıyım…
+91	Text.Escape.EscapePod.Stage3.Succeed	92181d9cff65	Artık buradan gidebiliriz!
+92	&Text.Visitor.Leave	85ca698524c7	Hadi biraz neşelen!
+93	&Text.Guards.FoodHall	eabaa49a2ace	Ah, o yemeğe 'dokunuş' katmak için yaptığımız doğaçlamalar
+94	&Text.Guards.FoodHall	c229121b2c82	Hey! Kusmayı kes!
+95	&Text.Inmates.FoodHall	dac94ec75cce	Tuzu uzatır mısın?
+96	&Text.Visitor.Leave	988b5fcb3a62	Pekâlâ ben kaçtım; ıvır zıvırım için şık dükkânlara gitmem lazım…
+97	&Text.Visitor.Leave	63dfaf6e476e	Görüşürüz
+98	&Text.Inmates.FoodHall	1d3cca2eed6f	Bir imdat sinyali gönderin!
+99	&Text.Inmates.FoodHall	03ffda291497	Bunun gözleri mi olmalı?
+100	&Text.Guards.RollCallMain	aa039aec1af3	Ben sana bağırırken sesini kes!
+101	&Text.Visitor.Leave	201f76269e88	Senden bıktım… Ben gidiyorum.
+102	&Text.Guards.FoodHall	73f698277525	Bir sorunu mu var?
+103	&Text.Inmates.Banter	c175c8c54186	Birazdan ortalık karışacak
+104	&Text.Inmates.Banter	3bbb94d4b512	Uzayda fazla boşluk var
+105	&Text.Guards.FoodHall	5113df93a50d	Uzay çöpü; blenderdan geçir, başlangıç olarak servis et….
+106	&Text.Guards.RollCallMain	b04afc0239cc	Hizadan çık da gör bak ne oluyor
+107	&Text.Guards.RollCallMain	e7ed1bbe9817	Yapay zekâ sistemimizden şikâyet etmeyi kesin!
+108	&Text.Visitor.Greet	5fcd0160688e	Sürpriz!
+109	Text.Escape.Jetpack.Stage1.Wrong	d2dce92c0a3d	Yerçekimini kapatmak mı? Havada süzülen gardiyanları geçmek için bir Jetpack lazım…
+110	&Text.Inmates.FoodHall	e7dd2b196210	Geri al onu
+111	&Text.Guards.RollCallMain	a23b224f2d8f	Hiçbir şeyi hafife alma!
+112	&Text.Guards.RollCallMain	4bd19b7eb654	Protein haplarını al ve kaskını tak
+113	&Text.Inmates.Banter	ff7d65745260	O asteroit az kalsın bize çarpıyordu!
+114	&Text.Inmates.FoodHall	ad79111e2cb4	Dişimi kırdı bu!
+115	&Text.Inmates.Banter	b35528c0dfb8	Bu beklenmedikti…
+116	&Text.Inmates.FoodHall	e0068db78ab7	Tamam, diyete giriyorum
+117	&Text.Visitor.Leave	e2efd572e00e	Sıra bende
+118	&Text.Inmates.Banter	5872e0361a0a	Gardiyanlar insan değil
+119	&Text.Visitor.Leave	b36e65689c59	Vicdan azabı, vicdan azabı!
+120	&Text.Guards.RollCallMain	f1d9cf5854a9	Dünkü uzay süpürgesi olayı çözüme kavuşturuldu
+121	&Text.Visitor.Greet	4a5e98bc85fa	Yolculuk her zamanki gibi tehlikeliydi!
+122	&Text.Inmates.Banter	4e83b878880a	Geminin yapay zekâ sistemi benimle dalga geçiyor
+123	&Text.Visitor.Leave	3d33d1ff4c78	Mekik bugün tam vaktinde kalkıyor, harekete geçsem iyi olur
+124	&Text.Visitor.Greet	537d7232aa29	Mekik amma oyalandı…
+125	&Text.Inmates.Banter	93c206171ec8	Yıldızlar bugün çok farklı görünüyor
+126	&Text.Guards.RollCallMain	ce179001d043	Müdürün yeni saç modeliyle alay edilmeyecek!
+127	Text.Escape.EscapePod.Stage2.Wrong	b2d0c5cf3f98	Buralarda bir yerlerde biraz Tıbbi Gazlı Bez olmalı…
+128	&Text.Inmates.FoodHall	bf51a422c553	Bunun içinde ayak izi var
+129	&Text.Inmates.Banter	2a26bea2ea50	İletişim ayrıcalıklarımı engellediler
+130	&Text.Inmates.Banter	8cb87c007236	Suçu bana yıktılar!
+131	&Text.Visitor.Greet	9cc43a74a4d4	Beni çırılçıplak aradılar!
+132	&Text.Inmates.Banter	13de57f47d7e	Oksijeni yine mi kıstılar?
+133	&Text.Inmates.Banter	703d4cc2cb1b	Her şeye gülüyorlar!
+134	&Text.Guards.RollCallMain	91fdebe10515	Bu yapay yerçekimini hak etmeniz lazım
+135	&Text.Visitor.Leave	fd12c92ad498	Bu tuhaf sessizlik beni öldürüyor…
+136	&Text.Inmates.FoodHall	7ba30a04175d	Bu bana göre değil
+137	&Text.Inmates.FoodHall	f5354ad06125	Bu bana yabancı
+138	&Text.Inmates.FoodHall	1134f7e27124	Bu tuhaf bir şekilde iğrenç, ama lezzetli
+139	&Text.Inmates.Banter	82f957e3dbb6	Burası bana klostrofobi yapıyor
+140	&Text.Inmates.FoodHall	a046edbec679	Bunun tadı Dünya'da daha güzeldi
+141	&Text.Inmates.FoodHall	bd262ad83088	Ben bunu sipariş etmemiştim
+142	&Text.Inmates.Banter	cd5c4111ad65	Aradığım droidler bunlar değildi!
+143	&Text.Guards.FoodHall	6d828052acae	Çok fazla gevezelik!
+144	&Text.Inmates.Banter	d31d1d2a9287	Hiperuzayda yolculuk tarlaya ilaç atmaya benzemez
+145	&Text.Inmates.FoodHall	0f0b7e1b7ed2	Bundan biraz dene…
+146	&Text.Inmates.Banter	ba91d7d06cc0	Yapay yerçekimini kapat, çok komik olur
+147	&Text.Guards.RollCallMain	f2f92f8f2f5d	Yumruğumla yanağın tanışsın ister misin?
+148	&Text.Guards.FoodHall	45bd06006a2a	Bu leziz yemeği Mars'ta bulduk
+149	&Text.Guards.RollCallMain	d45849e174fc	Bugün ilerleyen saatlerde bir asteroit kuşağından geçebiliriz
+150	Text.Escape.EscapePod.ProximityDialogue	1a901954d53e	Kaçmak için herkesin burada olması lazım!
+151	&Text.Guards.FoodHall	de09238602f5	Tuzumuz bitti ama uzay tozu da iş görür
+152	&Text.Guards.RollCallMain	5561b2638a42	Biz sizi hizada tutmak için yaratıldık... yani işe alındık
+153	Text.Escape.EscapePod.Stage1.Wrong	5b1606af9fd3	Bir Oksijen Tüpü lazım olacak…
+154	&Text.Visitor.Greet	8564ac796f61	Eh, ne hoş
+155	&Text.Inmates.Banter	d84dd41b16e6	Bir güneş fırtınasına giriyoruz
+156	&Text.Inmates.Banter	456009ff5570	Orada ne yetiştiriyorlar?
+157	&Text.Inmates.FoodHall	301a0079d27d	Bu neyden yapılmış?
+158	&Text.Guards.RollCallMain	9208da3e248a	Sizi dövdüğümüzde bize teşekkür edin
+159	&Text.Inmates.Banter	917b1592ddbf	Nereye sakladı ki…
+160	&Text.Inmates.Banter	24038276551e	Kim pejmürde görünüyormuş?
+161	&Text.Guards.RollCallMain	d8d13fbf2e4b	Müdürün ayakkabısını kim aldıysa derhal geri getirsin
+162	&Text.Inmates.Banter	248054936d2a	Neden bütün gardiyanların üstünde barkod var?
+163	&Text.Inmates.Banter	da34ef67716f	Sence neden onlara kaçış kapsülü deniyor?
+164	&Text.Guards.RollCallMain	eed37975c284	Dayağının yanında bir şey alır mıydın?
+165	&Text.Inmates.FoodHall	669bb274e8c6	Yamma Yamma Yamma!
+166	&Text.Inmates.FoodHall	00f83caf45a2	Onu bitirecek misin?
+167	&Text.Inmates.Banter	82c40e7a27d4	Motor sorunlarını duydun mu?
+168	&Text.Inmates.Banter	bf2665abf8f7	Kaçan gardiyanı duydun mu?
+169	&Text.Visitor.Greet	3711b971b971	Dünya'dan gelen dedikoduyu duydun mu?
+170	&Text.Inmates.Banter	88fe7a682469	Gardiyanların sayborg olduğuna dair söylentileri duydun mu?
+171	&Text.Inmates.Banter	8a71f63ca4fb	Müdürün yeni ayakkabılarını gördün mü?
+172	&Text.Guards.FoodHall	cf8a973dafc0	Bunu korkunç buluyorsan bir de tatlıyı gör
+173	&Text.Guards.RollCallMain	96bae81c1d3c	Dünya ile iletişim ayrıcalıkların iptal edildi
+174	&Text.Guards.FoodHall	2c3c67300bcd	Yemeğin kaçıyor!
+175	&Text.Guards.RollCallMain	d908d7e86978	Yapay oksijenimizi boşa harcıyorsun
+176	&Text.Visitor.Leave	7385888e19cb	Dünya'nın yüz karasısın
+177	&Text.Guards.FoodHall	fdd98abe5d81	Ay taşı yiyorsun
+178	&Text.Visitor.Greet	e9e5e82a35ce	Kilo vermişsin
+179	&Text.Inmates.FoodHall	870ef7b49a02	Iyy! Biraz daha lütfen…
+192	Text.Escape.FixComputer.Stage1.Wrong	88a129e0b836	Belki iki Enerji Modülü üretirsem o güç alanını devre dışı bırakır…
+193	Text.Escape.FixComputer.Stage1.Succeed	72b6af0ed782	Harika! Şimdi bir Enerji Modülü daha üretmem lazım!
+194	Text.Escape.FixComputer.Stage2.Wrong	835ed1dbcc8a	Hâlâ bir Enerji Modülü daha üretmem lazım…
+195	Text.Escape.FixComputer.Stage2.Succeed	815910095d48	Artık o Masanın içinde ne olduğunu görebilirim!
+196	Text.Escape.FixComputer.Interact	daf6a43ba5b2	Güç alanını devre dışı bırak
+197	Text.Escape.Deactivate.Stage1.Wrong	54fb6b975654	O Güç Alanını devre dışı bırakmak için bir Enerji Modülü üretmem lazım…

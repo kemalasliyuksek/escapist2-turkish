@@ -1,0 +1,369 @@
+row	id	en_sha	tr
+1	Text.Item.AdrenalineShot	3c8cfb833a63	Adrenalin İğnesi
+2	Text.Item.Aftershave	e3281494b558	Tıraş Losyonu
+3	Text.Item.OldBox	76ad3f87292e	Eski Kutu
+4	Text.Item.Foil	06bc4970d176	Rulo Folyo
+5	Text.Item.BalsaWood	75f8760d642e	Balsa Tahtası
+6	Text.Item.MedicalMesh	ef2fa72174d6	Tıbbi Gazlı Bez
+7	Text.Item.Baseball	c1b6c8280735	Beyzbol Topu
+8	Text.Item.BaseballMitt	954d963a59fd	Beyzbol Eldiveni
+9	Text.Item.Battery	dfcb7c1619d5	Pil
+10	Text.Item.Mug	c173b5b54948	Kupa
+11	Text.Item.PaintedBox	45b3477301af	Boyalı Kutu
+12	Text.Item.Broom	cfdced0c8ff8	Süpürge
+13	Text.Item.BroomHandle	31f931c6c6a1	Süpürge Sapı
+14	Text.Item.BedSheet	e8853f544c56	Yatak Çarşafı
+15	Text.Item.Sheet	e8853f544c56	Yatak Çarşafı
+16	Text.Item.Paper	c58a91401f6e	Kâğıt
+17	Text.Item.SheetOfMetal	5bdff58589a3	Metal Levha
+18	Text.Item.Bleach	2adb7e28f351	Çamaşır Suyu
+19	Text.Item.Bolts	d3e53a2e3480	Cıvatalar
+20	Text.Item.Bongos	ebe2272b0529	Bongo
+21	Text.Item.Crowbar	bae103eef86e	Levye
+22	Text.Item.Letter	1bf163f269ae	Mektup
+23	Text.Item.Book	909cb81127c5	Kitap
+24	Text.Item.PaperClip	437451b0837e	Ataş
+25	Text.Item.TinOfPaint	fc25f8b81da5	Kutu Boya
+26	Text.Item.Soda	f622788d3f5e	Kutu Gazoz
+27	Text.Item.Wire	149987d3bbcb	Tel
+28	Text.Item.Dowel	ed4376c01122	Ahşap Çubuk
+29	Text.Item.IcePack	97ac107b147e	Buz Torbası
+30	Text.Item.IronBar	e47d442af339	Demir Çubuk
+31	Text.Item.Stungun	ddbd623f831f	Şok Tabancası
+32	Text.Item.EnergyDrink	31adc9243b8b	Enerji İçeceği
+33	Text.Item.Dirt	a97acef78b2b	Kuru Toprak
+34	Text.Item.Soil	032b5a60d38e	Toprak
+35	Text.Item.HandFan	b997dbbd6457	El Yelpazesi
+36	Text.Item.FamilyPhoto	4a41b6fd4ab0	Aile Fotoğrafı
+37	Text.Item.PaintBrush	1d2b989c4036	Boya Fırçası
+38	Text.Item.Feather	b6898405df49	Tüy
+39	Text.Item.File	50009ce1da4d	Eğe
+40	Text.Item.Lighter	71eeb8543f24	Çakmak
+41	Text.Item.BottleOfMedicine	bb46270130b0	İlaç Şişesi
+42	Text.Item.Medicine	bb46270130b0	İlaç Şişesi
+43	Text.Item.BottleOfSleepingPills	93355b47632f	Uyku Hapı Şişesi
+44	Text.Item.FlyingDisc	1ed83d35f95e	Frizbi
+45	Text.Item.Fruit	779089b3f757	Meyve
+46	Text.Item.RadioReceiver	6b18842ddecb	Radyo Alıcısı
+47	Text.Item.SheetOfMetalFinished	7c9236ed8acf	Hatıra Tabağı
+48	Text.Item.PrisonMovieDVD	e496e657ecf0	Hapishane Filmi DVD'si
+49	Text.Item.CookedFood	e8bf29be76e5	Pişmiş Yemek
+50	Text.Item.CarvedSoapAnimals	16bd79422fd9	Sabundan Oyma Hayvan
+51	Text.Item.FaceMask	a4f3a0222cd1	Yüz Maskesi
+52	Text.Item.Guitar	c5050e5bca78	Gitar
+53	Text.Item.GlassShard	b02245920cea	Cam Kırığı
+54	Text.Item.LuckyPants	e99086071d2f	Uğurlu Don
+55	Text.Item.GolfBall	8ed630c391b8	Golf Topu
+56	Text.Item.GreenColouredPen	bafd5a8464e0	Yeşil Kalem
+57	Text.Item.InmateOutfit	03c841901289	Mahkûm Kıyafeti
+58	Text.Item.Bracket	f790334e80c3	Köşebent
+59	Text.Item.Hammer	c157cbf647f5	Çekiç
+60	Text.Item.HandCream	7d7977615731	El Kremi
+61	Text.Item.Trowel	85e70314f68a	Mala
+62	Text.Item.CookedPie	ca6c4952ab0f	Pişmiş Turta
+63	Text.Item.Timber	cf2220833b73	Kereste
+64	Text.Item.DogFood	931cfd92bc8c	Konserve Köpek Maması
+65	Text.Item.Dogtag	6fd574248b2e	Künye
+66	Text.Item.DogBowl	873d0f70e2ae	Köpek Kabı
+67	Text.Item.JugglerBall	9afdec5fe142	Jonglör Topu
+68	Text.Item.Comb	22ea75196bcb	Tarak
+69	Text.Item.Cookie	45823eaac0c8	Kurabiye
+70	Text.Item.Pillow	bbd4a3d040e9	Yastık
+71	Text.Item.PillowCase	4fa1d7b0f8a2	Yastık Kılıfı
+72	Text.Item.CrateBase	e4a9a31ee368	Sandık Tabanı
+73	Text.Item.DuctTape	e4b28966ca6e	Koli Bandı
+74	Text.Item.Glue	0eaa6cc54f0b	Tüp Yapıştırıcı
+75	Text.Item.ToiletPaper	18ca289ee67f	Tuvalet Kâğıdı
+76	Text.Item.LumpOfCoal	41530a14b1fd	Kömür Parçası
+77	Text.Item.FoodCan	5d98399fcc57	Konserve Kutusu
+78	Text.Item.DoubleBass	f7798491ef98	Kontrbas
+79	Text.Item.InfirmaryOveralls	3122a3765087	Revir Kıyafeti
+80	Text.Item.ArtPaints	422f21474888	Kutu Resim Boyası
+81	Text.Item.ArtBrush	af958eae8fb2	Ressam Fırçası
+82	Text.Item.Copper	ebb9c2e25520	Bakır Külçe
+83	Text.Item.EmptyCannister	e2f5b5f19016	Boş Tüp
+84	Text.Item.BlankSecurityPass	cc65d23391e1	Boş Güvenlik Kartı
+85	Text.Item.CircuitBoard	afae38ba148d	Devre Kartı
+86	Text.Item.SolderingIron	a62b82181277	Havya
+87	Text.Item.Magazine	9042ee84d0a2	Dergi
+88	Text.Item.WallBlock	da41efb93ec2	Duvar Bloğu
+89	Text.Item.Medikit	17a795970e20	İlk Yardım Çantası
+90	Text.Item.MetalBaton	bc0954f9a1c3	Metal Cop
+91	Text.Item.Milk	8f36cbfd165a	Şişe Süt
+92	Text.Item.SugarMint	c1a55f067b34	Nane Şekeri
+93	Text.Item.StaffKey	33cd174fd79b	Personel Anahtarı
+94	Text.Item.Mop	19e1e4b056c5	Paspas
+95	Text.Item.TrashBag	62db4dfc44eb	Çöp Torbası
+96	Text.Item.Nails	4ecadf357515	Çiviler
+97	Text.Item.NailPolish	375a25321a56	Oje
+98	Text.Item.OrangeColouredPen	149e01e29924	Turuncu Kalem
+99	Text.Item.PieFilling	c3d5b8445e9d	Turta İçi
+100	Text.Item.BeadedSnake	d11a917416b9	Boncuklu Yılan
+101	Text.Item.PilotsFood	21a57196fe03	Pilot Yemeği
+102	Text.Item.PlasticFork	e135e225140e	Plastik Çatal
+103	Text.Item.RubberGloves	8b86ccb7b618	Lastik Eldiven
+104	Text.Item.PlasticSpoon	f72bfa0a5eff	Plastik Kaşık
+105	Text.Item.PlasticKnife	56a003f1412b	Plastik Bıçak
+106	Text.Item.Plunger	fde1966ee047	Lavabo Pompası
+107	Text.Item.MailSack	962bd9e5ca70	Posta Çuvalı
+108	Text.Item.JetPack	a59ece57b04d	Jetpack
+109	Text.Item.RazerBlade	4aed5348a553	Jilet
+110	Text.Item.Rations	00e049d443e0	Tayın
+111	Text.Item.Purifier	d6988e3c4bfa	Arıtıcı
+112	Text.Item.UncookedFood	5906b2455067	Çiğ Yemek
+113	Text.Item.RedHerb	daa9f41a5520	Kırmızı Ot
+114	Text.Item.Seeds	45a195454fe2	Tohumlar
+115	Text.Item.OxygenTank	ae777d32ae60	Oksijen Tüpü
+116	Text.Item.Baton	bcc71aca9ddb	Cop
+117	Text.Item.Tubing	50c6f9f66ab6	Hortum
+118	Text.Item.Key	99a52df3ff3d	Anahtar
+119	Text.Item.KeyCard	0a5d7fa90e2a	Anahtar Kart
+120	Text.Item.Chocolate	03b75d1760c0	Çikolata
+121	Text.Item.Screwdriver	3e21b6da3302	Tornavida
+122	Text.Item.ShoeFrame	fa267a09214b	Ayakkabı Kalıbı
+123	Text.Item.ShoeSole	979f4c88578b	Ayakkabı Tabanı
+124	Text.Item.HeavyDutyProtectors	cb774d3d5cbc	Ağır İş Koruyucusu
+125	Text.Item.Soap	8bc81bb8ff09	Sabun
+126	Text.Item.SheriffsBadge	162df6ea66c0	Şerif Rozeti
+127	Text.Item.SafetyGoggles	02baf1a92174	Koruyucu Gözlük
+128	Text.Item.Sock	0f5f448b3ab1	Çorap
+129	Text.Item.Spurs	b5847bc0410a	Mahmuz
+130	Text.Item.Spittoon	890a5f4f11c8	Tükürük Hokkası
+131	Text.Item.String	e48878a8a278	İp Parçası
+132	Text.Item.Rope	7a04b56e81f5	Halat
+133	Text.Item.Sugar	46234a131b2a	Kesme Şeker
+134	Text.Item.DinnerTray	a2e5017d20a8	Yemek Tepsisi
+135	Text.Item.Handkerchief	385e84aba3d6	Mendil
+136	Text.Item.Cup	1fb9305ec9b1	Fincan
+137	Text.Item.TeaBag	b244e806aad2	Poşet Çay
+138	Text.Item.JarOfInk	c0730f51f71f	Mürekkep Şişesi
+139	Text.Item.PastryCase	3e3b28d48152	Turta Hamuru
+140	Text.Item.DeadRat	427cfcbfa1d0	Ölü Fare
+141	Text.Item.Drums	1d506926a257	Davul
+142	Text.Item.TalcumPowder	ed1c4e692bad	Talk Pudrası
+143	Text.Item.UnidentifiedSkull	273fa035002b	Kimliği Belirsiz Kafatası
+144	Text.Item.UngluedFurniture	9e581fb0368d	Yapıştırılmamış Mobilya
+145	Text.Item.BurntPie	3f349bd5c76d	Yanık Turta
+146	Text.Item.BurntFood	676338754267	Yanık Yemek
+147	Text.Item.Wax	ad3032601a69	Balmumu
+148	Text.Item.WalkieTalkie	e56f04c5b6b2	Telsiz
+149	Text.Item.GuardOutfit	8494e77d8de8	Gardiyan Üniforması
+150	Text.Item.Washboard	2b86efa04430	Çamaşır Tahtası
+151	Text.Item.PreciousMineral	3f0d1bb7d795	Değerli Mineral
+152	Text.Item.Toothbrush	3b9847be22eb	Diş Fırçası
+153	Text.Item.Toothpaste	8b5fca408559	Diş Macunu
+154	Text.Item.DentalFloss	330426ee68dd	Diş İpi
+155	Text.Item.CellKey	0e9f0b0226e3	Hücre Anahtarı
+156	Text.Item.CivilianClothes	336daea89222	Sivil Kıyafet
+157	Text.EquipmentStat.OutfitType.Civilian	e64e4fcf9644	Sivil
+158	Text.Item.BaseballIdle	2dfe88b9f87b	Beyzbol Pozu
+159	Text.Item.CombShiv	642e66b976f1	Taraktan Şiş
+160	Text.Item.CounterWeight	260ff456bb3c	Karşı Ağırlık
+161	Text.Item.CupOfTea	a1dec3b23340	Sıcak Çay
+162	Text.Item.GliderSkin	02bff64e4094	Planör Kaplaması
+163	Text.Item.JugglingIdle	e690544c4214	Jonglör Pozu
+164	Text.Item.LaxativeMix	20f2910eaa67	Müshil Karışımı
+165	Text.Item.MakeshiftHarness	b31225109edf	Derme Çatma Koşum
+166	Text.Item.ManicureKit	80bf5b425d8a	Manikür Seti
+167	Text.Item.Parachute	6f60e602d296	Paraşüt
+168	Text.Item.Poster	1ba76ea7e3d9	Poster
+169	Text.Item.PostalAddress	3cc0461f3e0a	Posta Adresi
+170	Text.Item.PottedPlant	2e98c98dffd2	Saksı Çiçeği
+171	Text.Item.PretendCarrot	d34a28fbf699	Sahte Havuç
+172	Text.Item.PretendFlower	34f3bff1bd75	Sahte Çiçek
+173	Text.Item.ReadiedPaintBrush	c21aefe404a1	Hazır Boya Fırçası
+174	Text.Item.SheetRope	afa98f7bfaf1	Çarşaf Halat
+175	Text.Item.TimberBrace	c0a784489210	Tahta Destek
+176	Text.Item.ToothbrushShiv	6a2a6610a37a	Diş Fırçasından Şiş
+177	Text.Item.VisitorsKit	b8bab1cdd283	Ziyaretçi Seti
+178	Text.Item.BaseballBat	6b2e2f3522b9	Beyzbol Sopası
+179	Text.Item.BedDummy	1682bf8d27ac	Yatak Mankeni
+180	Text.Item.BreathingMask	cb9da2bac013	Solunum Maskesi
+181	Text.Item.Candle	75656ad6e099	Mum
+182	Text.Item.CombBlade	7af51bc362a0	Taraktan Bıçak
+183	Text.Item.CushionedInmateOutfit	77508cc2aa59	Yastıklı Mahkûm Kıyafeti
+184	Text.Item.CuttingFloss	1628bd2d23ad	Kesici İp
+185	Text.Item.FakeWallBlock	db3e6bcda32d	Sahte Duvar Bloğu
+186	Text.Item.FlimsyCutters	7c7e2e3145d8	Çürük Tel Makası
+187	Text.Item.FlimsyPickaxe	d37bd1e57fb8	Çürük Kazma
+188	Text.Item.FlimsyShovel	55293a08cf94	Çürük Kürek
+189	Text.Item.FakeVentCover	e2201f222635	Sahte Havalandırma Kapağı
+190	Text.Item.FramedPhoto	50241dfccb9a	Çerçeveli Fotoğraf
+191	Text.Item.GlassShank	994324a0faa7	Camdan Şiş
+192	Text.Item.GlueReadiedFurniture	974fdebdc9e2	Tutkallanmaya Hazır Mobilya
+193	Text.Item.MakeshiftCosh	0b2b4d003041	Derme Çatma Cop
+194	Text.Item.MakeshiftRocketThruster	6d41fa41b692	Derme Çatma Roket İticisi
+195	Text.Item.MoltenPlastic	0ab9abea48e2	Erimiş Plastik
+196	Text.Item.MusicWashboard	08237c688b16	Çalgı Çamaşır Tahtası
+197	Text.Item.PaperMache	579c605fff2c	Kâğıt Hamuru
+198	Text.Item.Sling	892b3e482474	Sapan
+199	Text.Item.SockMace	a9bd71edc6c9	Çoraplı Gürz
+200	Text.Item.ToolHandle	6e2d52c63422	Alet Sapı
+201	Text.Item.FinishedFurniture	be55f4125bd8	Bitmiş Mobilya
+202	Text.Item.WadOfPutty	0850cae32dae	Macun Topağı
+203	Text.Item.ZipLine	17206b75714e	Teleferik Halatı
+204	Text.Item.BreathableTrashbag	7fc81d4310cc	Nefes Alabilen Çöp Torbası
+205	Text.Item.Cake	2012071b6096	Pasta
+206	Text.Item.CrateCasing	ebbded960cf4	Sandık Gövdesi
+207	Text.Item.CrateTop	f0fddf91bbe4	Sandık Kapağı
+208	Text.Item.CrossbowBody	6258d0079040	Arbalet Gövdesi
+209	Text.Item.CrossbowLathe	265bdbdf3fd7	Arbalet Yayı
+210	Text.Item.FakeAudioEquipment	6a528bb8c243	Sahte Ses Ekipmanı
+211	Text.Item.FakeFence	c1e15e5ea718	Sahte Çit
+212	Text.Item.GrappleHead	93540d5a2542	Kanca Başı
+213	Text.Item.GunMakerKit	2903efcec651	Silah Yapım Seti
+214	Text.Item.HalfFrameOfGlider	544e06dbfe07	Yarım Planör İskeleti
+215	Text.Item.HalfSlingshotTrebuchetSupportFrame	58f0abb47a52	Yarım Mancınık Destek İskeleti
+216	Text.Item.HeartRateSlower	b36fd4d7a990	Kalp Atışı Yavaşlatıcı
+217	Text.Item.HiddenCompartment	f95a9b13a3a2	Gizli Bölme
+218	Text.Item.KeycardCopy	fb0ae51e1554	Kopya Anahtar Kart
+219	Text.Item.KeyMould	36211dda210c	Anahtar Kalıbı
+220	Text.Item.KnuckleDuster	3383fe2b189b	Muşta
+221	Text.Item.LightweightCutters	0ae1e0c213a5	Hafif Tel Makası
+222	Text.Item.LightweightPickaxe	8b5269de0252	Hafif Kazma
+223	Text.Item.LightweightShovel	e6d7ee0959f9	Hafif Kürek
+224	Text.Item.MakeshiftDoubleBass	e98eb2031570	Derme Çatma Kontrbas
+225	Text.Item.MakeshiftRobotGuardOutfit	5656987cbd9f	Derme Çatma Robot Gardiyan Kıyafeti
+226	Text.Item.MoltenChoc	e56a2a328a67	Erimiş Çikolata
+227	Text.Item.PaddedInmateOutfit	264877a3c623	Dolgulu Mahkûm Kıyafeti
+228	Text.Item.SleepingGas	4bc4255ad84c	Uyku Gazı Kutusu
+229	Text.Item.UncookedPie	9cf30c293810	Çiğ Turta
+230	Text.Item.WhiteGloves	815390709d99	Beyaz Eldiven
+231	Text.Item.BeautifulPainting	c8c8abf9cb1c	Güzel Tablo
+232	Text.Item.CompleteFrameOfGlider	cd562b5a58bd	Tam Planör İskeleti
+233	Text.Item.ContrabandPouch	d22901fa143f	Kaçak Eşya Kesesi
+234	Text.Item.EnergyModule	3e7205648874	Enerji Modülü
+235	Text.Item.EscapistsFigurine	9c26804b3fc0	Escapists Figürü
+236	Text.Item.FakeKeycard	03ba9a4d2eaa	Sahte Anahtar Kart
+237	Text.Item.FullTrebuchetFrame	a22ade510dca	Tam Mancınık İskeleti
+238	Text.Item.MachineReadyShoe	e8e2f58b0bd3	Makineye Hazır Ayakkabı
+239	Text.Item.MakeshiftBreathingApparatus	cd4c49a1ded3	Derme Çatma Solunum Cihazı
+240	Text.Item.MakeshiftRaft	c371b0ad1a6d	Derme Çatma Sal
+241	Text.Item.MakeshiftSledgehammer	ab98d97fa35b	Derme Çatma Balyoz
+242	Text.Item.MakeshiftSpear	11bbeed31aec	Derme Çatma Mızrak
+243	Text.Item.MakeshiftStungun	353adec31978	Derme Çatma Şok Tabancası
+244	Text.Item.MouldedGun	8cee448420bd	Kalıp Silah
+245	Text.Item.Nunchuck	304ee49b60f7	Nunçaku
+246	Text.Item.PlasticKey	ae4d261d0757	Plastik Anahtar
+247	Text.Item.PlatedInmateOutfit	b7bf34c9ece5	Zırhlı Mahkûm Kıyafeti
+248	Text.Item.RaftBase	91f0bdddb9af	Sal Tabanı
+249	Text.Item.Sail	17e1dc94a757	Yelken
+250	Text.Item.SecurityPass	c64ff0e41e2e	Güvenlik Kartı
+251	Text.Item.SleepingGasCannister	2da563d35f10	Uyku Gazı Tüpü
+252	Text.Item.SturdyCutters	087c18c2adac	Sağlam Tel Makası
+253	Text.Item.SturdyPickaxe	e527c444111b	Sağlam Kazma
+254	Text.Item.SturdyShovel	15bdfcc33cd6	Sağlam Kürek
+255	Text.Item.SuperKnuckleDuster	e362fd58eeee	Süper Muşta
+256	Text.Item.SuperSockMace	b45441de3ef8	Süper Çoraplı Gürz
+257	Text.Item.Whip	0f9304c908ba	Kırbaç
+258	Text.Item.ZiplineHook	735818930d9f	Teleferik Kancası
+259	Text.Item.BreakdanceIdle	b6c786b407ac	Breakdans Pozu
+260	Text.Item.CattleProd	9918a80afe25	Elektrikli Üvendire
+261	Text.Item.CompleteCrossbow	e87149e177d3	Hazır Arbalet
+262	Text.Item.CompleteTrebuchet	7158046fe269	Hazır Mancınık
+263	Text.Item.DurableContrabandPouch	7285bd7d8e35	Dayanıklı Kaçak Eşya Kesesi
+264	Text.Item.EnergySword	3dbd8b2caa2a	Enerji Kılıcı
+265	Text.Item.FakeGun	9d439d0d1b11	Sahte Silah
+266	Text.Item.GrapplingHook	249316770301	Kancalı Halat
+267	Text.Item.MakeshiftGasMask	ef5121655694	Derme Çatma Gaz Maskesi
+268	Text.Item.MimeIdle	bc628a19615a	Pandomim Pozu
+269	Text.Item.Multitool	86fd3a380685	Çok Amaçlı Alet
+270	Text.Item.SkinnedGlider	a773d76da44b	Kaplanmış Planör
+271	Text.Item.SuperBaseballBat	fc9f17e8a602	Süper Beyzbol Sopası
+272	Text.Item.SuperMetalBaton	86350d85dbf7	Süper Metal Cop
+273	Text.Item.SuperWhip	9530d9e491ae	Süper Kırbaç
+274	Text.Item.MakeshiftLadder	a6f24135f9a7	Derme Çatma Merdiven
+275	Text.Item.RedKey	62ce7b68f502	Kırmızı Anahtar
+276	Text.Item.PurpleKey	316d368261fe	Mor Anahtar
+277	Text.Item.YellowKey	481d20008659	Sarı Anahtar
+278	Text.Item.CyanKey	69d0e67210b4	Turkuaz Anahtar
+279	Text.Item.GreenKey	7cdb55a2bc94	Yeşil Anahtar
+280	Text.Item.PlasticRedKey	a81f40f208b6	Plastik Kırmızı Anahtar
+281	Text.Item.PlasticPurpleKey	b44198332719	Plastik Mor Anahtar
+282	Text.Item.PlasticYellowKey	92a5bc3b513e	Plastik Sarı Anahtar
+283	Text.Item.PlasticCyanKey	199be3b9c1c4	Plastik Turkuaz Anahtar
+284	Text.Item.PlasticGreenKey	2b5da7c30ad5	Plastik Yeşil Anahtar
+285	Text.Item.RedKeyCard	1141bf91de16	Kırmızı Anahtar Kart
+286	Text.Item.PurpleKeyCard	2bfc9f1684df	Mor Anahtar Kart
+287	Text.Item.YellowKeyCard	5a1538a9d776	Sarı Anahtar Kart
+288	Text.Item.CyanKeyCard	cb81274468e7	Turkuaz Anahtar Kart
+289	Text.Item.GreenKeyCard	c0795a40116d	Yeşil Anahtar Kart
+290	Text.Item.RedKeyCardCopy	48c2304517e8	Kırmızı Anahtar Kart Kalıbı
+291	Text.Item.PurpleKeyCardCopy	e44e8ec3dd3a	Mor Anahtar Kart Kalıbı
+292	Text.Item.YellowKeyCardCopy	123c9026d9dc	Sarı Anahtar Kart Kalıbı
+293	Text.Item.CyanKeyCardCopy	17df66f29669	Turkuaz Anahtar Kart Kalıbı
+294	Text.Item.GreenKeyCardCopy	ae39d4bf43f0	Yeşil Anahtar Kart Kalıbı
+295	Text.Item.KeyMouldRed	da64effb31c3	Kırmızı Anahtar Kalıbı
+296	Text.Item.KeyMouldPurple	8d1606215d49	Mor Anahtar Kalıbı
+297	Text.Item.KeyMouldYellow	f8d91418f63f	Sarı Anahtar Kalıbı
+298	Text.Item.KeyMouldCyan	6f265cadb3c9	Turkuaz Anahtar Kalıbı
+299	Text.Item.FakeRedKeyCard	34fdbcf3c974	Sahte Kırmızı Anahtar Kart
+300	Text.Item.FakePurpleKeyCard	2d286b1a3b3e	Sahte Mor Anahtar Kart
+301	Text.Item.FakeYellowKeyCard	9112307b03d3	Sahte Sarı Anahtar Kart
+302	Text.Item.FakeCyanKeyCard	1b04b8371834	Sahte Turkuaz Anahtar Kart
+303	Text.Item.FakeGreenKeyCard	2d286b1a3b3e	Sahte Yeşil Anahtar Kart
+304	Text.Item.VentCover	5b42fdfab03e	Havalandırma Kapağı
+305	Text.Item.DummiesGuide	72a51fe5fa8d	Uçuş Kılavuzu
+306	Text.Item.RockHammer	97b5a11dac26	Kaya Çekici
+307	Text.Item.MedicOutfit	2c5f27ceed10	Sağlıkçı Kıyafeti
+308	Text.Item.JuicyWorm	d405b52646c9	Sulu Solucan
+309	Text.Item.HardHat	b1ff71e1ba24	Baret
+310	Text.Item.Salmon	31377fd10d46	Somon
+311	Text.Item.FishingRod	89a945cde38e	Olta
+312	Text.Item.ReadiedFishingRod	a617b5633019	Yemli Olta
+313	Text.Item.Pearls	0a5ab8478f74	İnciler
+314	Text.Item.DolphinTooth	bcfb98194d75	Yunus Dişi
+315	Text.Item.SeaSicknessBand	4aea08cc7520	Deniz Tutması Bilekliği
+316	Text.Item.CompleteShoe	e5003e10780a	Bitmiş Ayakkabı
+317	Text.Item.PairOfShoes	8c99cc69a14d	Çift Ayakkabı
+318	Text.ItemTooltip.Armour	642ebd131f30	Zırh
+319	Text.ItemTooltip.Weapon	1710782c5d15	Silah
+320	Text.ItemTooltip.Tool	2e53bdcd0740	Alet
+321	Text.ItemTooltip.Component	ce54f0e22dbb	Parça
+322	Text.ItemTooltip.Consumable	5c108e70592b	Tüketilebilir
+323	Text.ItemTooltip.Con_AddEnergy	f0b4965fa28e	Enerji Verir
+324	Text.ItemTooltip.Con_AddHealth	98867d0ca5e2	Can Verir
+325	Text.ItemTooltip.Outfit	2fa46a9387e2	Kıyafet
+326	Text.Item.MailbagBlue	2a339f0ebe0d	Mavi Posta Çantası
+327	Text.Item.MailbagGreen	e9d6bf380fa1	Yeşil Posta Çantası
+328	Text.Item.MailbagRed	9d69ecaddb44	Kırmızı Posta Çantası
+329	Text.Item.WeakBaton	54e657ee3471	Yumuşak Cop
+330	Text.Item.ColouredBox	24e7e45ba856	Renkli Kutu
+331	Text.Item.Harmonica	e0021777871a	Mızıka
+332	Text.Item.InflatableAlien	ec5a76aca972	Şişme Uzaylı
+333	Text.Item.KeyMouldGreen	c3dbaf215c7e	Yeşil Anahtar Kalıbı
+334	Text.Item.Microchip	230fe79bc18e	Mikroçip
+335	Text.Item.MissileKeyring	d89229e6d36a	Füze Anahtarlık
+336	Text.Item.ThePeoplesFlag	194f702c5883	Halkın Bayrağı
+337	Text.Item.Probe	3bd51ab9c14f	Sonda
+338	Text.Item.DolphinBook	69f102f5ba29	Yunusça Konuşma Kılavuzu
+339	Text.Item.BookOfHappiness	3236121a2560	Mutluluk Kitabı
+340	Text.EquipmentStat.N/A	e2f79e5b6033	Yok
+341	Text.EquipmentStat.Damage.Low	f793de205ead	Düşük
+342	Text.EquipmentStat.Damage.Medium	8e588cd18774	Orta
+343	Text.EquipmentStat.Damage.High	c4ebc6d4a583	Yüksek
+344	Text.EquipmentStat.AttackSpeed.Low	f793de205ead	Düşük
+345	Text.EquipmentStat.AttackSpeed.Medium	8e588cd18774	Orta
+346	Text.EquipmentStat.AttackSpeed.High	c4ebc6d4a583	Yüksek
+347	Text.EquipmentStat.Range.Low	f793de205ead	Düşük
+348	Text.EquipmentStat.Range.Medium	8e588cd18774	Orta
+349	Text.EquipmentStat.Range.High	c4ebc6d4a583	Yüksek
+350	Text.EquipmentStat.OutfitType.None	dc937b598926	Yok
+351	Text.EquipmentStat.OutfitType.Guard	c8d3fc567bbc	Gardiyan
+352	Text.EquipmentStat.OutfitType.Inmate	d5673f550377	Mahkûm
+353	Text.EquipmentStat.OutfitType.Medic	25877b98fccb	Sağlıkçı
+354	Text.EquipmentStat.OutfitType.Warden	81258b7c45d5	Müdür
+355	Text.Item.Flour	8864986aed2d	Torba Un
+356	Text.Item.RobotOfficerOutfit	8494e77d8de8	Gardiyan Üniforması
+357	Text.Item.POWOutfit	03c841901289	Mahkûm Kıyafeti
+358	Text.EquipmentStat.DamageReduction.Unassigned	e68562a756f6	Yok
+359	Text.EquipmentStat.DamageReduction.Low	f793de205ead	Düşük
+360	Text.EquipmentStat.DamageReduction.Medium	8e588cd18774	Orta
+361	Text.EquipmentStat.DamageReduction.High	c4ebc6d4a583	Yüksek
+362	Text.Item.TubeOfArtPaintsB	80a396c42097	Resim Boyası Tüpü
+363	Text.EquipmentStat.Damage.Highest	d402ef10d054	En Yüksek
+364	Text.Item.RedKeyCardCopy	48c2304517e8	Kırmızı Anahtar Kart Kalıbı
+365	Text.Item.PurpleKeyCardCopy	e44e8ec3dd3a	Mor Anahtar Kart Kalıbı
+366	Text.Item.YellowKeyCardCopy	123c9026d9dc	Sarı Anahtar Kart Kalıbı
+367	Text.Item.CyanKeyCardCopy	17df66f29669	Turkuaz Anahtar Kart Kalıbı
+368	Text.Item.GreenKeyCardCopy	ae39d4bf43f0	Yeşil Anahtar Kart Kalıbı

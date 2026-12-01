@@ -1,0 +1,217 @@
+row	id	en_sha	tr
+2	Text.Item.Balloon	85bddc940b3f	Balon
+3	Text.Item.BowTie	80029fcfb3e6	Papyon
+4	Text.Item.Horn	9ebf503462b3	Korna
+5	Text.Item.ChatteringTeeth	a27eed45f480	Takırdayan Takma Diş
+6	Text.Item.RubberChicken	4c2e63b50442	Lastik Tavuk
+7	Text.Item.FacePaints	98ef182d1483	Yüz Boyası
+8	Text.Item.Steak	1df249fb3a6c	Biftek
+9	Text.Item.CircusPoster	6414ed902905	Sirk Afişi
+10	Text.Item.SquirtyFlower	b04e7afc83d4	Su Fışkırtan Çiçek
+11	Text.Item.CanOfCustard	ae4ab8bc5583	Kutu Muhallebi
+12	Text.Item.Coconut	647594cbde3d	Hindistan Cevizi
+13	Text.Item.Spring	db29e82a9287	Yay
+14	Text.Item.Keys	e470e5c5d97b	Kafes Anahtarları
+15	Text.Item.SuperRubberChicken	cb542d728c7e	Süper Lastik Tavuk
+16	Text.Item.BalloonAnimal	3df9bfa06f1a	Balon Hayvan
+17	Text.Item.WindUpMouse	950d2e0aa234	Kurmalı Fare
+18	Text.Item.CustardPie	21068f4c9193	Muhallebili Turta
+19	Text.Item.MakeshiftHelmet	e21df44d447b	Derme Çatma Kask
+20	Text.Item.MakeshiftLauncher	dc76110f9a05	Derme Çatma Fırlatıcı
+21	Text.Item.GlueReadiedPoster	6fff5e3b8a15	Tutkallanmaya Hazır Afiş
+25	Text.JobName.LionFeeding	daa53e02a0c8	Aslan Besleme
+26	Text.JobDesc.LionFeeding	2263aacbd5c2	Ev kedisi gibi, ama çok daha büyük ve çok daha sivri.
+28	HUD.Tutorial.Job.LionFeedingBodyTextA	ba3f14d08450	Kutudan bifteği al.
+29	HUD.Tutorial.Job.LionFeedingBodyTextB	13ef3436eb83	Bir kafese gir ve kürsünün üstünde dur.
+30	HUD.Tutorial.Job.LionFeedingBodyTextC	765d9457519c	Aslanları besle.
+32	HUD.Interact.Job.LionFeedingMeat	ba4c9e950f09	Et
+35	HUD.Interact.Job.LionFeedingNeedMeat	4b7a83330ba6	Biraz Et lazım
+36	HUD.Interact.Job.LionFeedingStand	9683c5098dde	Aslanı Besle
+38	&Text.Customer.LionFed	6c86943ba3fe	ROOOAAARR
+42	Text.JobName.FacePainting	bf71b969640b	Yüz Boyama
+43	Text.JobDesc.FacePainting	712ccabdd9da	Anlaşılan desenlerin dışına çıkma, sanatsal yetenek gerekmez.
+45	HUD.Interact.Job.FacePaintingStepA	b1fe9c1e044a	Kutudan Yüz Boyalarını al.
+46	HUD.Interact.Job.FacePaintingStepB	c161ea7bf729	Müşteriler çadıra girip oturacak.
+47	HUD.Interact.Job.FacePaintingStepC	525b077f28d0	Müşterinin önünde dur ve yüz boyalarını uygula.
+49	Text.Interact.PaintFace	c36043729b65	Yüz Boya
+51	&Text.Customer.WaitingForServiceFacePaint	c57bc8297ce2	Kimse yok mu?
+52	&Text.Customer.WaitingForServiceFacePaint	cad5f5117115	Bugün içinde lütfen
+53	&Text.Customer.WaitingForServiceFacePaint	ef9f12757678	Park biletimin bitmesine az kaldı
+56	&Text.Customer.Facepainted	d6fc14d75427	Harika iş!
+57	&Text.Customer.Facepainted	8c4baa9e5b41	İstediğime yeterince yakın!
+58	&Text.Customer.Facepainted	d7b6157c8bb1	İdare eder
+59	&Text.Customer.Facepainted	c424053e74c2	Iıı, peki tamam
+60	&Text.Customer.Facepainted	b545a6be0518	Benim istediğim bu değildi ki?
+63	&Text.Customer.FacePaintingInProgress	b782c3d9cc20	Buna BAYILACAKSIN
+64	&Text.Customer.FacePaintingInProgress	b34c3f8b9651	Hiç duymadım, ama yerine bunu yapabilirim
+65	&Text.Customer.FacePaintingInProgress	3a4d7126d898	Kusura bakma, onu bilmiyorum
+68	HUD.Interact.Job.NeedFacePaint	c93e0b0759c7	Biraz daha Yüz Boyası lazım…
+70	HUD.Interact.Job.FacePaintStepA	f326cb13412b	Yüz Boyası
+74	Text.JobName.HangingPosters	e83dbe1190ac	Afiş Asma
+75	Text.JobDesc.HangingPosters	6bf65c26621a	Bu akşamki gösterinin afişlerini as.
+77	HUD.Tutorial.Job.HangingPostersBodyTextA	7807d9206f7d	Kutudan Tutkal ve Sirk Afişi'ni al.
+78	HUD.Tutorial.Job.HangingPostersBodyTextB	f002674c55d7	Bir Tutkallanmaya Hazır Afiş üret.
+79	HUD.Tutorial.Job.HangingPostersBodyTextC	d6f634ce5adf	Tutkallanmaya Hazır Afişleri Büyük Çadır'ın dışındaki panolara yapıştır.
+81	HUD.Interact.Job.HangingPostersStepA	1c73841afe31	Afişler
+82	HUD.Interact.Job.HangingPostersStepB	32633e91e5de	Afiş As
+84	HUD.Interact.Job.HangingPosters.NoPosterEquipped	98382b3f5b32	Tutkallanmaya Hazır Afiş lazım!
+88	Text.JobName.BalloonAnimals	48b67175bf83	Balon Sanatçısı
+89	Text.JobDesc.BalloonAnimals	dfc0492a91fc	Basit tut, o balonlar pahalı.
+91	HUD.Tutorial.Job.BalloonAnimalBodyTextA	c6789200d96d	Kutudan üç Balon al.
+92	HUD.Tutorial.Job.BalloonAnimalBodyTextB	d263a0104d3f	Bir Balon Hayvan üret.
+93	HUD.Tutorial.Job.BalloonAnimalBodyTextC	733dc5838956	Çadırın dışında Balon Hayvan isteyen müşterileri bul ve ürettiğin Balon Hayvanı onlara ver.
+95	HUD.Interact.Job.BalloonAnimalStepA	d206103dfa2b	Balon Malzemeleri
+96	HUD.Interact.Job.BalloonAnimalStepB	f483206e1356	Balon Hayvan Ver
+98	&Text.Customer.BalloonAnimalRequest	99e1a4273839	Bana bak dostum, bana bir şey yap!
+99	&Text.Customer.BalloonAnimalRequest	d64e840768a5	Hey! Buraya!
+100	&Text.Customer.BalloonAnimalRequest	7bf94fbf49ca	Hey! Bana bir… yapabilir misin
+101	&Text.Customer.BalloonAnimalRequest	55f8aa376cef	Pardon! Bana bir… yapabilir misin
+103	&Text.Customer.BalloonAnimalFinished	c7bf6f7066eb	Bu da ne…
+104	&Text.Customer.BalloonAnimalFinished	dee363ca4041	Bunun ne olması gerekiyor allah aşkına?...
+105	&Text.Customer.BalloonAnimalFinished	2a0340962a55	Iıı… sağ ol?
+106	&Text.Customer.BalloonAnimalFinished	1f8fe21cee84	Paramı geri istiyorum…
+107	&Text.Customer.BalloonAnimalFinished	ff5cfd7bbe8b	İdare eder…
+108	&Text.Customer.BalloonAnimalFinished	1aa7b1c1d5fb	Sağ ol!
+109	&Text.Customer.BalloonAnimalFinished	ae70905bd646	Harika!
+111	HUD.Interact.Job.BalloonAnimal.NoItem	f45cb4bc8d52	Bir Balon Hayvan üretmem lazım!
+113	&HUD.Interact.Job.BalloonAnimal.InProgress	ff47c827286e	Ne verirsem onu alırsın…
+114	&HUD.Interact.Job.BalloonAnimal.InProgress	c64161f72230	Duyduğum bir şeyse yapabilirim…
+115	&HUD.Interact.Job.BalloonAnimal.InProgress	b46b5d9cfadd	Evet. Hiç duymadım.
+116	&HUD.Interact.Job.BalloonAnimal.InProgress	c7606f10ff8e	Peki, şuna ne dersin… BUNA…
+121	Text.Quest.NoLaughingMatter.Name	8ea7df897225	Gülünecek Bir Şey Yok
+122	Text.Quest.NoLaughingMatter.Desc	3094a3c994d6	Seyirciler palyaço arabama bayılıyor, ama… şimdi dinle... arabayı bağlamışlar! Görünüşe göre otopark görevlisi kendi elimle yazdığım o şaka park iznini hemen çakmış. Neyse ki $DeliverItemTo bana yardım edeceğini söyledi. Al, aldığım mektubu ona götür….
+123	Text.Quest.NoLaughingMatter.FirstObjective	5f089a857e3e	$DeliverItemTo adlı kişiye teslim et: $ItemToGet
+124	Text.Quest.NoLaughingMatter.Pt2.Desc	2092e5c56fa4	Avukatım, arabamı geri istemeye gittiğimde kimsenin beni ciddiye almayacağını söylüyor… Toparlanmam, düzgün görünmem, biraz çaba göstermem lazımmış… anlıyorsun değil mi? Bana gardiyan koğuşundan bir $ItemToGet getirebilir misin?
+125	Text.Quest.NoLaughingMatter.SecondObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+126	Text.Quest.NoLaughingMatter.Pt3.Desc	ef9a8cffce5c	Bil bakalım ne oldu, hâlâ palyaço arabam yok! Ne rezalet… Ama kurnazlar kurnazı bir planım var. Arabanın nerede tutulduğunu öğrendim… Bana bir Çürük Tel Makası üretirsen ışıklar sönünce onu geri alabilirim!
+127	Text.Quest.NoLaughingMatter.ThirdObjective	3b4d05c881da	$QuestGiver için üret: $ItemToCraft
+130	Text.Quest.SmokeAndMirrors.Name	3e59a1ba1ee1	Göz Boyama
+131	Text.Quest.SmokeAndMirrors.Desc	a41386a10fc8	Asistanım cimnastikçilerden biriyle kaçtı... Ben bir kâhin olabilirim ama bunu hiç görmedim… Numaralarımdan birinde onun dublörü olarak kullandığım mankeni alıp ondan kurtulman lazım… çünkü artık ona ihtiyacım olmayacak...
+132	Text.Quest.SmokeAndMirrors.FirstObjective	a43e5637b297	$QuestGiver adlı kişinin eşyasını alıp yok et: $ItemToDestroy1
+133	Text.Quest.SmokeAndMirrors.Pt2.Desc	155a4c2d2d64	En yeni illüzyonum için bir fikir buldum! Seyircinin neyin mümkün olduğuna dair fikirlerine meydan okuyan cüretkâr bir numara! Bir duvarın içinden hiçbir engele takılmadan geçip kaybolacağım. Lütfen, çalışmaya başlayabilmem için bana bir Sahte Duvar Bloğu üret.
+134	Text.Quest.SmokeAndMirrors.SecondObjective	3ab0daa51c71	Bir $ItemToCraft üret ve $DeliverTo adlı kişiye ver
+135	Text.Quest.SmokeAndMirrors.Pt3.Desc	61f03c2fbbb0	$CombatTarget bana seyircilerin arasına 'karışmamı' söyledi... Ben sahnenin ortasında olmalıyım, otoparkta kâğıt numarası yapmamalıyım! Ama… ne yazık ki ben söyleneni yapana kadar maaşım donduruldu. Peki, neden bir Beyzbol Sopası üretip $CombatTarget denen herife 'Sihirle beliren yüz morlukları' numarasını göstermiyorsun!
+136	Text.Quest.SmokeAndMirrors.ThirdObjective	8c5e42952d07	$ItemToCraft ile döv: $CombatTarget
+139	Text.SPCannon.Interact	da1d42584fcf	İnsan Topunu Tamir Et
+140	Text.SPCannon.Stage01.Succeed	556a419345ba	Bunun Fırlatma Mekanizmasını değiştirmeliyim…
+141	Text.SPCannon.Stage01.Fail	60e86cac4331	Bu şeyi tamir etmek için bir levye lazım…
+142	Text.SPCannon.Stage02.Succeed	e13587b1ce5f	Neredeyse hazır! Sadece biraz korunma lazım!
+143	Text.SPCannon.Stage02.Fail	61f7f223b10b	Bir Derme Çatma Fırlatıcı üretmem lazım…
+145	Text.SPCannon.Stage03.Fail	50ec5ed7d9c5	Bir Derme Çatma Kask üretmeliyim. Önce güvenlik!
+146	Text.SPCannon.TooManyPlayers	be3a997f6d36	Bunu ancak tek başıma yapabilirim!
+149	Text.MPElephant.Stage01.Fail	8bdf97b8ac6c	Önce kapıyı açmamız lazım, Fil oradan geçemez!
+151	Text.MPElephant.Stage02.Fail	eb371a54a269	Bir fare bu fili harekete geçirir…
+153	Text.MPElephant.Stage01.Gate.Succeed	303a27ae278e	Şimdi, şu Fili harekete geçirelim…
+154	Text.MPElephant.Stage01.Gate.Fail	372c2852a477	Bu kapıyı açmak için kafes anahtarı lazım…
+157	Text.Cannon.TooManyPlayers	9a236fe763b3	Bunu ancak tek başıma yapabilirim…
+158	Text.Elephant.TooFewPlayers	59b799cc6beb	Bunu tek başıma yapamam…
+160	Text.Elephant.PlayerProximity	d8653ad15e79	Diğerleri olmadan gidemem!
+162	Text.EnclosureGate.Interact	003e0c410c2e	Kapıyı Aç
+163	Text.Elephant.Interact	04adda4ac0c7	Etkileşim
+166	Text.Guiseppe.Prefix	f37c6c2cddb2	Uçan $name
+168	&Text.Guard.DLC04.Prefix	484b5a313cb1	Muhteşem $name
+169	&Text.Guard.DLC04.Prefix	54a87e828d4d	Fantastik $name
+170	&Text.Guard.DLC04.Prefix	6ca823ddf5cb	İnanılmaz $name
+172	HUD.Routine.ShowTime	3ee5d918cdee	Gösteri Vakti
+174	Text.Warden.DLC04.Prefix	e0265c8adcdf	Sirk Şefi $name
+175	Text.Magician.DLC04.Prefix	3731aaa2bbe5	Her Şeyi Gören $name
+177	Text.DLC04.Hint.CannonTitle	a01ed2b65ae1	LÜTFEN!
+178	Text.DLC04.Hint.CannonBody	fe087f07c7e4	Neden bana kapıyı açmıyorsun? İçeride olduğunu biliyorum… beni görmezden gelmeyi bırak! Sürekli bir şeyler tamir ettiğini görüyorum, ama benden kaçıp duruyorsun! LÜTFEN TOPUMU TAMİR ET. Yedek bir ateşleme mekanizması bulmak ne kadar zor olabilir ki?! \n\n Saygılarımla, \n\n Uçan Giuseppe
+179	Text.DLC04.Hint.ElephantTitle	ed99f4e13c58	ÖNEMLİ
+180	Text.DLC04.Hint.ElephantBody	1789ef4903e0	Herkese merhaba. Burada bulunduğumuz sürece temizliğe dikkat etmenizi hatırlatırım; haşereleri çekmek için fazla bir şey gerekmez! Geçen yıl ne olduğunu size hatırlatmak zorunda kalmamalıyım… fareler Filin yanına girip onu ödünü kopardığında, Fil buradan kaçıp yerel kasabayı birbirine katmıştı? (O fıstık toptancısına verdiği zararı hâlâ ödüyoruz.) \n\n Sirk Şefi Magnifique
+182	Text.DLC04.SinglePlayerTip.Name	58e34ddf8776	Gülle Gibi
+183	Text.DLC04.SinglePlayerTip.Desc	281adfef00ff	Uçan Giuseppe, topu bozulduğundan beri yerde kaldı. Son uçuşunda fazla abartıp ateşleme mekanizmasını tamamen bozdu; şimdi o top öylece duruyor… \n\n Biliyor musun, Uçan Giuseppe o şeyin nasıl çalıştığını ağzından kaçırdı. Bütün o süslü havai fişeklere rağmen hepsi yaylardan ibaret. Hatta biraz çaba gösteren herkes o bozuk fırlatıcıyı değiştirebilir. \n\n O şeyin Uçan Giuseppe'yi geçmişte ne kadar uzağa fırlattığını eminim hatırlıyorsundur…
+185	Text.DLC04.MultiPlayerTip.Name	07efbe1024e1	Kurmalı Tuzak
+186	Text.DLC04.MultiPlayerTip.Desc	4468a8ed839b	Buradaki Fili görmüşsündür, değil mi? Müdür ona bayılıyor; buradaki bütün personelin toplamından daha iyi besleniyor. O beslenme sayesinde harika bir hayvan; sağlıklı, gürbüz… güçlü. Eminim o dış duvarlar onu zapt edemez… mesele onu harekete geçirmek! \n\n Filler farelerden korkar, değil mi? Yeterince akıllı biri o Fili ürkütüp koşturacak kadar gerçekçi bir fare üretebilir elbet? \n\n Ha, bir de önce Kafes Kapısı'nın açılması gerektiğini unutma; Fil duvarlara doğru koşarken hız kazanacak daha çok yeri olsun…
+189	Text.Menu.DLCName04	b23ab434f54a	Big Top Breakout
+190	Text.Menu.DLCDescription04	67e55b46eaa1	Buyurun, buyurun! Bu gezici sirk bambaşka; çünkü hapishane mahkûmları sizi eğlendirmek için sahne alıyor! Gelin egzotik hayvanlarla, sihirbazlık numaralarıyla ve tek tekerlekli bisiklete binmeye çalışan mahkûmların gösterisiyle eğlenin! Merak etmeyin millet, güvenlik bir numaralı önceliğimiz! Bu palyaçoların kaçmasına imkân yok!
+191	Text.Frontend.DLC04.Upsell	8ab4bc5edd3d	Peruğunu, muhallebili turtanı kap ve yüzüne bir gülümseme çiz. Big Top Breakout'ta seyirciyi eğlendirme vakti! Palyaçoluğun bitince, çadırlarda acımasız (ama yetenekli) Kaniş saldırı köpekleriyle devriye gezen Güçlü Adamları ve Güçlü Kadınları atlatmanın bir yolunu bulabilirsin!
+192	Text.Prison.DLC04	b23ab434f54a	Big Top Breakout
+195	Text.Presence.InGamePrison16	ccd68efa1805	Big Top Breakout'ta hayatının gösterisini sergiliyor! Gün %DAY%
+196	Text.Presence.EscapedPrison16	484075738ae7	Big Top Breakout'ta palyaçoluğu bitirdi! %DAY%
+198	Text.ActivityFeed.EscapedPrison16.Cap	fd71ac2c7c1b	$USER_NAME_OR_ID, Big Top Breakout'ta palyaçoluğu bitirdi!
+200	Text.Stats.MagicianDaysWorked	73fd3785acb7	Yapılan Numaralar
+201	Text.Stats.MagicianJob	32c0c84455c7	Sihirbaz
+203	Text.Milestone.DLC04.Escape1	0ad448dd71f4	Sınır Dışı
+204	Text.Milestone.DLC04.Escape2	5b3a7ab70274	Gülle Gibi
+205	Text.Milestone.DLC04.Escape3	55078804f681	Kurmalı Tuzak
+208	Text.DLC04.Intro.Cutscene.A	cc8fd9eb7f95	Hoş geldin!
+209	Text.DLC04.Intro.Cutscene.B	c51b86866919	Seni önceki hapishanenden almayı başardık…
+210	Text.DLC04.Intro.Cutscene.C	2d2ad0324bda	Biz bir sanatçı kazanıyoruz, cezaevi sistemi de bir hücre boşaltıyor…
+211	Text.DLC04.Intro.Cutscene.D	243ca26f044b	Herkes kazanıyor!
+213	Text.DLC04.Intro.Cutscene.E	35d785de2e43	Cirque Du Catastrophe'u yıllarca büyüttüm…
+214	Text.DLC04.Intro.Cutscene.F	35caf2a43fed	En iyi gezici sirk haline getirdim!
+215	Text.DLC04.Intro.Cutscene.G	cab8e224c619	Cezaevi sisteminin taşan fazlasını kullanarak…
+216	Text.DLC04.Intro.Cutscene.H	f783243ca48b	Seyirciyi eğlendirmek için!
+217	Text.DLC04.Intro.Cutscene.I	b0b176ecb2e8	Bu da tabii ki demek oluyor ki…
+218	Text.DLC04.Intro.Cutscene.J	23a78e8a7bec	Burada sahneye çıkman BEKLENECEK…
+219	Text.DLC04.Intro.Cutscene.K	f27ade56e9e2	Her gece.
+220	Text.DLC04.Intro.Cutscene.V	5874e868314f	Oo bravo!
+221	Text.DLC04.Intro.Cutscene.W	515e3c042278	Bir dahaki sefere iznimi al!
+223	Text.DLC04.Intro.Cutscene.L	e840174913b1	Sanatçılarımızın kalitesiyle gurur duyuyoruz
+224	Text.DLC04.Intro.Cutscene.M	00263ffb3ebf	Iıı…
+225	Text.DLC04.Intro.Cutscene.X	953ba03c74b3	Bir fil görmek ister misin?
+227	Text.DLC04.Intro.Cutscene.N	36759b0ed1c5	Bütün hayvanlarıma çok iyi bakarım
+228	Text.DLC04.Intro.Cutscene.O	bfc05b972e5b	SENİN de onları rahatsız etmeyeceğine güveniyorum
+230	Text.DLC04.Intro.Cutscene.P	0043074b59cd	Sözleşmemiz gereği yine de günlük programa uymak zorundasın…
+231	Text.DLC04.Intro.Cutscene.Q	d562917f9cf3	Sayımlar, yemek saatleri, duş saatleri… vesaire vesaire.
+233	Text.DLC04.Intro.Cutscene.R	73fa97a259e7	Sormadan söyleyeyim…
+234	Text.DLC04.Intro.Cutscene.S	0d32c344f18c	Hayır. Bozuk…
+235	Text.DLC04.Intro.Cutscene.T	34189cec935b	Haftalardır ateşleyemiyoruz
+237	Text.DLC04.Intro.Cutscene.U	ad649da5182b	Biraz dinlensen iyi olur, gösteri vaktine çok kalmadı…
+241	Text.DLC04.Generic.Cutscene.A	28527ec591e1	Bir çıkış yolu bulmam lazım…
+242	Text.DLC04.Generic.Cutscene.B	4907ee25d9f6	Hadi!
+243	Text.DLC04.Generic.Cutscene.C	a86b0e98e6d6	Vay… kusursuz…
+245	Text.DLC04.SP.Cutscene.A	e2e5c8dff111	Bir Hindistan Cevizi Kaskımı takayım yeter…
+246	Text.DLC04.SP.Cutscene.B	a93146dd6092	Önce Güvenlik!
+247	Text.DLC04.SP.Cutscene.C	f2d135289d64	AAAAARRRGHHHH!
+248	Text.DLC04.SP.Cutscene.D	a6b07b4b0603	ŞİMDİLİK…
+249	Text.DLC04.SP.Cutscene.E	6ecccc11ab8e	HER ŞEY YOLUNDA…
+250	Text.DLC04.SP.Cutscene.F	3f8911f10816	Off!
+251	Text.DLC04.SP.Cutscene.G	b8331ff5607b	Güvenli sevindim iniş oldu bir…
+252	Text.DLC04.SP.Cutscene.H	fc52adb6d5a2	özgürlüğe koşma şimdi vakti…
+254	Text.DLC04.MP.Cutscene.A	1fff7de9b61f	İşini yapma vakti, mekanik fare!
+255	Text.DLC04.MP.Cutscene.B	d911fdf3a43e	Biliyor musun?
+256	Text.DLC04.MP.Cutscene.C	00c6e4e30c1d	Bu yaptığım en iyi tamir işi
+257	Text.DLC04.MP.Cutscene.D	b031f1484a8a	Şu kaliteye bak…
+258	Text.DLC04.MP.Cutscene.E	f4896f52caf5	Bunun fotoğrafını çekmem lazım…
+259	Text.DLC04.MP.Cutscene.F	e186d0ebbbde	Kusursuz, öyle değil mi
+260	Text.DLC04.MP.Cutscene.G	f11b7922ebe8	Kesinlikle kusursuz
+261	Text.DLC04.MP.Cutscene.H	83b38e6329eb	Şu duvar parçası
+262	Text.DLC04.MP.Cutscene.I	51a8d95d892c	Tam orada…
+263	Text.DLC04.MP.Cutscene.J	e7cb4b23e55f	Onunla çok gurur duyuyorum…
+264	Text.DLC04.MP.Cutscene.K	32b58b0ebf48	Pekâlâ, çay vakti!
+265	Text.DLC04.MP.Cutscene.L	a00d4945ddfa	VUHUU!
+269	&Text.GuardBooth.GuardVoice	b856721ed317	Nereye gittiğini sanıyorsun?
+270	&Text.GuardBooth.GuardVoice	5fc4de9cd70e	Ciddi misin? Geri gir!
+271	&Text.GuardBooth.GuardVoice	7fdcc89ffbf4	Buradan çıkamazsın…
+272	&Text.GuardBooth.GuardVoice	9e27caf1bde5	Geri dön! HEMEN!
+273	&Text.GuardBooth.GuardVoice	9ce4fba63a27	SENİN gitmeye yetkin yok
+275	&Text.GuardBooth.PlayerVoice	41349dfd7981	Başka bir çıkış yolu bulmam lazım…
+276	&Text.GuardBooth.PlayerVoice	c5d2cc370132	Buradan olmaz
+277	&Text.GuardBooth.PlayerVoice	b0e19abceafa	Buradan gidemem
+278	&Text.GuardBooth.PlayerVoice	b5eb629a50d3	Başka bir yol bulmam lazım…
+279	&Text.GuardBooth.PlayerVoice	522115a29f65	Bu işe yaramaz
+282	Text.Quest.Fallen Comrades.FirstObjective	4b9cfa0fa1b4	$QuestGiver için bul: $ItemToGet
+283	Text.Quest.Fallen Comrades.SecondObjective	8235b1b17672	$ItemSpawnLocation denen kişiyi döv ve $QuestGiver için bul: $ItemToGet
+284	Text.Quest.Fallen Comrades.ThirdObjective	396831a16436	$QuestGiver için sonuncusunu bul: $ItemToGet1
+288	Text.Interact.Juggle	c5a6d1e7f423	Hokkabazlık
+289	Text.Interact.HulaHoop	fecf1b6f03f6	Hula Hoop
+290	Text.Interact.FireBreathe	d5254fe37ce4	Ateş Püskürtme
+291	Text.Interact.Unicycle	1bc1682eeb68	Tek Tekerlekli Bisiklet
+293	Text.DLC04.MultiPlayerTip.NameNEW	4333b1ab1580	Kurmalı Tuzak (Çok Oyunculu İpucu)
+295	Achievement	e20431f7befd	Eğlenmiyor musunuz?! (Altın / 75)
+296	Achievement	a3596f824fd7	Big Top Breakout'tan herhangi bir yolla kaç.
+297	Achievement	2fa393f799dc	Gülle Gibi (Gümüş / 50G)
+298	Achievement	69d7583d331b	Tek oyunculu özel kaçışı tamamla.
+299	Achievement	14d2ea2cc10e	Kurmalı Tuzak (Gümüş / 50G)
+300	Achievement	d3b9abaa87e0	Çok oyunculu özel kaçışı tamamla.
+301	Achievement	11660a052bd0	Palyaçoluk (Bronz / 25G)
+302	Achievement	0d789609089c	'Gülünecek Bir Şey Yok' görevini tamamla.
+303	Achievement	d3f0ae82222a	Bu Bir İllüzyon, Numara Değil (Bronz / 25G)
+304	Achievement	67d9991c7289	'Göz Boyama' görevini tamamla.
+305	Achievement	988bc4881adf	Sahne Korkusu (Bronz / 25G)
+306	Achievement	107901ea7a29	Üç gün üst üste Gösteri Vakti programına gitmekten kaç.
+309	EscapeMethods.DLC04_Single	5b3a7ab70274	Gülle Gibi
+310	EscapeMethods.DLC04_Multi	55078804f681	Kurmalı Tuzak
+311	Text.Frontend.DLC04.Name	b23ab434f54a	Big Top Breakout

@@ -1,0 +1,187 @@
+row	id	en_sha	tr
+5	Text.Quest.Vampire.Name	ed448e9243de	Gölgelerde Neler Yapar…
+6	Text.Quest.Vampire.Desc	8b2454d05d0d	Bu mekânın çatı katında bir vampir olduğunu biliyorsundur belki. O kan emici yüzünden her sabah ısırık izleriyle uyanıyorum. \n\n Bana Tıraş Losyonu getirmen lazım; umarım bir dahaki sefere boynuma yaklaştığında o şeyin iştahını kaçırır!
+7	Text.Quest.Vampire.FirstObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+8	Text.Quest.Vampire.Pt2.Desc	16b3f54132a9	Iyy… Pardon, o iğrenç yaratık yine boynuma dadandı. \n\nBana bir Yatak Mankeni üretmen lazım; o kan emiciyi kandırıp ortaya çıkaracağım, sonra hiç beklemediği anda onu haklayacağım!
+9	Text.Quest.Vampire.SecondObjective	3ab0daa51c71	Bir $ItemToCraft üret ve $DeliverTo adlı kişiye ver
+10	Text.Quest.Vampire.Pt3.Desc	d0a36ef26a40	O lanet yaratık beni yine ısırdı…. \n\n Şimdi tek ihtiyacım bir Tahta Kazık, sonra tuzağı kurup bu işi temelli bitirmeye hazırım! \n\n Duyduğuma göre gardiyanlar bu mekânın bodrumunda bir Tahta Kazık saklıyormuş.
+11	Text.Quest.Vampire.ThirdObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+13	Text.Quest.BumpInTheNight.Name	1093c0f5decd	Gecenin Hayaleti
+14	Text.Quest.BumpInTheNight.Desc	38fdecf228d5	Buradaki diğerlerini bir hayalet olduğuna ikna edebileceğime eminim! İlk iş, 'hayaletim' için bir karakter uydurmam lazım; buralarda bir yerde kullanabileceğim eski bir Aile Fotoğrafı vardır mutlaka?
+15	Text.Quest.BumpInTheNight.FirstObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+16	Text.Quest.BumpInTheNight.Pt2.Desc	62cc0c22e251	O 'hayalet' onlarla iletişim kurmaya başlasa buradakilerin ödü kopar, değil mi? Bana bir Kutu Boya getir; hayaletimiz buralardaki duvarlara mesaj bırakmaya başlamak üzere!
+17	Text.Quest.BumpInTheNight.SecondObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+18	Text.Quest.BumpInTheNight.Pt3.Desc	01f6612fac5b	Şimdiye kadar bu kadar iyi gitmesine inanamıyorum! Şimdi son adım… herkes ürkütücü bebeklerden nefret eder, değil mi? Bence bir Escapists Figürü üretip benim için bir masaya yerleştirirsen herkesin içine korku salar!
+19	Text.Quest.BumpInTheNight.ThirdObjective	5d00639f4bf4	Bir $ItemToCraft üret ve $DeliverItemTo adlı kişinin masasına koy
+21	Text.Quest.DeeperUnderground.Name	3be6dd81b7c5	Benim Zombim
+22	Text.Quest.DeeperUnderground.Desc	ff8ec8466b29	Buradaki herkes zombilere neden bu kadar kötü davranıyor? Birkaç zorba bir Zombi Eli'ni alıp saklamış! Lütfen onu geri getir…
+23	Text.Quest.DeeperUnderground.FirstObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+24	Text.Quest.DeeperUnderground.Pt2.Desc	cf3b8de6953c	O zombilerde biraz insanlık görebildiğime eminim… Bana bir Sahte Çiçek üretir misin, bir anı canlandırıp canlandırmayacağını görmek istiyorum.
+25	Text.Quest.DeeperUnderground.SecondObjective	3b4d05c881da	$QuestGiver için üret: $ItemToCraft
+26	Text.Quest.DeeperUnderground.Pt3.Desc	5ba4871b3820	Belki de bu kadar yavaş hareket ettikleri için zorbalığa uğruyorlardır? Hmmm… belki bir Enerji İçeceği adımlarına biraz canlılık katar?
+27	Text.Quest.DeeperUnderground.ThirdObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+28	Text.Quest.DeeperUnderground.Pt4.Desc	6e951187cf2f	Zombiler kolay hedef ama bana bir Dolgulu Mahkûm Kıyafeti üretirsen en azından birini koruyabiliriz. Ha… bir de bana yardım etmeye devam edersen buradan nasıl kaçılacağına dair işe yarar bilgiler paylaşabilirim.
+29	Text.Quest.DeeperUnderground.FourthObjective	3b4d05c881da	$QuestGiver için üret: $ItemToCraft
+30	Text.Quest.DeeperUnderground.Pt5.Desc	faf0527997cc	Buradakiler sonunda zombilere saygılı davranmaya başlıyor. Yani… neredeyse herkes. Bana bir iyilik yapar mısın? Bir Balta üret, sonra $CombatTarget denen herife bir tadına baktır. Ona ders olsun.
+31	Text.Quest.DeeperUnderground.FifthObjective	8c5e42952d07	$ItemToCraft ile döv: $CombatTarget
+32	Text.Quest.DeeperUnderground.Pt6.Desc	efc5d19a1de1	Burada bir mahzen olduğunu biliyor muydun? Mezarlığın altında… Güya gizli bir geçidi varmış. Zombilerden biri onu bir anahtarın açabileceğini düşünüyor. Neyse, okültizm üzerine bir kitabımı kaybettim. Benim için bulabilir misin?
+33	Text.Quest.DeeperUnderground.SixthObjective	e4aa1faf224e	$ItemToGet eşyasını al (konum: $ItemSpawnLocation)
+34	Text.Quest.DeeperUnderground.Pt7.Desc	483f2b201a60	Bahsettiğim Gizli Geçit'i hatırlıyor musun? Eh, anahtarını ele geçirmiş olabilirim… Ama ona sonra geleceğiz. Bana bir Çürük Kürek üretebilir misin? Mezarlıktan birkaç ölümsüz daha kurtarmak istiyorum…
+35	Text.Quest.DeeperUnderground.SevenObjective	3ab0daa51c71	Bir $ItemToCraft üret ve $DeliverTo adlı kişiye ver
+36	Text.Quest.DeeperUnderground.Pt8.Desc	9f32262424af	Bana bir Süper Muşta üretirsen buradaki zombileri süresiz koruyabilirim. Bunu benim için yap, sana Gizli Geçit anahtarını vereyim… Sonra o anahtarla yerleşkenin kuzeybatısındaki bir tabuta gir, mahzenden kaçabilirsin!
+37	Text.Quest.DeeperUnderground.EightObjective	3ab0daa51c71	Bir $ItemToCraft üret ve $DeliverTo adlı kişiye ver
+41	Text.Item.ZombieHand	e30de4ecc74f	Zombi Eli
+42	Text.Item.MonsterArm	902fa66876a2	Canavar Kolu
+43	Text.Item.MonsterLeg	5c6db663c5cd	Canavar Bacağı
+44	Text.Item.Eyeball	530a7f7e35d9	Göz Küresi
+45	Text.Item.EmptyGiftBag	9a2599302f9c	Boş Hediye Çantası
+46	Text.Item.Candy	c2d3bfa84436	Şeker
+47	Text.Item.Pumpkin	c6c5211a5079	Balkabağı
+48	Text.Item.CarvedPumpkin	b831003887e0	Oyulmuş Balkabağı
+49	Text.Item.DirtyVampireRobes	9a161c3b9518	Kirli Vampir Pelerini
+50	Text.Item.VampireRobes	94cc95e2bd4a	Vampir Pelerini
+51	Text.Item.CreatureFood	8e12999f8eef	Deneysel Yemek
+52	Text.Item.CreatureFoodBowl	4b908e94f527	Mama Kabı
+53	Text.Item.SecretPassageKey	d7ad4bc12068	Gizli Geçit Anahtarı
+54	Text.Item.Weathervane	0000f529d6ab	Rüzgârgülü
+55	Text.Item.WoodenStake	04da94e781a5	Tahta Kazık
+56	Text.Item.AxeHead	7bd888a5d28c	Balta Başı
+57	Text.Item.ZombieGuardOutfit	daf5eb8c578e	Zombi Gardiyan Kıyafeti
+59	Text.Item.TreatBag	dda06dc4dafa	Şeker Çantası
+60	Text.Item.TrickBag	7ffca062ad3c	Şaka Çantası
+61	Text.Item.LightningConductor	892154851381	Paratoner
+62	Text.Item.Axe	9e28648fe9d1	Balta
+68	Text.JobName.PumpkinsName	46310dfcbcf2	Balkabağı Oyma İşi
+69	Text.JobName.PumpkinsDesc	47d14acff6a2	Balkabağı tedarikçisiyle olan düzenli siparişimizi iptal edemiyoruz. Bari bir işe yarasınlar.
+71	HUD.Interact.Job.Pumpkin.StepA	e40dbc761ba6	Balkabağı Al
+72	Text.NamePlateDistance.RawPumpkins	1a474d149d21	Balkabağı Kutusu
+73	HUD.Interact.Job.Pumpkin.StepB	ef445434741b	Balkabağı Oy
+74	HUD.Interact.Job.Pumpkin.StepC	eb7b88d48eaf	Oyulmuş Balkabakları
+75	Text.NamePlateDistance.FinishedPumpkins	ccf035c21373	Oyulmuş Balkabağı Kutusu
+77	HUD.Tutorial.Job.PumpkinBodyTextA	d04f15c7d772	Kutudan Balkabaklarını al.
+78	HUD.Tutorial.Job.PumpkinBodyTextB	4719aba44ac9	Balkabaklarını oyma masasında oy.
+79	HUD.Tutorial.Job.PumpkinBodyTextC	80758899eb56	Oyulmuş Balkabaklarını bitmiş ürün kutusuna koy.
+81	Text.JobName.PumpkinCarving.NoItem	4185409a8008	Bir Balkabağı lazım!
+84	Text.JobName.LaundryName	4c269ac5cafc	Vampir Çamaşırhanesi İşi
+85	Text.JobName.LaundryDesc	12a4d74549fd	Kimseyle pek konuşmaz ama çamaşırlarını yıkamayı da reddeder.
+87	HUD.Interact.Job.Laundry.StepA	088e90262858	Kirli Çamaşırları Al
+88	Text.NamePlateDistance.DirtyLaundry	ac679f5a5c76	Kirli Çamaşırlar
+89	HUD.Interact.Job.Laundry.StepB	04adda4ac0c7	Etkileşim
+90	Text.NamePlateDistance.WashingMachine	b1819c761ac0	Çamaşır Makinesi
+91	HUD.Interact.Job.Laundry.StepC	b4cbcc78ab75	Temiz Kıyafetleri As
+92	Text.NamePlateDistance.CleanOutfits	c9ce92f011b1	Gardırop
+94	HUD.Tutorial.Job.VampireBodyTextA	c1c5f46c7f87	Çamaşır sepetinden Kirli Vampir Pelerinlerini al.
+95	HUD.Tutorial.Job.VampireBodyTextB	171f45a06599	Kirli Vampir Pelerinlerini çamaşır makinesine koy.
+96	HUD.Tutorial.Job.VampireBodyTextC	da8aeb8bbd5d	Temiz Vampir Pelerinlerini çamaşır makinesinden al ve gardıroba as.
+99	Text.JobName.ExperimentName	851b2f7d142f	Profesörün Deneyi İşi
+100	Text.JobName.ExperimentDesc	3442134cd420	Profesörün son deneyleri doymak bilmez bir iştaha sahip. Onları iyi besle.
+102	HUD.Interact.Job.Experiment.StepA	6acaded2908a	Mama Kapları
+103	Text.NamePlateDistance.BowlContainer	3e805a4c2f03	Kap Kutusu
+104	HUD.Interact.Job.Experiment.StepB	8e12999f8eef	Deneysel Yemek
+105	Text.NamePlateDistance.FoodContainer	edd0dbf807c4	Yemek Kutusu
+107	HUD.Tutorial.Job.ExperimentBodyTextA	d549be37732b	Kutularından Deneysel Yemek Karışımı ve bir Mama Kabı al.
+108	HUD.Tutorial.Job.ExperimentBodyTextB	56a5ba877b5a	Her hücrede Mama Kabını yere koy, sonra Deneysel Yemekle doldur.
+110	Text.NamePlateDistance.ExperimentMat	0728a50df3d4	Mama Altlığı
+111	Text.Interact.ExperimentA	f84f5ff6cf8c	Buraya bir Mama Kabı koymam lazım…
+112	Text.Interact.ExperimentB	cdbeb01179c9	Deneysel Yemek lazım…
+115	Text.JobName.TrickOrTreatName	f5b2687d6345	Şeker mi Şaka mı İşi
+116	Text.JobName.TrickOrTreatDesc	46c07f437ec9	Şeker mi şaka mı diye kapı çalanlar baş belası. Gitsinler diye ne olursa verin.
+118	HUD.Interact.Job.TrickOrTreat.StepA	7854177d9b3a	Şeker mi Şaka mı Malzemeleri
+119	HUD.Interact.Job.Experiment.TrickOrTreatB	34c8fb64f488	Şeker mi Şakacı
+121	HUD.Tutorial.Job.TrickOrTreatTextA	d80f910dcf18	Kutudan malzemeleri al.
+122	HUD.Tutorial.Job.TrickOrTreatTextB	92d80326b2ca	Bir Şaka Çantası ya da bir Şeker Çantası üret.
+123	HUD.Tutorial.Job.TrickOrTreatTextC	6ec4d2c37f31	Ürettiğin çantayı şeker mi şakacıya ver.
+125	&Text.JobName.TrickOrTreat.Positive	56446837cbb9	Oh, şahane!
+126	&Text.JobName.TrickOrTreat.Positive	5b720ba45931	Nefis! Sağ ol!
+127	&Text.JobName.TrickOrTreat.Positive	6b0fbde127a0	Ooo evet!
+129	&Text.JobName.TrickOrTreat.Negative	c7bf6f7066eb	Bu da ne…
+130	&Text.JobName.TrickOrTreat.Negative	9d3b73407d53	Bu. İğrenç!
+131	&Text.JobName.TrickOrTreat.Negative	25a159222c53	Bu bir…. IYYYY!
+133	&Text.Customer.WaitingForService	200f6dacd319	Eee… Merhaba?
+134	&Text.Customer.WaitingForService	d31ecf4ec492	Şeker mi şaka mı?
+135	&Text.Customer.WaitingForService	f9869e6025eb	Kimse yok mu?!
+137	&Text.Inmate.ServicingCustomersJob	9f02e8b9ae32	Al bakalım!
+138	&Text.Inmate.ServicingCustomersJob	4ebd3564831b	Defol git!
+139	&Text.Inmate.ServicingCustomersJob	4eeef5c00155	Seni nankör herif…
+142	Text.Presence.InGamePrison14	4a97255f94f7	Wicked Ward'da korkmamaya çalışıyor! Gün %DAY%
+143	Text.Presence.EscapedPrison14	b032a13cfdc7	Wicked Ward kâbusundan kaçtı! Gün %DAY%
+145	Text.ActivityFeed.EscapedPrison14.Cap	a0919f0b95b9	$USER_NAME_OR_ID, Wicked Ward kâbusundan kaçtı!
+148	Text.CryptEscape.Stage01.Fail	b52da0e03988	Belki buralarda biri beni buna hazırlayabilir?
+149	Text.CryptEscape.TooManyPlayers	9a236fe763b3	Bunu ancak tek başıma yapabilirim…
+151	Text.MonsterEscape.Stage01.Fail	cae4210b70c0	Bir Canavar Bacağı bulmamız lazım…
+152	Text.MonsterEscape.Stage01.Succeed	e49a45c1a10c	Harika! Şimdi bir Canavar Kolu…
+153	Text.MonsterEscape.Stage02.Fail	4db092d7f68a	Bir Canavar Kolu bulmamız lazım…
+154	Text.MonsterEscape.Stage02.Succeed	72d294826dbf	Şimdi bu ucubeyi bir arada tutacak biraz Cıvata…
+155	Text.MonsterEscape.Stage03.Fail	a03eb51f1f99	Biraz Cıvata bulmamız lazım…
+156	Text.MonsterEscape.Stage03.Succeed	614290b0b4a6	Bir enerji kaynağı lazım… Yıldırım iş görebilir mi?
+157	Text.MonsterEscape.Stage04.Fail	b7cd5de54586	Bir Paratoner üretip çatıya yerleştirmeliyiz!
+160	Text.MonsterEscape.PlaceLightningConductor	593294295066	Paratoneri Yerleştir
+161	Text.MonsterEscape.ConstructMonster	baba7d0c74fc	Canavarı Birleştir
+163	Text.MonsterEscape.Conductor.Stage01.Fail	da4f1a972ef0	Buraya bir Paratoner yerleştirmemiz lazım…
+164	Text.MonsterEscape.Conductor.Stage01.Succeed	93a5877caf7d	Artık o Canavara can verebiliriz!
+165	Text.MonsterEscape.Conductor.Stage02.Succeed	ef39ef3b29b8	Laboratuvara geri inmeliyim…
+167	Text.MonsterEscape.TooFewPlayers	59b799cc6beb	Bunu tek başıma yapamam…
+168	Text.MonsterEscape.PlayerProximity	d8653ad15e79	Diğerleri olmadan gidemem!
+172	Text.DLC02.SinglePlayerTip.Name	e0109e4f9114	Yeraltı İşleri
+173	Text.DLC02.SinglePlayerTip.Desc	67c71aa18b10	Bu kurumun eski sahiplerinden biri diri diri gömülmekten o kadar korkuyordu ki mahzene gizli bir tünel yaptırmıştı. Yalnızca özel bir anahtarla açılabilen bir tünel.\n\nBu aralar mahzene girmek zor olmasa gerek. Tabutlar yerleşkenin kuzeybatısında yapılıp hazırlanıyor. Kullanılmayan bir tabut bul ve içine gir, personel onu mahzende huzura erdirmeye can atacaktır. Ama… anahtar olmadan bu boşa bir çaba olur.\n\nGizli Geçit Anahtarı zamanın içinde kaybolup gitti; belki buralarda biri onu nerede bulacağını biliyordur?
+175	Text.DLC02.MultiPlayerTip.Name	a7e0432202a8	Canavar Partisi (Çok Oyunculu İpucu)
+176	Text.DLC02.MultiPlayerTip.Desc	2499248de285	Profesörün en son deneyi, yerleşkenin güneydoğusundaki bir laboratuvarda yarım halde yatıyor. \n\nO korkunç yaratık hiç şüphesiz yolundaki herkesi korkutup kaçırır… gardiyanlar dağılır, köpekler inleyerek gölgelere sıvışır, Müdür bile buradan olabildiğince hızlı çıkmaya çalışır. Herkes canını kurtarmaya çalışırken gizlice sıvışmak kolay olur…\n\nCanavarın son parçaları eksik. Üstelik ona can vermek için bir elektrik şoku gerekecek. Bir Paratoner, çatıya düşen bir yıldırımı aşağıdaki laboratuvara yönlendirmeye yardımcı olur…
+179	Text.Cutscene.Intro.A	d2c6228b2f3f	Ne… Neredeyim?
+180	Text.Cutscene.Intro.B	353628987c02	SEN DE NESİN?!
+181	Text.Cutscene.Intro.C	005c4e808f1c	Uyandın!
+182	Text.Cutscene.Intro.D	e86f8354b0f2	O zaman başlayalım…
+183	Text.Cutscene.Intro.E	f2457d7fb93e	Profesör tarafından denek olarak seçildin.
+184	Text.Cutscene.Intro.F	c51ff41979d0	Şanslı şey seni…
+185	Text.Cutscene.Intro.G	3280b504acf9	Sayım için buraya gelmen bekleniyor.
+186	Text.Cutscene.Intro.H	9b88fd741ed2	Aşçılarımız burada yemek servis eder…
+187	Text.Cutscene.Intro.I	8b0a30101d57	Ama 90 yıl önce öldüler, o yüzden tat alma duyuları…
+188	Text.Cutscene.Intro.J	7c5d24fd2bc8	Biraz eksik…
+189	Text.Cutscene.Intro.K	e5a5c402a107	Revir personelimiz son teknoloji bilgiye sahiptir…
+190	Text.Cutscene.Intro.L	5c1d730c46f6	Sülükle iyileşmeyecek şey yoktur…
+191	Text.Cutscene.Intro.M	e86830de70ac	105 yaşına göre iyi görünüyorum, değil mi?...
+192	Text.Cutscene.Intro.N	48e988442a04	Ama neden ben…
+193	Text.Cutscene.Intro.O	dba884031fc3	Devam edelim….
+194	Text.Cutscene.Intro.P	5ef67b2d21f6	Spor salonumuz var!
+195	Text.Cutscene.Intro.Q	c8694953a41a	Görünüşe göre siz sıcakkanlılar bu tür şeylerden hoşlanıyorsunuz?
+196	Text.Cutscene.Intro.R	8994988a64e6	Bekçi köpeklerimiz Profesörün deneylerinden yalnızca biri…
+197	Text.Cutscene.Intro.S	7f64e0326f0b	Köpek DNA'sı ile saf saldırganlığın birleşimi!
+198	Text.Cutscene.Intro.T	11d34df8f7ad	Ama bu hiç mantıklı değil…
+199	Text.Cutscene.Intro.U	e34cc82e7ef6	SORGULAMA!
+200	Text.Cutscene.Intro.V	3f312f17ad80	Profesör çok meşgul…
+201	Text.Cutscene.Intro.W	1c220ab60e4b	Laboratuvarından uzak durmalısın…
+202	Text.Cutscene.Intro.X	3308ea859131	Şimdi… Hücrene…
+203	Text.Cutscene.Intro.Y	e5d850340ebd	Ama benim burada olmamam gerekiyor…
+205	Text.Cutscene.Gen.A	c316859509c1	Bu sefer iyi bir ganimet topladım…
+206	Text.Cutscene.Gen.B	4a5ffc71362f	Biri bana bir göz verdi!
+207	Text.Cutscene.Gen.C	9dcf33e7bd56	… gerçek bir göz!
+208	Text.Cutscene.Gen.D	5424ef8c4d74	Amma yavan bir kostüm be ahbap…
+209	Text.Cutscene.Gen.E	9364909d4ae9	Eyvah…
+210	Text.Cutscene.Gen.F	a855bbd060f9	İşte kostüm dediğin BU…
+212	Text.Cutscene.MP.A	a2c9217774bc	Elektrik geldi!
+213	Text.Cutscene.MP.B	fefcb8f41d33	İşte bu….
+214	Text.Cutscene.MP.C	2fd530efb54e	Yaşıyor!
+215	Text.Cutscene.MP.D	57ae6df9d91c	Yıldırım binaya düştü!
+216	Text.Cutscene.MP.E	f50429636bed	Gidip hasara bakın…
+217	Text.Cutscene.MP.F	34e51a88bdcb	Emredersiniz, Efendim…
+218	Text.Cutscene.MP.G	d9fe0b7f42e1	AAAAAUUUUURRRRRGGHHH
+219	Text.Cutscene.MP.H	0fa1418b090d	BU DA NE?!!!
+220	Text.Cutscene.MP.I	e046c87cd5f2	AAAAARRGHHH!
+221	Text.Cutscene.MP.J	f28c80bbfd41	Görünüşe göre biri kapıyı kilitlemeyi unutmuş…
+223	Text.Cutscene.SP.A	f9362ee737c8	Bakalım burada ne varmış?
+224	Text.Cutscene.SP.B	21282de6a762	Birini atlamış olmalıyım…
+225	Text.Cutscene.SP.C	92fbba33ecc4	Şimdi bakalım…
+226	Text.Cutscene.SP.D	08be4adf063f	Vay vay, şuna bak! Anahtar deliği…
+227	Text.Cutscene.SP.E	a715fedc5063	AAARGHHH!
+228	Text.Cutscene.SP.F	3adec802e814	Merhaba?...
+229	Text.Cutscene.SP.G	e63adce86aa8	Manyak!
+233	Text.Frontend.DLC02.Name	9ecc46e3d8eb	Wicked Ward
+234	Text.Frontend.DLC02.Description	e87fd65ac64f	Onlarca yıl terk edilmiş halde kalan bu ürkütücü hastaneye dahi ama sapkın bir bilim insanı el koydu! Bir zamanlar dinlenme ve şifa yeri olan bu duvarlar artık laboratuvarlara ve korkunç yaratıklara ev sahipliği yapıyor. Mahkûmlar üzerinde deney yapmak için mükemmel bir yer! Uyarayım… huzuru ölümsüz personel koruyor, koridorlarda da hayaletler dolaşıyor…
+235	Text.Frontend.DLC02.Upsell	73b957891fa8	Çılgın bir bilim insanı ve ölümsüz sürüsü gotik koridorlardaki dehşet krallığını koruyor. Dışarıda gök gürültüsü, yağmur ve şimşeklerle dolu uğursuz bir gökyüzü çevredeki ormanı örtüyor. Bu ürkütücü doğaüstü kodestan özgürlüğe giden yolu bir kez daha üreterek, dövüşerek ve plan kurarak bulman gerekecek.
+238	Text.DLC02.Guard.Prefix	01fda1aedc6a	Zombi Memur
+239	Text.DLC02.Warden.Prefix	6511f4dadcda	Profesör
+241	Text.Player.EmptyContainer	5f365f808ef6	Kutu boş!
+243	Text.Prison.DLC02	9ecc46e3d8eb	Wicked Ward
+245	Text.JobName.TrickOrTreat.NoItem	b52f44ef6110	Onlara hiçbir şey vermeden olmaz!
+247	EscapeMethods.DLC02_Single	e0109e4f9114	Yeraltı İşleri
+248	EscapeMethods.DLC02_MultiPlayer	d4a92cd27246	Canavar Partisi
+250	Text.Crypt.Interact	5c6abfd99288	Buralarda bir yerde bir tabut atölyesi olmalı...

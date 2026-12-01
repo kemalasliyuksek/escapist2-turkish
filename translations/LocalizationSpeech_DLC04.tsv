@@ -1,0 +1,134 @@
+row	id	en_sha	tr
+5	&Text.Guards.RollCallStart	b1f2ebfb4be1	Buyurun! Buyurun!
+6	&Text.Guards.RollCallStart	6bd62e536363	İçten gülümse!
+7	&Text.Guards.RollCallStart	c1063b926a73	Tıpkı son seyircilerimiz gibi, ben de eğlenmedim…
+8	&Text.Guards.RollCallStart	14075a744e8a	Ne acınası bir topluluk
+9	&Text.Guards.RollCallStart	eaf4be617466	İşte bu… yorumlarımızın neden bu kadar kötü olduğunun sebebi
+12	&Text.Guards.RollCallMain	36f9dd39ade3	Lütfen yüz boyalarınızı sürerken dikkatli olun…
+13	&Text.Guards.RollCallMain	fa6b4a5a2299	Kim muz kabuklarını yere atıp duruyor?!
+14	&Text.Guards.RollCallMain	e43689c0d4f4	Bilet satışları düşüyor…
+15	&Text.Guards.RollCallMain	612da1ce8fd7	Hayvanlara artık yemek vermeyin
+16	&Text.Guards.RollCallMain	1648274a4660	Muhallebili turtaları yemeyi bırakın!
+17	&Text.Guards.RollCallMain	eb63dea7c593	Halk sizi görmek için PARA ÖDÜYOR!
+18	&Text.Guards.RollCallMain	1006e2aa3f26	Sirk Şefi endişeli…
+19	&Text.Guards.RollCallMain	c19fb0d10a32	Sirk Şefi'nin şapkası bir aksesuar DEĞİLDİR
+22	&Text.Inmates.GuardBanter	3e52f1c28ab8	Koltuk altlarım pişik merkezi…
+23	&Text.Inmates.GuardBanter	6113916bfd6e	Mayolardan önceki bir hayatı hatırlamıyorum
+24	&Text.Inmates.GuardBanter	9cb5ec1944e5	Bak nasıl kaldırıyorum!
+25	&Text.Inmates.GuardBanter	69e4d50b8d10	Bahse girerim onu kaldırabilirim…
+26	&Text.Inmates.GuardBanter	4b0eaa2f2194	Bir güç gösterisine daha tanık olmak ister misin?!
+27	&Text.Inmates.GuardBanter	ade8b10c94c4	Adını söyle, kaldırayım!
+28	&Text.Inmates.GuardBanter	b0a0055a326a	Bir sonraki güç gösterim için…
+29	&Text.Inmates.GuardBanter	05d6b575c216	Hayranlıkla izleyin!
+30	&Text.Inmates.GuardBanter	9b9a3c89b3c4	Bu kıyafetler hayal gücüne pek bir şey bırakmıyor…
+31	&Text.Inmates.GuardBanter	cce8e4dde543	Keşke ceket falan giyebilsem
+32	&Text.Inmates.GuardBanter	ff8b0175f705	Kaslarımın bile kasları var
+33	&Text.Inmates.GuardBanter	b8e4f6a32863	Bir keresinde şu treni çektim!
+34	&Text.Inmates.GuardBanter	39b39fd55d99	Bir düzine adamı kaldırabilirim!
+35	&Text.Inmates.GuardBanter	2d584224d843	Şuna bak!
+36	&Text.Inmates.GuardBanter	571718688f76	Poz vereceğim, geri çekil
+37	&Text.Inmates.GuardBanter	b362e0d3254c	Zirvedeki fiziksel kondisyonun bu örneğini izleyin!
+38	&Text.Inmates.GuardBanter	2143f6038cbe	Sen! Pazumu yokla
+39	&Text.Inmates.GuardBanter	ba55f332d44b	Ben bir gösteriyim
+40	&Text.Inmates.GuardBanter	2f91d9b14cfd	Sana ne kadar güçlü olduğumu söylemiş miydim?
+41	&Text.Inmates.GuardBanter	be4e01ba01d8	Kaldıramadığım tek şey senin moralin
+44	&Text.Visitor.Greet	a85004edc3ea	Merhaba, canım…
+45	&Text.Visitor.Greet	e0d83199677c	Son performansın harikaydı!
+46	&Text.Visitor.Greet	fc9e3d22e12e	Kıyafetinin içinde şahane görünüyorsun!
+47	&Text.Visitor.Greet	6ef86e971e9b	Sen hep tam bir sahne insanıydın
+48	&Text.Visitor.Greet	9a4d09577668	Hiç izin günün olmuyor mu?
+51	&Text.NPC.MedicCarrying	6b20866620de	Bu bir tuhaf geliyor!
+52	&Text.NPC.MedicCarrying	406de6f0c898	Şimdi gülmüyorsun ama!
+53	&Text.NPC.MedicCarrying	539beb8a96ea	Eğlenmiyor musunuz?
+54	&Text.NPC.MedicCarrying	ad925daf5bbc	Palyaçoluğu bırak!
+55	&Text.NPC.MedicCarrying	d29ca7a52315	Yüzünde hâlâ gülümseme var!
+56	&Text.NPC.MedicCarrying	3852bbddcb75	Bu bir komedi mi yoksa trajedi mi?
+57	&Text.NPC.MedicCarrying	22362555a0f3	Gülme damarım kırılmış gibi!
+60	&Text.NPC.Warden	2c0a339dc063	Palyaçoları gönderin!
+61	&Text.NPC.Warden	f7a41f38ce88	Dünyanın en büyük gösterisi!
+62	&Text.NPC.Warden	6ede6c0d49fa	Toptaki o kazanın viral olmasına çok sevindim
+63	&Text.NPC.Warden	2c033d818020	Hayvanlar çok gürültülü olabiliyor
+64	&Text.NPC.Warden	3ea92d8888d0	Ne kadar para o kadar köfte
+65	&Text.NPC.Warden	f954d62a4d80	Son zamanlarda tutuklanan cimnastikçi var mı diye sormalıyım…
+66	&Text.NPC.Warden	404ef3fe582b	Yerel halk gösteriye pek ısınamadı
+67	&Text.NPC.Warden	fcf72d09fae4	Bayanlar baylar!
+68	&Text.NPC.Warden	ecd95b46f36b	Öbür kıyafetimi kuru temizlemeciden almam lazım
+69	&Text.NPC.Warden	91971a16d4ff	Bu bıyığın ağdası bana servete mal oluyor
+70	&Text.NPC.Warden	9d83dbdf01bd	Her şey marka meselesi!
+71	&Text.NPC.Warden	d3fc9e38a2fe	Profesyonel işe alan Sirk Şefleri tanıyorum, korkaklar
+72	&Text.NPC.Warden	00a99307a6e3	Biriktirilen kuruş kazanılmış kuruştur
+73	&Text.NPC.Warden	614a868e9f47	Mayoları ortak kullanmanın nesi kötü anlamıyorum
+74	&Text.NPC.Warden	1b978d431aef	Aklıma gelen en iyi fikir bu
+77	&Text.NPC.Warden.ShowTime	c4f7ee11812c	Görün şu marifetleri!
+78	&Text.NPC.Warden.ShowTime	57362f0f8c04	Korkmayın, hayranlıkla izleyin!
+79	&Text.NPC.Warden.ShowTime	1e8fc82eef4c	Bunlar eğitimli profesyoneller, bayanlar baylar!
+80	&Text.NPC.Warden.ShowTime	2f40eb8e606e	Bunu evde denemeyin!
+81	&Text.NPC.Warden.ShowTime	2a4b6421aec4	Hayretle izleyin!
+82	&Text.NPC.Warden.ShowTime	5c03e23ec5f3	Bunu nasıl yapıyorlar?!
+83	&Text.NPC.Warden.ShowTime	adeea4d1cc0d	Şunu da eklemeliyim, biletler iade edilmez!
+86	&Text.Inmates.Banter	5fdea53e2d8b	Artık gülmüyorum…
+87	&Text.Inmates.Banter	7301aa8fec94	Gözüme yüz boyası kaçtı…
+88	&Text.Inmates.Banter	7fa1134d229b	Ben komik biri değilim
+89	&Text.Inmates.Banter	18593c56120d	Normal hapishaneyi tercih ederdim
+90	&Text.Inmates.Banter	a15e0e00dbdc	Hey hey!
+91	&Text.Inmates.Banter	319bf49deb05	Yumurta palyaçoya ne demiş? "Beni çatlatıyorsun!"
+92	&Text.Inmates.Banter	37c0eadfca59	Bu palyaço ayakkabılarını ben yaptım… hiç de küçük bir iş değildi!
+93	&Text.Inmates.Banter	c2af4b3a1f1b	Satılık: Paraşüt. Yalnızca bir kez kullanıldı, hiç açılmadı.
+94	&Text.Inmates.Banter	b8d7597f2cae	Adamın biri gülmüş, saksıya koymuşlar.
+95	&Text.Inmates.Banter	46d7653520cd	Elimizden gelen tek şey gülümsemek!
+96	&Text.Inmates.Banter	e63b486e42bc	Tak tak…
+97	&Text.Inmates.Banter	5e34b0280539	Tavuk karşıya neden geçmiş?
+98	&Text.Inmates.Banter	35fe3169e9dc	Hayatta bir kez yaşanacak bir geziye çıktım. Bir daha asla.
+99	&Text.Inmates.Banter	4c676d2a7a91	Hiçbir zaman partinin neşesi olmadım…
+100	&Text.Inmates.Banter	917645846f67	Palyaçolardan nefret ederdim, şimdi halime bak…
+101	&Text.Inmates.Banter	f04ba513c4f7	Toplanın millet!
+102	&Text.Inmates.Banter	1aa19101db15	Bırakın sizi eğlendireyim!
+103	&Text.Inmates.Banter	abd67a1bbb63	Peruğuma sakız yapıştı
+104	&Text.Inmates.Banter	e35effc0d24e	Aslanlar beni korkutuyor
+105	&Text.Inmates.Banter	f81d9dc9999c	Bir at bara girmiş… boş ver
+106	&Text.Inmates.Banter	54eaaccbb2c5	Repliklerimi sürekli karıştırıyorum
+107	&Text.Inmates.Banter	5d7c3330c529	Az kalsın hula hoopla gözünü çıkarıyordum
+108	&Text.Inmates.Banter	a3f5ba667c88	O tek tekerlekli bisikletler ölümcül!
+109	&Text.Inmates.Banter	69c032aced42	Seyirci benden nefret ediyor…
+110	&Text.Inmates.Banter	3ef6726c08eb	Fort Tundra'da olmayı tercih ederdim
+111	&Text.Inmates.Banter	f93d26d8cc03	O sihirbaz kendini harika sanıyor…
+112	&Text.Inmates.Banter	f0e1ab039081	Seyirciyi suçlayamam, ben de bunu izlemek için para vermezdim
+113	&Text.Inmates.Banter	01c9a7d20bc3	Keşke biz de o Aslanlar kadar iyi yesek
+114	&Text.Inmates.Banter	6ffa18e14d09	Umarım ailem gösteriye gelmez
+115	&Text.Inmates.Banter	d0cdb6e2f53e	Filin benden hoşlanmadığını seziyorum
+116	&Text.Inmates.Banter	efadd64d2e69	Demek eğlence buymuş, ha?
+117	&Text.Inmates.Banter	3d323a08e81b	Muhallebili turtaları yemeden duramıyorum
+118	&Text.Inmates.Banter	6fbfa234cb27	Kanişlerden biri lastik tavuğumu çaldı
+119	&Text.Inmates.Banter	8521f99d5fcc	O dış duvarlardan geçmenin imkânı yok
+120	&Text.Inmates.Banter	29bf614a0112	Bu peruk çok kaşındırıyor!
+121	&Text.Inmates.Banter	8043b79cd58a	Girişteki gardiyanları geçmenin imkânı yok
+122	&Text.Inmates.Banter	c717ce9c9489	Sınıf arkadaşlarım beni 'En Az Eğlenceli' seçti
+123	&Text.Inmates.Banter	63e5a5c70464	Repertuvarım…. Boş
+124	&Text.Inmates.Banter	ffb6a952b55e	Keşke ben de mayo giyebilseydim
+125	&Text.Inmates.Banter	0c33112931a9	Kimse gülmüyor
+128	&Text.NPC.Giuseppe	01bdcc3f1eb8	Havada yeniden uçmayı nasıl da özledim…
+129	&Text.NPC.Giuseppe	0b96d75d99bc	Keşke BİRİ topumu tamir etse!
+130	&Text.NPC.Giuseppe	f132155504c9	Ben uçmak için doğdum!
+131	&Text.NPC.Giuseppe	3b7917293021	Buralarda bakım ekibi tam bir şaka…
+132	&Text.NPC.Giuseppe	aa415f7eedca	Tek ve eşsiz… Uçan Giuseppe!
+133	&Text.NPC.Giuseppe	daa6bf877184	Başka bir numara öğrenmem gerekebilir
+134	&Text.NPC.Giuseppe	ec2bf4409c46	Bir hobiye ihtiyacım var
+137	&Text.NPC.Magician	b2f81550d2c7	Keşke maaş zarfımı sihirle büyütebilsem
+138	&Text.NPC.Magician	9684bc3f7c72	Birdenbire, bir başarısızlık hissi…
+139	&Text.NPC.Magician	3f24d42e2dc3	Televizyonda olmalıyım
+140	&Text.NPC.Magician	9b1d393f0e59	Asamı sürekli bir yere koyup bulamıyorum
+141	&Text.NPC.Magician	20c3999a9e21	Bir kart seç, herhangi bir kart…
+142	&Text.NPC.Magician	71e98f3c641e	En azından kendi vagonum var
+143	&Text.NPC.Magician	518c2f07910c	Yeteneğim ne zaman keşfedilecek?
+144	&Text.NPC.Magician	29c03185c855	Televizyondaki yetenek yarışması beni neden reddetti?
+145	&Text.NPC.Magician	40f91855a801	Eleştirmenlerin dediğinden daha iyiyim, bilesin
+146	&Text.NPC.Magician	8b8042ce15b9	Asistanım nerede?
+149	&Text.GuardDog.Doggie	8f14571b6863	Grrrr
+150	&Text.GuardDog.Doggie	defa6dd17299	Hırrr
+151	&Text.Chase.Missing.Doggie	bcc9ceb707df	Hah hah
+152	&Text.Inmates.Attacked.Doggie	defa6dd17299	Hırrr
+153	&Text.GuardDog.Doggie	971be2e6ba52	Hav
+154	&Text.GuardDog.Doggie	971be2e6ba52	Hav
+155	&Text.Love.Doggie	971be2e6ba52	Hav
+156	&Text.Chase.Missing.Doggie	971be2e6ba52	Hav
+157	&Text.Contraband.Doggie	3d7b612f106d	HAV HAV

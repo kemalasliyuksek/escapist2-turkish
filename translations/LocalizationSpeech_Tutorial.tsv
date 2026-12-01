@@ -1,0 +1,91 @@
+row	id	en_sha	tr
+4	Text.Tutorial.A	b888fcd9d0f3	Bir sabah uyandım ve kendi kendime dedim ki: yeter artık. Çıkmak istiyordum. Buradan gitme vakti gelmişti.
+6	Text.Tutorial.B	55263ad0609d	[IN=Open] ile masayı açtım ve [IN=UI_Submit] ile içindeki her şeyi aldım; çünkü bu mekândan kurtulmak için bu eşyalara ileride ihtiyacım olacağını biliyordum…
+8	Text.Tutorial.C	7ac57e4c41c4	Bir silah üretmek için gereken eşyalara bakmak üzere [IN=Open Ingame Menu] tuşuna bastım. Silahı seçtim ve iki eşyayı [IN=UI_Submit] ile birleştirip ürettim.
+9	Text.Tutorial.C_PC	8a6d940114b2	Bir silah üretmek için gereken eşyalara bakmak üzere [IN=Hotkey_CraftingMenu] tuşuna bastım. Silahı seçtim ve iki eşyayı [IN=UI_Submit] ile birleştirip ürettim.
+11	Text.Tutorial.D	2e1f14eb91d5	Karmaşık bir kaçış planı uygularken başarının sırrı dikkat çekmemektir. Beni bir sonraki program dilimine götürecek Sarı Oku takip ettim: Sayım!
+13	Text.Tutorial.E	43f41909cf11	Sayımda sakin kalmak için elimden geleni yaparken düşündüm… Bir şeyler çevirdiğimi biliyorlar mıydı? Bir planım olduğunu? Bu gergin durumda rahatlamaya çalışıp derin bir nefes aldığımda kafam açıldı…
+15	Text.Tutorial.F	0693f002d2de	Ömrüm boyunca modern değerleri nasıl bir kenara attıysam korkuyu da öyle bir kenara attım; Chuck adında bir mahkûm ilgimi çekiyordu! Merdivenlerin yanındaki Yeşil Okun bana bir şey anlatmaya çalıştığını sezmiştim…
+17	Text.Tutorial.G	86d4df85e331	Kimse bakmıyorken [IN=UI_CycleLeft] ya da [IN=UI_CycleRight] ile Çoraplı Gürz'ü kuşandım. Buradan çıkma hırsıyla gözüm dönmüş halde [IN=CombatTargetting] ile hedefime kilitlendim, sonra onu bayıltmak için [IN=Attack] ile saldırdım!
+19	Text.Tutorial.H	93597ef2de58	Chuck baygın yatarken [IN=Open] ile ceplerini karıştırdım ve anahtarı [IN=UI_Submit] ile aldım. Sonra anahtarımla hemen karşıdaki Delil Odası'na yöneldim…
+21	Text.Tutorial.I	f5f1b0e1f4d7	[IN=Open] ile masayı açıp içindeki aletleri seçtim ve [IN=UI_Submit] ile aşırdım. İşler yolunda gidiyordu… Bu kadarı fazla mı iyiydi?! Şans benden yanaydı sanki!
+23	Text.Tutorial.J	cb4a8bc46859	Bir saniye, güneş kremimi tazeleyeyim: burada yanıyorum! Neyse, aletlerimi tam olarak nerede kullanacağımı biliyordum! Yine Yeşil Oku takip ettim…
+25	Text.Tutorial.K	af6c36a0044d	Yaptıklarımı gizlemek için yanında durup [IN=PrimaryInteraction] tuşunu basılı tutarak Yatak Çarşafı'nı aldım. [IN=UI_CycleLeft] ya da [IN=UI_CycleRight] ile kuşandım, sonra [IN=Use] tuşuna basıp hücre kapısının yanındaki parmaklıklara astım.
+27	Text.Tutorial.L	4dd66bc2426c	'Gözden ırak olan gönülden de ırak olur' sözünü bilir misin? İşte tam bu kafayla, Kazma'yı kuşanıp [IN=SecondaryInteraction] ile hücre duvarını delmeye başladım.
+28	Text.Tutorial.L_PC	03393e62e9f9	'Gözden ırak olan gönülden de ırak olur' sözünü bilir misin? İşte tam bu kafayla, Kazma'yı kuşanıp [IN=Use] ile hücre duvarını delmeye başladım.
+30	Text.Tutorial.M	0b3b9305db10	Enerjim tükenmek üzereydi ama neyse ki yemek vaktiydi. Yeşil Oku takip edip yemekhaneye gittim, [IN=Open] ile bir tepsi birinci sınıf lapa kaptım ve [IN=UI_Submit] ile yerime oturdum
+32	Text.Tutorial.N	fe3c49a9426a	Korkudan donmuş halde de olsa yemeyi başardım; Enerjim yerine geldi ve önüme konan 'yemeği' midemde tutmayı başardım… Ondan yayılan o tuhaf koku hâlâ rüyalarıma giriyor...
+34	Text.Tutorial.O	33037754ba90	Enerjim yerine gelmiş, hedefim özgürlük; yediğim 'yemeği' midemde tutmayı başardım, derin bir nefes aldım ve Yeşil Oku takip etmeye devam ettim… Ki çok işe yarıyordu!
+36	Text.Tutorial.P	2a4cbaad716e	...İğrenç ağız tadını ve hazımsızlığı bir kenara bırakırsak, işe dönüp hücre duvarını delmeye devam etme vakti gelmişti. Kazma'mı kuşanıp [IN=SecondaryInteraction] tuşuna basarak planıma kaldığım yerden devam ettim.
+37	Text.Tutorial.P_PC	af419017a8b5	...İğrenç ağız tadını ve hazımsızlığı bir kenara bırakırsak, işe dönüp hücre duvarını delmeye devam etme vakti gelmişti. Kazma'mı kuşanıp [IN=Use] tuşuna basarak planıma kaldığım yerden devam ettim.
+39	Text.Tutorial.Q	e5352d769b3c	Oo! Güneş kremini uzatır mısın ahbap?\n\nİşler iyi gidiyordu… Duvarı delip geçince yandaki odaya geçtim.
+41	Text.Tutorial.R	a336ad61a821	Meraklı gözlerden uzakta [IN=Open] ile masayı açtım, içindeki eşyaları tek tek seçip [IN=UI_Submit] tuşuna basarak envanterime ekledim.
+43	Text.Tutorial.S	5378e4f6ea88	[IN=PrimaryInteraction] tuşunu basılı tutarak masayı kaldırdım ve [IN=HUD_Drop] tuşuna basıp havalandırmanın altındaki işaretli yere koydum.
+45	Text.Tutorial.T	1b247f2d9af6	Adrenalin İğnesi'ni seçip [IN=Use] ile kullandıktan sonra masaya doğru ittim, üstüne tırmandım, Tel Makası'mı kuşandım ve tepemdeki havalandırma kapağını kesmek için [IN=Use] tuşuna bastım.
+47	Text.Tutorial.U	db63403053db	Biraz daha güneş kremi lütfen, bu sıcak acımasız!\n\nSonra masanın üstünden [IN=PrimaryInteraction] ile havalandırmaya tırmandım ve sağa doğru ilerledim.
+49	Text.Tutorial.V	28e55eb799e2	Bu cennet! Altın kumsallar, kıyıya vuran dalgalar…\n\nNeyse, sağa ilerledikten sonra Tel Makası'mı kuşandım ve aşağı inebilmek için kapalı havalandırma kapağını [IN=Use] ile kestim.
+51	Text.Tutorial.W	4109e804ac04	Neden ama NEDEN güneş gözlüğümü yanıma almadım?!\n\nHavalandırma kapağını kesip geçince [IN=PrimaryInteraction] ile açıklıktan aşağı atladım.
+53	Text.Tutorial.X	f23e8d232026	SONRA BUM! Bütün ışıklar yanıp sönüyordu! Gardiyanlardan biri yokluğumu fark etmiş olmalıydı! Paniğe kapıldım… Ama bağlantımın söz verdiği gibi beni bir Kürek bekliyordu, onu [IN=Pickup] ile aldım.
+55	Text.Tutorial.Y	56f96d8f0ac2	Yangın hortumuyla kapışmışım gibi ter içinde, [IN=UI_CycleLeft] ya da [IN=UI_CycleRight] ile Kürek'imi kuşandım ve [IN=Use] ile deli gibi kazmaya başladım; hem de kapının tam önünde!
+57	Text.Tutorial.Z	840c8b9de004	Söylesene, beni serinletecek bir yelpazen var mı? Aaah, sağ ol! Neyse, çukuru kazıp bitirince [IN=PrimaryInteraction] ile içine atladım.
+59	Text.Tutorial.AA	bcb7b3563064	Kürek'imi sonuna kadar kullanarak [IN=Use] ile aceleci ama hassas bir şekilde ileri doğru kazmaya devam ettim…
+61	Text.Tutorial.AB	d806d3881761	Önümdeki iki yeraltı alanını açtım, sonra karşımdaki ikinci boşluğa [IN=Use] ile kazdım; böylece, EĞER hesaplarım doğruysa, öbür taraftan otoparka çıkabilecektim!
+63	Text.Tutorial.AC	f13c7ed31a49	Tatlı bir andı… Gün ışığını görebiliyordum, neredeyse varmıştım! Boşluğa ilerleyip [IN=PrimaryInteraction] tuşuna bastım ve delikten yeraltından dışarı tırmandım…
+65	Text.Tutorial.AD	1875ace1c142	Otoparkın öbür ucunda işe yarar gibi görünen bir şey gördüm… Karanlıktan yeni çıkmışken güneş gözlerimi yakarken otoparkı sendeleyerek geçtim ve güneşte parıldayan o eşyayı [IN=Pickup] ile aldım.
+67	Text.Tutorial.AE	43a2eefdbb4e	MÜKEMMEL! Bir Tel Makası ele geçirmiştim. Çite gittim, Tel Makası'mı kuşandım ve son engeli aşmak için [IN=Use] tuşuna basıp kesmeye koyuldum…
+69	Text.Tutorial.AF	42c6c9c4f0a1	Dışarıdaydım... Sonunda dışarıdaydım!\n\nAma hikâyeleri bir kenara bırakalım… Hayat bu işte, değil mi? Mesele de bu…
+71	Tutorial.Intro.A	674d0266f0df	Eee… Bahse girerim ben, "İnanılmaz Robinson"ın nasıl kaçtığını duymak istersin, değil mi?
+72	Tutorial.Intro.AA	513b0a2b8fbf	Evet, istersen…
+73	Tutorial.Intro.B	4a7a090e8b6f	Bir dakikalığına kendini benim yerime koy, ben de sana adım adım anlatayım…
+74	Tutorial.Intro.BA	b88a557b6911	İşte olaylar böyle gelişti…
+78	Tutorial.Outro.Player	cd08af4eb0fa	Gerçekten BÜYÜLEYİCİ şeyler Robinson… Gerçekten…
+79	Tutorial.Outro.RobinsonA	31b957b223d0	Sağ ol…! Gerçi hâlâ yakalanmamış olmama şaşırıyorum…
+80	Tutorial.Outro.RobinsonB	ef8a03b00862	…Artık beni asla yakalayabileceklerini sanmıyorum!
+82	Tutorial.Outro.A	b8c57d7b1eea	KIPIRDAMA, ROBINSON!
+83	Tutorial.Outro.B	1cf585787ca8	Eh, demek öyle…
+84	Tutorial.Outro.C	316a97197a69	Neden bu kadar geciktiniz?!
+87	Text.Item.TutorialPickaxe	8a3969654845	Robinson'un Kazması
+88	Text.Item.TutorialShovel	536f19816a26	Robinson'un Küreği
+89	Text.Item.TutorialCutters	faac5003d146	Robinson'un Tel Makası
+91	Text.Tutorial.ObjectiveA	02738668c528	Masanın içindeki eşyaları al
+92	Text.Tutorial.ObjectiveB	9153f10ea926	Bir Çoraplı Gürz üret
+93	Text.Tutorial.ObjectiveC	99356173633e	Sayıma katıl
+94	Text.Tutorial.ObjectiveD	2594c358634a	Yeni talimatları bekle
+95	Text.Tutorial.ObjectiveE	d08b90475444	'Chuck'ı bul
+96	Text.Tutorial.ObjectiveF	0de78a6c2ff6	'Chuck' adlı mahkûmu bayılt
+97	Text.Tutorial.ObjectiveG	a97517902266	Plastik Turkuaz Anahtar'ı al
+98	Text.Tutorial.ObjectiveH	600556c2d791	Delil Odası'na gir
+99	Text.Tutorial.ObjectiveI	ed37098fc497	Masanın içindeki eşyaları al
+100	Text.Tutorial.ObjectiveJ	076829dc25b1	Aşağı inip işaretli hücreye git
+101	Text.Tutorial.ObjectiveK	71a6fe991bfb	Yatak Çarşafı'nı kaldır
+102	Text.Tutorial.ObjectiveL	192f1abf1453	Yatak Çarşafı'nı parmaklıklara as
+103	Text.Tutorial.ObjectiveM	a0c3d393ffc4	Hücre duvarını del
+104	Text.Tutorial.ObjectiveN	29c9d7c9f584	Duvarı delmeye devam et
+105	Text.Tutorial.ObjectiveO	7dd8c1ed0e12	Yemekhanedeki yemek tepsisini al
+106	Text.Tutorial.ObjectiveP	06bc6f2019a9	Her zamanki yerine otur
+107	Text.Tutorial.ObjectiveQ	9222c5f38b38	Nefis 'mutfağın' tadını çıkar
+108	Text.Tutorial.ObjectiveR	1086db646ddd	İşaretli hücreye dön
+109	Text.Tutorial.ObjectiveS	657c9214da55	Duvarı delip yandaki odaya geç
+110	Text.Tutorial.ObjectiveT	02738668c528	Masanın içindeki eşyaları al
+111	Text.Tutorial.ObjectiveTA	d3ebbdfcf37b	Masayı işaretli yere koy
+112	Text.Tutorial.ObjectiveU	2605f4d34744	Masanın üstünden havalandırmayı kes
+113	Text.Tutorial.ObjectiveUA	fe1db515dc9e	Havalandırmayı kesmeye devam et…
+114	Text.Tutorial.ObjectiveV	077d82c05000	Havalandırmaya tırman
+115	Text.Tutorial.ObjectiveW	45b2957c93c5	Sonraki havalandırma kapağını kes
+116	Text.Tutorial.ObjectiveX	405840f1c186	Havalandırma kapağını kesmeye devam et…
+117	Text.Tutorial.ObjectiveY	7fe2d39ef866	Havalandırmadan çık
+118	Text.Tutorial.ObjectiveZ	755b4def1ae9	Kürek'i al
+119	Text.Tutorial.ObjectiveAA	096d99ef5a2b	Aşağı, yeraltına doğru kaz
+120	Text.Tutorial.ObjectiveAB	f31f69dc4a55	Yeraltına doğru kazmaya devam et…
+121	Text.Tutorial.ObjectiveAC	64889d8b8bec	Yeraltına in
+122	Text.Tutorial.ObjectiveAD	57b8987e2b02	Yeraltında ileriye doğru kaz
+123	Text.Tutorial.ObjectiveAE	b9b5b52c22a5	Yeraltında ileriye doğru kazmaya devam et…
+124	Text.Tutorial.ObjectiveAF	b9b5b52c22a5	Yeraltında ileri kazmaya devam et…
+125	Text.Tutorial.ObjectiveAG	b9b5b52c22a5	Yeraltında ilerlemeye devam et…
+126	Text.Tutorial.ObjectiveAH	691c0b1f0ea1	Boşluğa doğru yukarı kaz
+127	Text.Tutorial.ObjectiveAI	d5f9b6a2bbcf	Boşluğa doğru yukarı kazmaya devam et…
+128	Text.Tutorial.ObjectiveAJ	f6ac1e3cb8bb	Delikten yeraltından çık
+129	Text.Tutorial.ObjectiveAK	ae991c1ffc42	Tel Makası'nı al
+130	Text.Tutorial.ObjectiveAL	cd0426757915	Çiti kes
+131	Text.Tutorial.ObjectiveAM	9c87066ac396	Çiti kesmeye devam et…
+132	Text.Tutorial.ObjectiveAN	cf649ab5edbe	KAÇ!

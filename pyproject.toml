@@ -1,0 +1,17 @@
+[project]
+name = "escapists2-turkish"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fonttools>=4.69.1",
+    "unitypy>=1.25.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

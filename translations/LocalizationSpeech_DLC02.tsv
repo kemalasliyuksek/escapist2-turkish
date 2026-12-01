@@ -1,0 +1,99 @@
+row	id	en_sha	tr
+5	&Text.Guards.RollCallStart	b94cd043204d	Auuurrghhh….
+6	&Text.Guards.RollCallStart	cae53479ccdb	Burada Profesörün misafirlerisiniz
+7	&Text.Guards.RollCallStart	0c3d7229e654	Deney neredeyse hazır
+8	&Text.Guards.RollCallStart	e0f87304b98c	Hayatta olmak güzel mi? Ben bilemem…
+9	&Text.Guards.RollCallStart	6fcf99558c16	Başlayalım!
+11	&Text.Guards.RollCallMain	cfb8622b936b	Profesör bir zekâ küpü
+12	&Text.Guards.RollCallMain	7ab4491ed7c3	Bu deneyin parçası olduğunuz için şanslısınız
+13	&Text.Guards.RollCallMain	79910a959a11	Yıldırım düşmelerine dikkat edin
+14	&Text.Guards.RollCallMain	fb62e8f85d62	Oradakiler, sesinizi kısın!
+15	&Text.Guards.RollCallMain	b94cd043204d	Auuurrghhh….
+16	&Text.Guards.RollCallMain	490515988ebd	Isırmayız, söz
+17	&Text.Guards.RollCallMain	a01f65658446	Hayalete aldırmayın…
+19	&Text.Inmates.GuardBanter	0c907fd0156b	Uuaaaaaarrghhhh
+20	&Text.Inmates.GuardBanter	bd3ea9aa5f5f	Beyinler!
+21	&Text.Inmates.GuardBanter	c8ad0a6dacbd	Hayattayken de buradan nefret ederdim
+24	&Text.Visitor.Greet	5bf250ec28b4	Selamlar…
+25	&Text.Visitor.Greet	73b9f2538f1c	Ah, bir İnsan…
+26	&Text.Visitor.Greet	d4df490fb310	Zaman uçup gidiyor…
+27	&Text.Visitor.Greet	ee0ee50273cf	Sen…
+28	&Text.Visitor.Greet	b8b7febbd3b8	Böö!
+29	&Text.Visitor.Greet	d3066d9e138c	Burası güzel ve serin.
+31	&Text.Visitor.Banter	ccdf962f0e73	Gulyabani cüzdanımı çalıp duruyor…
+32	&Text.Visitor.Banter	b3e6953b3b12	Komşuna bir lanet okuduk
+33	&Text.Visitor.Banter	c48e208a74af	Ruhunu aldık…
+34	&Text.Visitor.Banter	e4674f18c008	Bir şeytan çıkarıcı çağırdık…
+35	&Text.Visitor.Banter	b1456296c8d1	Ev alev alev yandı
+36	&Text.Visitor.Banter	3ba8f73471b3	Kediyi ele geçirdik
+37	&Text.Visitor.Banter	d3f1b5baea22	Dedem sonunda kuyruğu titretti
+38	&Text.Visitor.Banter	ac1655061dc3	Sevgili ninem nalları dikti
+39	&Text.Visitor.Banter	07d832cdc8df	Eski patronuna büyü yaptık
+40	&Text.Visitor.Banter	953d909d4804	Lanetliler ordusu yaklaşıyor
+41	&Text.Visitor.Banter	ee6700c8c79a	Seni büyüledim
+42	&Text.Visitor.Banter	88fb391d89bc	Ateş harlanıyor
+43	&Text.Visitor.Banter	42ad98d8894a	Bir geçit daha açtık
+44	&Text.Visitor.Banter	e27364d2fe9d	Japon balığı kendiliğinden alev aldı
+45	&Text.Visitor.Banter	c349ed3cc4b2	Sen buradayken eşyalarını aldım...
+46	&Text.Visitor.Banter	86bd763711d8	Wifi şifreni alabilir miyim?
+47	&Text.Visitor.Banter	d79a5aa1f134	Siyah bir defter görmedin, değil mi?
+48	&Text.Visitor.Banter	35a66756a7ab	Mahzende bir yer açtım
+49	&Text.Visitor.Banter	d5ff71d92ecd	Umarım hazırda bir mezar taşı vardır
+50	&Text.Visitor.Banter	088d41ccaea3	Salgın başlamak üzere
+51	&Text.Visitor.Banter	59aee2cf4097	Son yaklaştı
+53	&Text.Visitor.Leave	86afd9f54a61	Gitmeliyim
+54	&Text.Visitor.Leave	e1ccd205e2be	Bu âlem beni sıkıntıdan patlatıyor
+55	&Text.Visitor.Leave	16020ec0f763	Eyvah, geçit birazdan kapanacak!
+56	&Text.Visitor.Leave	72499b6dee13	Kayboluyorum…
+57	&Text.Visitor.Leave	6b85ce6934df	Ölümlü olmak berbat bir şey olmalı
+59	&Text.Visitor.BanterJoin	9ddbd27cb52c	Bu yetmezmiş gibi..
+60	&Text.Visitor.BanterJoin	140ac1a10e07	ha, bir de…
+61	&Text.Visitor.BanterJoin	3445715823c5	Ve inan bana…
+62	&Text.Visitor.BanterJoin	9eab1b1599b1	Bu yüzden de…
+63	&Text.Visitor.BanterJoin	1f5b26c9a3c8	Üstüne üstlük…
+65	&Text.NPC.MedicCarrying	d67a952b4063	Yaşayanlar ağır!
+66	&Text.NPC.MedicCarrying	54d620dea17e	Euuurrrghhh…
+67	&Text.NPC.MedicCarrying	f7083ad5c6c7	Yeterince hızlı değilsem Profesör beni çarpar
+68	&Text.NPC.MedicCarrying	07d300596ccc	Öbür dünyanın huzurlu olacağını sanıyordum
+70	&Text.NPC.Warden	0cb5d14a3577	Bir başarısız deney daha…
+71	&Text.NPC.Warden	e0ec365ae9b2	Bu bilimsel GERÇEK!
+72	&Text.NPC.Warden	46aed1127c54	Beni Bilimle kör etti!
+73	&Text.NPC.Warden	c7ecbe992d77	Feromonlar, her yerde!
+74	&Text.NPC.Warden	99d273d57709	Kusursuz varlığı yaratacağım!
+75	&Text.NPC.Warden	d93ae42b7971	Istakoz DNA'sını nereden bulabilirim?
+76	&Text.NPC.Warden	65517928d436	O veletler olmasa paçayı kurtarmıştım…
+77	&Text.NPC.Warden	406db391f06f	IQ'n 200'ün altındaysa ilgilenmiyorum
+78	&Text.NPC.Warden	f72e418b8a70	Elektrik faturamız inanılmaz
+79	&Text.NPC.Warden	e29471e3bf36	Aşağı varlıklarla çevriliyim…
+80	&Text.NPC.Warden	854e45cbb5fc	Genetik materyalin benim için paha biçilemez
+81	&Text.NPC.Warden	dd5e7a951324	Şeker mi şaka mı diye kapı çalanlar tam bir baş belası.
+83	&Text.Inmates.Banter	d09ed546bb15	O mahzen epey ürkütücü görünüyor…
+84	&Text.Inmates.Banter	4ddbceb62f71	Yemin ederim buralarda bir hayalet gördüm
+85	&Text.Inmates.Banter	32f5efffba0b	Hepsi özel efekt
+86	&Text.Inmates.Banter	5dbbd5310998	O laboratuvarda çılgın şeyler var
+87	&Text.Inmates.Banter	e6bb70f822a1	Buralarda biri bir çıkış yolu biliyor olmalı…
+88	&Text.Inmates.Banter	f3fb253252fc	Burada olmamam lazım
+89	&Text.Inmates.Banter	5064d89a06ff	Buraya nasıl geldiğimi hatırlamıyorum…
+90	&Text.Inmates.Banter	4aa0b104e030	Hangi gün olduğunu bile bilmiyorum…
+91	&Text.Inmates.Banter	f13205d5f654	Benden uzak dur!
+93	&Text.NPC.Generic	ca4bc6ae8bdb	Aaraaarrrghhhh
+94	&Text.NPC.Generic	c5280f8375c9	Bauuuurrr
+95	&Text.NPC.Generic	de539049d1dc	Beyyyyyiiinnnlerrrr…
+96	&Text.NPC.Generic	65813276eeb1	eeeeuuuughhh
+98	&Text.Ghosts.Banter	95a1d51497ae	Böö!!
+99	&Text.Ghosts.Banter	676930f72b0c	Bunun burada olduğunu hatırlamıyorum…
+100	&Text.Ghosts.Banter	b74254cb9b14	Sonsuzluk amma uzun sürüyor…
+101	&Text.Ghosts.Banter	3adec802e814	Merhaba?...
+102	&Text.Ghosts.Banter	2f3540e1de4a	Beni gören var mı?
+106	&Text.JobName.TrickOrTreat.Positive	56446837cbb9	Oh, şahane!
+107	&Text.JobName.TrickOrTreat.Positive	5b720ba45931	Nefis! Sağ ol!
+108	&Text.JobName.TrickOrTreat.Positive	6b0fbde127a0	Ooo evet!
+110	&Text.JobName.TrickOrTreat.Negative	c7bf6f7066eb	Bu da ne…
+111	&Text.JobName.TrickOrTreat.Negative	9d3b73407d53	Bu. İğrenç!
+112	&Text.JobName.TrickOrTreat.Negative	25a159222c53	Bu bir…. IYYYY!
+114	&Text.Customer.WaitingForService	200f6dacd319	Eee… Merhaba?
+115	&Text.Customer.WaitingForService	d31ecf4ec492	Şeker mi şaka mı?
+116	&Text.Customer.WaitingForService	f9869e6025eb	Kimse yok mu?!
+118	&Text.Inmate.ServicingCustomersJob	9f02e8b9ae32	Al bakalım!
+119	&Text.Inmate.ServicingCustomersJob	4ebd3564831b	Defol git!
+120	&Text.Inmate.ServicingCustomersJob	4eeef5c00155	Seni nankör herif…

@@ -1,0 +1,318 @@
+row	id	en_sha	tr
+1	&Text.Quest.ArtsAndCrafts.Desc	5a94c7234234	Elin işe yatkın, değil mi?\n\nVaktin olunca bana bir tane şundan yapar mısın: $ItemToCraft
+2	&Text.Quest.ArtsAndCrafts.Desc	c1db4b1b7741	Epey zeki görünüyorsun; $ItemToCraft nasıl yapılır biliyor musun?\n\nBir tane üretirsen minnettar kalırım.
+3	&Text.Quest.ArtsAndCrafts.Desc	2bb954709522	Bir saniyen var mı?\n\nParmaklarının inanılmaz becerikli olduğuna dair söylentiler duydum. Bana bir $ItemToCraft yapabilir misin?
+4	&Text.Quest.ArtsAndCrafts.Desc	41d34e9e82dd	Ellerinin ÇOK hünerli olduğunu duydum…\n\nBana sihirli değneğini sallayıp bir $ItemToCraft çıkarmaya ne dersin?
+5	&Text.Quest.ArtsAndCrafts.Desc	b58f17b4ddf8	Bir şeyler üretmeyi bilen biri olduğunu duydum…\n\nBir $ItemToCraft arıyorum, bu iş olur mu? Emeğinin karşılığını veririm tabii.
+6	&Text.Quest.ArtsAndCrafts.Desc	5a15f1e64691	Bir şeyler yapmakta iyi olduğunu söylediler. Kanıtla bakalım!\n\nBana bir $ItemToCraft yap. Üstüne biraz da para sıkıştırırım…
+7	&Text.Quest.BeatTheBully.Desc	f93c013ddfda	$CombatTarget buraya geldiğim günden beri başımın belası. Sürekli arkamı kollamaktan ve kurban olmaktan bıktım! Harekete geçme vakti!
+8	&Text.Quest.BeatTheBully.Desc	339ac5ffab2b	Yumrukların epey kavga görmüşe benziyor ahbap. Bana bir iyilik yapıp şu zorba $CombatTarget denen herife bir güzel sopa çeksene; hepimizin başının etini yiyor.
+9	&Text.Quest.BeatTheBully.Desc	a60ea7978fdf	Bazılarına hapishanedeki hiyerarşide yerlerinin hatırlatılması lazım! Mesela $CombatTarget denen herif zayıf mahkûmlara sataşmayı komik buluyor. Zorbaya biraz zorbalık yapsak mı?
+10	&Text.Quest.BeatTheBully.Desc	5178f120661c	Buralarda millet konuşuyor… Hem de fazla konuşuyor… Hele bir enayi var ki diğerlerinden beter. $CombatTarget denen o boşboğaza 'dilini tutmayan başını kurtaramaz' diye hatırlatmaya ne dersin?
+11	&Text.Quest.BeatTheBully.Desc	606195364b61	O zorba $CombatTarget denen herifi yerde görmekten daha büyük bir zevk olamaz benim için! İlgilenirsen bir planım var.
+12	&Text.Quest.DayAtTheSpa.Desc	1aac39249c60	Arkadaşım $DeliverTo, yaklaşan 'Spa Günü' için son bir eksiğini tamamlayamadı.\n\nBana bir $ItemToCraft yapabilir misin? Ona güzel bir hediye olur!
+13	&Text.Quest.DayAtTheSpa.Desc	ba47f2206685	Spa günü planlarımız tıkırında gidiyordu, ta ki biri kıskanıp $DeliverTo adlı arkadaşımın $ItemToCraft eşyasını ateşe verene kadar!\n\nOna yenisini yapabilir misin?
+14	&Text.Quest.DeliveryDriver.Desc	82589509fbc5	Yeni tarifimi denemek için aklımda birkaç kobay var. Malları onlara ulaştırabilir misin?\n\nÖlüp giderlerse her şeyi inkâr et
+15	&Text.Quest.DeliveryDriver.Desc	eaf74c709afb	Duyduğuma göre dışarıdayken kuryeymişsin?\n\nÇok iyi, çünkü- ne diyorsun? Yanlış mı duymuşum? Hay aksi…\n\nKuryeymiş gibi yapsan olmaz mı? Müşterilere gidecek birkaç siparişim hazır…
+16	&Text.Quest.DeliveryDriver.Desc	9fc6b39cfa4a	Eski bir kurye ha? Eh, sana göre birkaç işim var ahbap…\n\nNe dersin?
+17	&Text.Quest.DeliveryDriver.Desc	36c0c3273d91	Vay vay vay. Geçen gün mahkûmlardan biri senden bahsediyordu.\n\nGüvenilir bir eski kurye lazımsa kapısı çalınacak kişi senmişsin!\n\nVar mısın?
+18	&Text.Quest.DeliveryDriver.Desc	b3aafd13c53a	Yapabilirim, *YAPABİLİRİM*… Aa, merhaba! Pardon, ben sadece… kendi kendime konuşuyordum.\n\nAyak işlerimi görecek biri lazım. Bana yardım edebilir misin?
+19	&Text.Quest.Discredit.Desc	13773913f062	Arkadaşım $DeliverItemTo gelecek hafta şartlı tahliye görüşmesine çıkacak. O giderse yapayalnız kalırım!\n\nAma masasına bir $ItemToGet koyarsan bunun önüne geçebiliriz…
+20	&Text.Quest.Discredit.Desc	f603712de199	$DeliverItemTo bizim küçük çetede benim keyfime göre fazla hızlı yükseliyor.\n\nŞu $ItemToGet eşyasını onun masasına yerleştir.
+21	&Text.Quest.Discredit.Desc	4f34a16725cf	Şu sinsi $DeliverItemTo son birkaç gündür gardiyanlarla fazla samimi.\n\nŞu $ItemToGet eşyasını onun masasına yerleştir, ben de gardiyanlara isimsiz bir ihbarda bulunayım
+22	&Text.Quest.Discredit.Desc	47b09f71b0c6	Hayatımda böyle ihanete uğramadım! $DeliverItemTo gizli aşkımı elimden aldı!\n\nŞu $ItemToGet eşyasını onun masasına koy da iskambil kulesi nasıl çöküyor izle…
+23	&Text.Quest.Discredit.FirstObjective	5c4fc8f4c35a	$ItemToGet eşyasını $DeliverItemTo adlı mahkûmun masasına yerleştir
+24	&Text.Quest.FashionVictim.Desc	6ce8b2e5aea0	Erken tahliye istiyorsam gelecek haftaki şartlı tahliye görüşmesinde büyük bir izlenim bırakmam lazım.\n\nBana bir $ItemToGet bulabilir misin? Göz kamaştırmaya niyetliyim...
+25	&Text.Quest.FashionVictim.Desc	84f35bd35aa9	İyi görünmenin bir sakıncası yok, değil mi?\n\nTabii ben iyi görünmüyorum, çünkü bir $ItemToGet eksiğim var. Yardım eder misin?
+26	&Text.Quest.FashionVictim.Desc	63858ebe821f	Birilerini tavlamaya çalışıyorum, o yüzden havamı bulmam lazım.\n\nHavamı bulmama yardım eder misin? Bir $ItemToGet lazım.
+27	&Text.Quest.FashionVictim.Desc	b70f204b1e66	Gardırobumu yenileyip modaya ayak uydurmam lazım!\n\nBir $ItemToGet bulmama yardım eder misin?
+28	&Text.Quest.FashionVictim.Desc	d3768cdd3ca9	Birini etkilemeye çalışıyorum ama işe yaramıyor!\n\nBütün kozlarımı oynama vakti; bana hemen bir $ItemToGet bul!
+29	&Text.Quest.FashionVictim.Desc	34bca9e3f360	Eşim dün ziyaretime geldi ve hayattan elini eteğini çekmiş gibi göründüğümü söyledi. O iğneli laflar yüzünden bütün gece uyuyamadım! \n\nGelecek sefer çıtayı yükseltmem lazım; bir $ItemToGet işimi güzel görür. Bulmama yardım eder misin?
+30	&Text.Quest.IchLeibeKunst.Desc	c5e48407fa14	Kıskançlık yine iş başında!\n\nGerizekalının teki bütün resim malzemelerimi klozete atıp sifonu çekmiş; belli ki muhteşem sanat yeteneğimi kıskanıyor!\n\nBana yenilerini bulmama yardım eder misin?
+31	&Text.Quest.IchLeibeKunst.Desc	13199573ff35	Yine sanatsal bir başyapıt üzerinde çalışmam kimseyi şaşırtmaz. Sorun şu ki malzemelerim azalıyor.\n\nBelki sen yardım edersin? Tabii seni de jenerikte anarım...
+32	&Text.Quest.IchLeibeKunst.Desc	a46d8e5f86f8	Hücremde kavgaya karıştım ve resim malzemelerimi silah olarak kullanmak zorunda kaldım.\n\nİşimi gördüler ama şimdi boyayacak hiçbir şeyim yok!
+33	&Text.Quest.IchLeibeKunst.Desc	3f541430b4b3	Bütün resim malzemelerimi şikeli bir kâğıt oyununda kaybettim ama başyapıtımı bitirmem lazım.\n\nYeni malzeme bulmama yardım edersen sana iyi para veririm…
+34	&Text.Quest.IchLeibeKunst.Desc	14c0c69af187	Tedarikçim fiyatlarını ikiye katladı, ben de yarım kalmış bir başyapıtla oturup kaldım.\n\nBana biraz resim malzemesi araklayabilir misin?
+35	&Text.Quest.LocationLocationLocation.Desc	0b80d48ede76	Bir ahbabım bana gizli bir teslimat bıraktı; $ItemSpawnLocation tarafında hediye bir $ItemToGet var.\n\nBenim için alıverir misin? Görüyorsun, dinlenmekle meşgulüm...
+36	&Text.Quest.LocationLocationLocation.Desc	4658c4041dcc	$ItemSpawnLocation tarafında bırakılmış şu $ItemToGet eşyasını gördün mü?\n\nBenim için bırakılmamış ama gidip alırsan zulama seve seve eklerim.
+37	&Text.Quest.LocationLocationLocation.Desc	b995f172042d	Biri için hediye olarak $ItemSpawnLocation tarafına özenle bir $ItemToGet saklamıştım. Nankör it gidip almadı bile!\n\nBenim için alıverir misin?
+38	&Text.Quest.LocationLocationLocation.Desc	6d139eda550b	Biraz önce birinden bir $ItemToGet satın aldım, bir de üstüne kargo parası istedi!\n\nReddedince de malı $ItemSpawnLocation tarafına atıp gitti.\n\nBenim için alabilir misin?
+39	&Text.Quest.LocationLocationLocation.Desc	2f396945b5a8	Günlük tahsilat turumu yapmaya çalışıyorum ama gardiyanların peşimde olduğuna eminim.\n\nAdamım $ItemSpawnLocation tarafına bir $ItemToGet bıraktı, benim için getirebilir misin?
+40	&Text.Quest.Locksmith.Desc	394265c5b336	Bir $ItemToCraft2 kaçışımı epey hızlandırırdı.\n\nBunu üretebilir misin?
+41	&Text.Quest.Locksmith.Desc	6618e9603fd3	Hoppala! Bir ahbabımdan $ItemToCraft2 ödünç almıştım, gardiyanlar buldu.\n\nŞimdi yerine yenisi lazım…
+42	&Text.Quest.Locksmith.Desc	cb2178711b1c	Bütün yolları denedim, o kapıyı geçmenin başka bir yolunu bulamıyorum!\n\nBana bir $ItemToCraft2 yapabilir misin?
+43	&Text.Quest.Locksmith.Desc	b6ff757ae5a9	'Break on through to the other side' şarkısını bilirsin, değil mi? İşte benim planım da bu!\n\nBana bir $ItemToCraft2 ayarla!
+44	&Text.Quest.Locksmith.Desc	7f8ae5903beb	Kaçış planım birden duvara tosladı: geçmem gereken belli bir kapı var.\n\nBana bir $ItemToCraft2 yapabilir misin?
+45	&Text.Quest.Locksmith.Desc	37a0f304c887	O kapının arkasında ne var? Bilmem lazım!\n\nBana bir $ItemToCraft2 yap da sonunda öğreneyim!
+46	&Text.Quest.LostProperty.Desc	bfc5d5402b91	O $ItemToGet benim için çok kıymetliydi, ben de gidip kaybettim!\n\nBulursan minnettar kalırım.
+47	&Text.Quest.LostProperty.Desc	23f00a88ee80	$ItemToGet cebimden kayıp düşmüş olmalı!\n\nBulup bana geri getirirsen minnettar kalırım.
+48	&Text.Quest.LostProperty.Desc	993f1be807d4	O $ItemToGet hediye olacaktı, ben de kaybettim.\n\nBulmama yardım eder misin?
+49	&Text.Quest.LostProperty.Desc	aafb7dff9ac3	$ItemToGet eşyamı en son gördüğümde.. ah, hatırlayamıyorum.\n\nAramama yardım eder misin?
+50	&Text.Quest.LostProperty.Desc	87757f3d6657	Hücre değişikliği için eşyalarımı topluyordum ama $ItemToGet eşyamı bir türlü bulamıyorum!\n\nSen gördün mü?
+51	&Text.Quest.LostProperty.Desc	1377b4dafd76	$ItemToGet eşyamla hava atıyordum ki dangalağın teki arkamdan daldı.\n\nNereye düştü hiç bilmiyorum ama görürsen haber ver…
+52	&Text.Quest.LostProperty.Desc	7da8db03e3f6	Masamda arama yapılacaktı, ben de panikleyip $ItemToGet eşyamı sakladım.\n\nSorun şu ki nereye sakladığımı hatırlamıyorum! Yardım?
+53	&Text.Quest.LostProperty.Desc	01ba6b39bb94	Ödünç aldığım o $ItemToGet eşyasını yakında bulamazsam başım büyük belada!\n\nLütfen, aramama yardım et…
+54	&Text.Quest.LostProperty.Desc	58b4c34dce99	Ne sinir bozucu! $ItemToGet eşyamı bir yere koymuşum, bulamıyorum.\n\nGörürsen beni nerede bulacağını biliyorsun.
+55	&Text.Quest.P45.Desc	f486afc8009a	$JobTarget, $Job işinin altından kalkamıyor; ortalığı fena batırdı!\n\nKovulsa herkesin hayrına olur.
+56	&Text.Quest.P45.Desc	cce80e38f2ea	$JobTarget, $Job işinde servet kazanıyor gibi; açıkçası bu beni biraz kıskandırıyor!\n\nOnu kovdurursan geceleri daha rahat uyurum. Ne dersin?
+57	&Text.Quest.P45.Desc	9579c37db13b	O $Job işine bayılırdım ama orada $JobTarget denen bir gerizekalı çalışıyor.\n\nOnu kovdurursan seni ödüllendiririm.
+58	&Text.Quest.P45.Desc	4d8157459de7	İçeri düşmeden önce benim mesleğim olmasına rağmen $Job işine beni değil de $JobTarget denen herifi seçmeleri ne tuhaf.\n\nYanlış karar verdiklerini görmelerine yardım et…
+59	&Text.Quest.P45.Desc	79c5a4585972	$JobTarget denen herifin o $Job işinde tutunuyor diye kendini bizden üstün görmesi ne komik.\n\nSEN buna ne yapacaksın?
+60	&Text.Quest.P45.Desc	416d8ba8c6bf	$Job işi bende olsaydı her türlü serveti yığabilirdim!\n\n$JobTarget denen herifi oradan postalayabilir misin?
+61	&Text.Quest.P45.Desc	387bf2d0d3a0	Ne aşağılayıcı! O $Job işine bayılıyordum, neden onun yerine $JobTarget denen herife verdiler?\n\nBunun ne büyük bir hata olduğunu göster onlara!
+62	&Text.Quest.P45.Desc	8c1467e8a91a	O zengin züppe $JobTarget haraç girişimimi nasıl reddeder!\n\nBelki de $Job işini kaybetmek ona uygun bir ceza olur...
+63	&Text.Quest.SickNote.Desc	b979974e8fe5	Bu berbat hastalık beni güçsüz düşürüyor, düşmanlarım da bundan sonuna kadar faydalanıyor!\n\nFormuma dönmem lazım; bana bir $ItemToGet bulabilir misin?
+64	&Text.Quest.SickNote.Desc	3c7468a02a78	Ziyaretçilerimden birinden pis bir hastalık kaptım!\n\nLütfen, belirtileri hafifletmek için bir $ItemToGet bulmama yardım et…
+65	&Text.Quest.SickNote.Desc	6ea9a0395914	Fazla yaklaşma, hastayım! Bugün son günüm olabilir...\n\nBana bir $ItemToGet getirerek göçüp gitmemi kolaylaştırır mısın?
+66	&Text.Quest.SickNote.Desc	93850cb60f0c	Hastalığım o kadar kötü ki doktorlar adını koymaya bile cesaret edemiyor!\n\nLütfen merhamet et de bana bir $ItemToGet bul!
+67	&Text.Quest.SickNote.Desc	380888949c43	Geçen gün biri suratıma hapşırdı, şimdi de berbat bir şey kaptım!\n\nBir $ItemToGet görürsen bana çok yardımı dokunur...
+68	&Text.Quest.SickNote.Desc	139f11e7a0f0	Hastalığımı sana kim söyledi? Görünen o ki bu aralar kimseye sır tutacağı konusunda güvenemiyorum!\n\nBana yardımı dokunacak bir $ItemToGet bulabilir misin?
+69	&Text.Quest.SickNote.Name	f30458011c20	Hasta Raporu
+70	&Text.Quest.StolenGoods.Desc	4dd473edc3cf	$ItemSpawnLocation pis pençelerini masama daldırıp $ItemToGet eşyamı araklamış!\n\nOna iyi para verdim, hemen geri istiyorum!
+71	&Text.Quest.StolenGoods.Desc	516e57f598fe	Masamdan bir $ItemToGet aşırıldı; sokaktaki söylentiye göre suçlu $ItemSpawnLocation.\n\nDostluk et de geri getir, olur mu?
+72	&Text.Quest.StolenGoods.Desc	c9c8f91f47c5	Biraz önce bir kavgayı kaybettikten sonra $ItemSpawnLocation denen herifin ceplerimi karıştırdığını gözümün ucuyla gördüm.\n\n$ItemToGet eşyamı ondan geri alabilir misin?
+73	&Text.Quest.StolenGoods.Desc	98d0ae1cc215	O yüzsüz serseri $ItemSpawnLocation, $ItemToGet eşyamı çaldığını inkâr ediyor!\n\nOnda olduğunu biliyorum; biraz daha araştırıp geri alabilir misin?
+74	&Text.Quest.StolenGoods.Desc	f51f27aee042	$ItemSpawnLocation denen herifin $ItemToGet eşyamı deli gibi kıskandığı belliydi ama bana ihanet edip onu çalacağını hiç beklemiyordum!\n\nBenim için geri alabilir misin?
+75	&Text.Quest.StolenGoods.Desc	574b85598e84	$ItemSpawnLocation denen herife olan borcumun ödemesini geciktirdim, o da borcu kapatmak için $ItemToGet eşyamı aldı.\n\nAma onu gerçekten geri istiyorum…
+76	&Text.Quest.StolenGoods.Desc	0515eac62968	Yüreğimin iyiliğinden $ItemToGet eşyamı $ItemSpawnLocation denen herife verdim ama hemen pişman oldum.\n\nGeri istemeye cesaretim yok, belki sen benim için alırsın?
+77	&Text.Quest.StolenGoods.Desc	488f130371b0	Biri masamı kurcalayıp $ItemToGet eşyamı almış! Bahse girerim suçlu $ItemSpawnLocation.\n\nBenim için geri alabilir misin?
+78	&Text.Quest.StolenGoods.Desc	77c4c4daf4d9	$ItemSpawnLocation denen herifin şikeli bir kâğıt oyununda $ItemToGet eşyamı dolandırıp aldığını öğrendim.\n\nBenim için geri alır mısın?
+79	&Text.Quest.StolenGoods.Desc	b659530b1e2c	Kapsamlı bir soruşturmanın ardından $ItemToGet eşyamı araklayanın $ItemSpawnLocation olduğu sonucuna vardım. \n\nSorun şu ki gönül rızasıyla geri vermeyecek…
+80	&Text.Quest.TheArmsDealer.Desc	def1dac345cd	Önümüzdeki birkaç gün içinde birkaç kişiyi fena halde dövüp düşman listemi temizlemeyi planlıyorum.\n\nAma başarmak için iyi silahlar lazım; toplamama yardım etmek ister misin?
+81	&Text.Quest.TheArmsDealer.Desc	9998a7b525bd	Ben ve tayfam düşmanca bir devralma planlıyorduk ama gardiyanlar bütün silah zulamızı bulup el koydu!\n\nYine de plan değişmedi, sadece silah lazım. Bulmamıza yardım eder misin?
+82	&Text.Quest.TheArmsDealer.Desc	7769cd09b28d	Havadaki gerginliği hissediyor musun? Tansiyon yüksek, millet isyan için can atıyor! Hazırlıksız yakalanmaktan nefret ederim.\n\nBiraz silah bulmama yardım eder misin?
+83	&Text.Quest.TheArmsDealer.Desc	f838bf2bf455	Savaşa girerken elimin altında bol silah seçeneği olsun isterim.\n\nŞu an seçeneklerim kısıtlı ve bunu değiştirmek istiyorum; umarım senin yardımınla?
+84	&Text.Quest.TheArmsDealer.Desc	8bca61b3953e	Elimde hiç mal yokken silah kaçakçılığı işim nasıl açılacak?\n\nİyi silahlar bulmama yardım edersen seni mağdur etmem.
+85	&Text.Quest.TheBeatdown.Desc	3cbf7930f61b	$CombatTarget gerçek yüzünü gösterdi ve beni gardiyanlara ispiyonladı. Yere ser şunu!
+86	&Text.Quest.TheBeatdown.Desc	ed938fa3c7ed	$CombatTarget bizim küçük çetede yükselmeye çalışıyor. Kimse beni gölgede bırakamaz!\n\nBence bir dayak şart!
+87	&Text.Quest.TheBeatdown.Desc	1a1fa5b3c878	$CombatTarget denen herifin koca ağzı yüzünden yine başım büyük belada.\n\nGidip o ağzın ortasına yumruğunu yapıştırır mısın?
+88	&Text.Quest.TheBeatdown.Desc	a8b368bfb8eb	O dolandırıcı $CombatTarget bana çakma mal kakalamaya çalıştı.\n\nGidip ona bir tane patlatır mısın?
+89	&Text.Quest.TheBeatdown.Desc	b1adcba1aeea	O sinsi gelincik $CombatTarget borcunu hâlâ ödemedi!\n\nGidip ona bir dayak ısmarlamaya ne dersin?
+90	&Text.Quest.TheBeatdown.Desc	b7f87fac20e9	$CombatTarget denen tipe ilgilenmediğimi gayet net söyledim ama asılmayı bırakmıyor! Bir dayak mesajı pekiştirir
+91	&Text.Quest.TheBeatdown.Desc	cae13865a5b2	Öldürecek biraz vaktim var...\n\n$CombatTarget denen herifi döverek beni eğlendirmek istersen müthiş olur!
+92	&Text.Quest.TheBeatdown.Desc	4d696a07b90b	Küplere biniyorum! $CombatTarget denen herife bana kazık atarsa ne olacağı konusunda uyarmıştım.\n\nGit de dövüp aklını başına getir!
+93	&Text.Quest.TheBeatdown.Desc	44204a7bba35	Bil bakalım ne oldu? $CombatTarget denen herifi az önce hücremdeki masayı karıştırırken yakaladım!\n\nBuna bir tam pataklamadan daha iyi bir karşılık düşünemiyorum. Var mısın?
+94	&Text.Quest.TheBeatdown.Desc	3068e811e5ba	Biliyor musun, $CombatTarget denen herif bir dayak yese herkesin hayrına olur.\n\nBu işe var mısın?
+95	&Text.Quest.TheChef.Desc	b1b86fa040c4	Açlığımı bastırmak için bana bir $ItemToGet ayarlar mısın?
+96	&Text.Quest.TheChef.Desc	cfce3a68ba95	Endişelenecek bir şey kalmadı! Doktorlar sağlığımın yerinde olduğunu söyledi, kutlama vakti!\n\nÇırp bana bir $ItemToGet!
+97	&Text.Quest.TheChef.Desc	b979d9319b80	Birden canım bir $ItemToGet çekti.\n\nBöyle bir lezzeti nerede bulabilirim, biliyor musun?
+98	&Text.Quest.TheChef.Desc	533cd7412a8f	Bu gece hücremde tek kişilik küçük bir parti veriyorum ve bir $ItemToGet lazım.\n\nGetireceğine güvenebilir miyim?
+99	&Text.Quest.TheChef.Desc	cb127014877b	Midemin guruldadığını duyuyor musun?\n\nAcilen bir $ItemToGet istiyor!
+100	&Text.Quest.TheChef.Desc	07b554565f9b	Biraz acıktım, gidip bana bir $ItemToGet alsana?
+101	&Text.Quest.TheChef.Desc	d31856b360c3	Gece atıştırmalığım illa ki bir $ItemToGet olmalı.\n\nBenim için bir tane hazırlayıverir misin?
+102	&Text.Quest.TheChef.Desc	479e26584ba2	Yemekhanede önümüze koydukları o faciaların ardından atıştırmak için bir $ItemToGet istememe kim kızabilir ki?\n\nBöyle bir lezzeti nerede bulabilirim, biliyor musun?
+103	&Text.Quest.TheConductor.Desc	0b3718193b92	Grupla bitirmemiz gereken bir albüm var ama yeteneksiz bazı kıroların teki enstrümanlarımızı çöp bacasından aşağı attı!\n\nEnstrümansız grup grup değildir... Bize yardım eder misin?
+104	&Text.Quest.TheConductor.Desc	436d3934afde	Ben ve grup bir gün yeniden yollara düşüp tatlı sesler çıkaracağız.\n\nAkort yapabilmemiz için bize yeni enstrümanlar bulma inceliğini gösterir misin?
+105	&Text.Quest.TheConductor.Desc	6c9ae14d4e82	Ben ve tayfa o zorlu ikinci albümü bitirmeye çalışıyoruz…\n\nMesele şu ki eski ekipmanlarımızı paralayıp bitirdik, bize yeni enstrümanlar bulman lazım. Var mısın?
+106	&Text.Quest.TheConductor.Desc	f5863d6cdd42	Bu melodi aklımdan çıkmıyor ve bütün GECE beni uyutmadı!\n\nBana birkaç enstrüman bulabilir misin? Şu melodiyi bir patlatayım da kafamdaki örümcek ağlarını atayım.
+107	&Text.Quest.TheConductor.Desc	3abbf2874c9a	Kötü haber!\n\nBenim ve grup arkadaşlarımın bütün enstrümanlarına gardiyanlar el koydu. Güya berbat çalıyormuşuz, ama onlar ne anlar ki?\n\nYeniden tatlı müzikler yapabilmemiz için yeni ekipman bulmamıza yardım eder misin?
+108	&Text.Quest.TheDistraction.Desc	c2d34dad337c	Girmeyeceğim sebeplerden ötürü bir sonraki $RuckusType sırasında ortalıkta görünmemem lazım.\n\nOrtalığı birbirine kat, sana iyi para veririm.
+109	&Text.Quest.TheDistraction.Desc	abffca0f55de	Bir sonraki $RuckusType sırasında önemli ama biraz karanlık bir iş görüşmem var.\n\nYokluğumu fark etmesinler diye gardiyanları oyalayabilir misin?
+110	&Text.Quest.TheDistraction.Desc	04f2f76f1e36	Gözüme yeni bir saat kestirdim ama araklaması zor iş.\n\nBir sonraki $RuckusType sırasında ortalığı karıştır da ben de işimi ağırdan alayım.
+111	&Text.Quest.TheDistraction.Desc	4766f4dda2e7	Parlak bir ganimetin yerini buldum ama almak riskli.\n\n$RuckusType sırasında ortalığı karıştırırsan, gardiyanların dikkati dağılmışken sıvışabilirim diye düşünüyorum.
+112	&Text.Quest.TheDistraction.Desc	2e1df0df1226	Senden bir iyilik isteyeceğim…\n\nBir sonraki $RuckusType sırasında ortalığı karıştırabilir misin? Gardiyanlar ellerimin birilerinin cebinde olduğunu fark etmesin.
+113	&Text.Quest.TheDistraction.Desc	dd7cd775adc3	$RuckusType sırasında gardiyanların dikkatini dağıtabilir misin? Rakibime bir iki yumruk sallayacağım da.
+114	&Text.Quest.TheDistraction.Desc	366c80b22a52	Gardiyanlar izlerken dayak kotamı dolduramıyorum!\n\n$RuckusType sırasında dikkatleri dağıt da ben de hünerlerimi konuşturayım.
+115	&Text.Quest.TheDistraction.Desc	062945e208b8	Pişt, biraz ek para kazanmak ister misin?\n\n$RuckusType sırasında dikkatleri dağıt da ben de bir iki cep yolayım!
+116	&Text.Quest.TheDistraction.Desc	39b653de93f4	$RuckusType sırasında dikkatleri dağıtırsan intikam listemden birkaç enayiyi daha silebilirim.\n\nNe dersin?
+117	&Text.Quest.TheDistraction.Desc	871afa4cf3f9	Bir sonraki $RuckusType sırasında ortalığı karıştırırsan, bir düşmanıma ruhu bile duymadan tuzak kurabilirim.\n\nNe dersin?
+118	&Text.Quest.TheMule.Desc	871d7d433032	Bu $ItemToGet, $DeliverItemTo için bir hediye ama şimdilik benden olduğunu bilmesini istemiyorum.\n\nBu inceliği yapar mısın?
+119	&Text.Quest.TheMule.Desc	bec016f5f2a4	Bu $ItemToGet eşyasının $DeliverItemTo adlı mahkûma götürülmesi lazım ama gardiyanların gözü üstümde.\n\nYardım eder misin?
+120	&Text.Quest.TheMule.Desc	e5f9fcd516d6	Hey, müsait misin?\n\nŞu $ItemToGet eşyasını al ve $DeliverItemTo adlı mahkûma ver. Gardiyanlar seni bununla yakalarsa benim adımı anma.
+121	&Text.Quest.TheMule.Desc	e5f9fcd516d6	Hey, boşta mısın?\n\nŞu $ItemToGet eşyasını al ve $DeliverItemTo adlı mahkûma ver. Gardiyanlara yakalanırsan beni tanımıyorsun.
+122	&Text.Quest.TheMule.Desc	4b62ef21a5b1	$DeliverItemTo denen herifin $ItemToGet eşyasını kaybetti diye bebek gibi zırlamasından bıktım.\n\nOna bu yenisini götürüp bulduğunu söyler misin?
+123	&Text.Quest.TheMule.Desc	1c272dbd3d3a	Siparişlere boğuldum, teslim etmeye hiç vaktim yok!\n\nŞu $ItemToGet eşyasını $DeliverItemTo adlı mahkûma götür, ben de ceplerini doldurayım
+124	&Text.Quest.TheMule.Desc	3cd40b2cb9cb	Görünüşe göre $ItemToGet eşyamı $DeliverItemTo denen herife vermezsem fena dayak yiyeceğim!\n\nBenim yerime ona verebilir misin?
+125	&Text.Quest.TheSuckUp.Desc	c829f0ae1e84	Oldu işte, telefon geldi! Görünüşe göre o terfi sonunda gerçekleşiyor.\n\nBu özel gün için $Uniform temizlenmeli.
+126	&Text.Quest.TheSuckUp.Desc	bb27698c5a1f	Bu akşamki randevum için şık görünmem lazım.\n\nŞu $Uniform kıyafetimi al ve temizlet.
+127	&Text.Quest.TheSuckUp.Desc	bf59a8291774	$Uniform üstündeki şeyin ne olduğu hakkında HİÇBİR FİKRİM yok ama leş gibi kokuyor.\n\nMadem buradasın, gidip temizletiver.
+128	&Text.Quest.TheSuckUp.Desc	50e3439a5daa	Birazdan Müdür'le toplantım var ve onu etkilemeye niyetliyim!\n\nAcele et de $Uniform kıyafetimi temizle!
+129	&Text.Quest.TheSuckUp.Desc	647861afd0ff	Bu $Uniform kıyafetini kendim gidip temizlerdim ama o zaman sen sıkılırdın, değil mi?\n\nHallet şunu!
+130	&Text.Quest.TheWetBandit.Desc	1908019a7b8f	$FloodTarget denen herifin tuvaletini su basırsan suratının alacağı hali görmeyi çok isterdim.\n\nPaha biçilemez olurdu!
+131	&Text.Quest.TheWetBandit.Desc	907d77fc8768	Asıl komik olan, $FloodTarget denen herifin tuvaletini su basırman olurdu.\n\nDüşünebiliyor musun?
+132	&Text.Quest.TheWetBandit.Desc	08bb7443c21b	$FloodTarget denen herifin bir kaçış tüneli hakkında benden bir şeyler sakladığına eminim! Belki de gardiyanların o hücreyi teftiş etmesi için bir sebep lazım…\n\nTuvaletini su basırabilir misin?
+133	&Text.Quest.TheWetBandit.Desc	f2c83c187d14	Buralarda saygı kazanmak için $FloodTarget denen herifin tuvaletini su basırmak bir gelenektir.\n\nBunu ister misin?
+134	&Text.Quest.TheWetBandit.Desc	80c76972f2f4	Eskiden azılı bir şakacı olarak müthiş saygı görürdüm… Ama nedense millet çalıların arasından üstlerine atlamamdan ve onlara telefon şakası yapmamdan sıkıldı. Neyse, $FloodTarget denen herifin hücresini su basarak şaka sahnesine büyük bir dönüş planlıyorum! Biliyorum, çok komik, değil mi?!
+135	&Text.Quest.TheWetBandit.Desc	80ef9f33894c	$FloodTarget denen herifin bana yaptığı onca haksızlığı ne telafi eder biliyor musun?\n\nTuvaletini su basmak tabii ki! Yap şunu...
+136	&Text.Quest.WasteManagement.Desc	3b5a62d386a6	Bu $ItemToDestroy beni başımı fena halde belaya sokabilecek bir olaya bağlıyor!\n\nBenim için onu yok etme şerefine nail ol!
+137	&Text.Quest.WasteManagement.Desc	a3f195da0c92	Görünüşe göre bugün üstüm aranacak. Bu $ItemToDestroy bulunursa yandım!\n\nLütfen, benim için ondan kurtul...
+138	&Text.Quest.WasteManagement.Desc	c418fc351358	Bu $ItemToDestroy eşyasını satın aldım, sonra çalıntı mal olduğunu öğrendim.\n\nSuçu ben üstlenmem; gözümün önünden çek şunu!
+139	&Text.Quest.WasteManagement.Desc	34c17c8406df	Bu $ItemToDestroy eşyasını bir ahbabımdan ödünç aldım ama sonra bana kazık attı.\n\nÇöpe atıverir misin?
+140	&Text.Quest.WasteManagement.Desc	3e4f85e9bb41	Bu $ItemToDestroy eşyasını her gördüğümde eski sevgilim aklıma geliyor.\n\nGözümün önünden çek şunu!
+141	&Text.Quest.WasteManagement.Desc	efb9bc841b48	Foyam meydana çıktı! Bu $ItemToDestroy eşyasını birinin masasından aşırdım, şimdi benden şüpheleniyor.\n\nKurtul şundan!
+142	&Text.Quest.WasteManagement.Desc	1c5efd747780	Paranoyak de bana ama izlendiğimi hissediyorum.\n\nÇabuk, bu $ItemToDestroy ile yakalanmadan ondan kurtul!
+143	&Text.Quest.WasteManagement.Desc	80361f6106a2	Pişt… Ben bir sihirbazım. İllüzyon numaramı tamamlamak için benim yerime şu $ItemToDestroy eşyasını yok et.\n\nSana söz veriyorum, bu bir sihir aksesuarı; belirli makamların soruşturduğu son olaylarla beni doğrudan ilişkilendiren suç unsuru bir delil falan değil.
+144	Text.CombatObjective.BreakfastTime	913d33c7fd39	Kahvaltı
+145	Text.CombatObjective.DinnerTime	216713d08860	Akşam Yemeği
+146	Text.CombatObjective.ExerciseTime	9bc3516b784a	Spor
+147	Text.CombatObjective.LunchTime	74b7de10d879	Öğle Yemeği
+148	Text.CombatObjective.ShowerTime	01db9e7c1967	Duş
+149	Text.Objective.LostProbe.FirstObjective	2b8d31ee4e71	$ItemToGet eşyasını bul (konum: $ItemSpawnLocation)
+150	Text.Objective.LostProbe.SecondObjective	8f4632d0f306	$ItemToGet1 eşyasını al ve $QuestGiver adlı kişiye dön
+151	Text.Quest.ArtsAndCrafts.FirstObjective	0fdf037b2a4a	$QuestGiver için üret: $ItemToCraft
+152	Text.Quest.ArtsAndCrafts.Name	ac97b40e20ac	Marifetli!
+153	Text.Quest.BeatTheBully.FirstObjective	a9492086d3b8	Üret: $ItemToCraft
+154	Text.Quest.BeatTheBully.Name	5fbd6d2a28f5	Zorbaya Haddini Bildir
+155	Text.Quest.BeatTheBully.SecondObjective	8c5e42952d07	$ItemToCraft ile döv: $CombatTarget
+156	Text.Quest.BestFriend9000.Desc	2fb1199ab555	İnsanları hep itici bulmuşumdur. Ben makineleri tercih ederim; arkandan bıçaklamazlar! Bir yazıcı ve bir mikrodalgayla piknik yapmadıysan mutluluğun ne olduğunu bilmiyorsun demektir.\n\nKendi robot arkadaşımı yaratmaktan başka çarem yok; senin yardımınla, ısrar edebilirsem.\n\nİhtiyacım olan ilk eşya: $ItemToGet
+157	Text.Quest.BestFriend9000.FirstObjective	6893262f7e41	Biraz bul: $ItemToGet
+158	Text.Quest.BestFriend9000.Name	986e89122aec	Robo-Dost 9000
+159	Text.Quest.BestFriend9000.Pt2.Desc	a98a55c19b11	Yine sen! Yaklaşımını… verimli buluyorum, bu beni memnun ediyor. Bana bir zamanlar birlikte yaşama zevkine eriştiğim bir espresso makinesini hatırlatıyorsun.\n\nRobo-Dostum için bir parça daha gerekiyor, lütfen şunu getir: $ItemToGet
+160	Text.Quest.BestFriend9000.Pt3.Desc	ed0627ec7b64	Kalp mi?... Ruh mu?... ıyy. Makinem bana sonsuz, soğuk, boş bir arkadaşlık sunmaya çok yakın. Mükemmel.\n\nRobo-Dostumu bitirmek için bir güç kaynağına ihtiyacım var. Duyduğuma göre $ItemSpawnLocation tarafında bir $ItemToGet varmış.
+161	Text.Quest.BestFriend9000.SecondObjective	3f911eee8c17	$ItemToGet eşyasını bir gardiyandan al ($ItemSpawnLocation)
+162	Text.Quest.BestFriend9000.ThirdObjective	228d08d43635	Al: $ItemToGet
+163	Text.Quest.Collect	300b1f06ed47	Al: $Ingr
+164	Text.Quest.Craft	7d2cbb6ab4a8	Üret: $ItemToCraft
+165	Text.Quest.DayAtTheSpa.FirstObjective	3ab0daa51c71	Üret ve $DeliverTo adlı kişiye ver: $ItemToCraft
+166	Text.Quest.DayAtTheSpa.Name	c58402af8c5c	Spa'da Bir Gün
+167	Text.Quest.Deliver	1ca188995f70	$DeliverTo adlı kişiye teslim et: $ItemToCraft
+168	Text.Quest.DeliveryDriver.FirstObjective	5f089a857e3e	$DeliverItemTo adlı kişiye teslim et: $ItemToGet
+169	Text.Quest.DeliveryDriver.Name	c73c253aa3ef	Kurye
+170	Text.Quest.DeliveryDriver.SecondObjective	1423b9bab415	$DeliverItemTo adlı kişiye teslim et: $ItemToGet
+171	Text.Quest.Desk	06725498923e	bir masa
+172	Text.Quest.Discredit.Name	66e0ca423a8f	Gözden Düşür
+173	Text.Quest.Fallen Comrades.Desc	dc83269f26e2	Kaçış yolum neredeyse hazır; bu batakhaneden çıkacağım için çok mutluyum!\n\nAma benimle gelmeye gücü yetmeyen bir sürü arkadaşımı geride bırakacak olmam çok yazık. Dünyanın öbür ucunda bir kumsalda otururken onları hatırlatacak bir şeylerim olsa ne güzel olurdu...
+174	Text.Quest.Fallen Comrades.FirstObjective	0217bd5c43de	$QuestGiver için bul: $ItemToGet
+175	Text.Quest.Fallen Comrades.Name	4d704534a5e9	Eski Dostlar
+176	Text.Quest.Fallen Comrades.Pt2.Desc	cb52534f4271	Bana getirdiğin son hatırayı çoktan kaçış için bavula koydum!\n\nMadem buradasın, birkaç arkadaşım için daha hatıra almak istiyorum.\n\nBu inceliği yapar mısın?
+177	Text.Quest.Fallen Comrades.SecondObjective	6d403947d237	$ItemToGet eşyasını al (konum: $ItemSpawnLocation)
+178	Text.Quest.Fallen Comrades.ThirdObjective	e95d4fc7df60	$QuestGiver için bul: $ItemToGet1
+179	Text.Quest.FashionVictim.FirstObjective	0217bd5c43de	$QuestGiver için bul: $ItemToGet
+180	Text.Quest.FashionVictim.Name	935205004ee1	Moda Kurbanı
+181	Text.Quest.FollowerOfZergon.Desc	29e22fb2ca43	Söylentiler doğru! Ben Zegdethian Schlipp'in müridiyim!\n\nBeni buradan çıkarması için onu ancak 'Gnarr Gnarr' adlı Schlippvari ayini yaparak çağırabilirim!\n\nAyin için birkaç şeye ihtiyacım var, yardım eder misin?
+182	Text.Quest.FollowerOfZergon.FirstObjective	8a2d055a8c6f	Schlippvari sembolü yapmak için 1 adet getir: $ItemToGet
+183	Text.Quest.FollowerOfZergon.Name	0ef631a22dbb	Zegdethian Schlipp'in Müridi
+184	Text.Quest.FollowerOfZergon.Pt2.Desc	cd6c3a490c4c	Schlippvari sembol yapıldı! \n\nŞimdi, Schlipp'in Kitabı'na göre bir sonraki adım için bir $ItemToCraft lazım; bir tane üretebilir misin?
+185	Text.Quest.FollowerOfZergon.Pt3.Desc	ff791470019e	Övgüler olsun Zegdethian'a! Parıldayan dokunaçlarınla bizi çok duygulandırdın!\n\nArtık tek ihtiyacımız bir $ItemToGet. Söylenene göre $ItemSpawnLocation çeşitli uzay tuhaflıkları biriktiriyormuş, aramaya oradan başla.
+186	Text.Quest.FollowerOfZergon.SecondObjective	7582d5fdcd45	Üret: $ItemToCraft
+187	Text.Quest.FollowerOfZergon.ThirdObjective	e4aa1faf224e	$ItemToGet eşyasını al (konum: $ItemSpawnLocation)
+188	Text.Quest.IchLeibeKunst.FirstObjective	0217bd5c43de	$QuestGiver için bul: $ItemToGet
+189	Text.Quest.IchLeibeKunst.Name	2e100d8e32fa	Ich Liebe Kunst
+190	Text.Quest.InmatesForJustice.Desc	884f94455e22	Koşullar kötüleşiyor! Biz halkın ayaklanma vakti geldi!\n\nTopu yuvarlamaya başlayalım; birkaç gardiyanı dövmeme yardım et!
+191	Text.Quest.InmatesForJustice.Desc	b27606a20f2a	Gözlerim açıldı!\n\nSınırlarımızın ötesinde neler olduğunu gösteren görüntüler izledim; burası onların yanında berbat. Bize yalan söylemişler!\n\nBirkaç gardiyanın kafasını kırıp bir ayaklanma başlatma vakti. Var mısın?
+192	Text.Quest.InmatesForJustice.Desc	3d594c455fc1	Buradaki yemekler her gün biraz daha küçülüp biraz daha pahalanırken nasıl ayakta kalacağız?\n\nSesimizi yükseltmeliyiz; hadi birkaç gardiyan dövelim.
+193	Text.Quest.InmatesForJustice.FirstObjective	e1684ecd3baf	Döv: $CombatTarget
+194	Text.Quest.InmatesForJustice.Name	94da770c7f44	Ayaklanma
+195	Text.Quest.InmatesForJustice.Pt2.Desc	3d1acf09bb9d	Son gardiyanın ağzını burnunu kırmışsın, iyi iş!\n\nAma daha bitmedi! Bir tane daha ne dersin?
+196	Text.Quest.InmatesForJustice.Pt3.Desc	89f31c88da20	Millet konuşuyor; ayaklanma sonunda ivme kazanıyor.\n\nSon bir gardiyan dayağı devrimi başlatır!
+197	Text.Quest.InmatesForJustice.SecondObjective	e1684ecd3baf	Döv: $CombatTarget
+198	Text.Quest.InmatesForJustice.ThirdObjective	e1684ecd3baf	Döv: $CombatTarget
+199	Text.Quest.LethalEnforcer.Desc	044aa21bdda6	Bazı küstah işçiler gizlice Şanlı Önderimizden şikâyet ediyor!\n\nBu hainleri cezalandırma şerefine nail olmak ister misin?
+200	Text.Quest.LethalEnforcer.Desc	01b27cb6657e	Biri, dışarısı buradan daha iyiymiş gibi görünsün diye kurgulanmış propaganda videoları paylaşıyor!\n\nŞanlı Önder onların derhal dövülmesini istiyor!
+201	Text.Quest.LethalEnforcer.FirstObjective	e1684ecd3baf	Döv: $CombatTarget
+202	Text.Quest.LethalEnforcer.ForthObjective	9c6c1277de00	Döv ve bağla: $CombatTarget
+203	Text.Quest.LethalEnforcer.Name	43af28d92104	Acımasız İnfazcı
+204	Text.Quest.LethalEnforcer.Pt2.Desc	9c483b635573	Bir mırıldanan daha tespit ettim. Şanlı Önder'in adının lekelenmesine göz yumamayız.\n\nGit ve sustur: $CombatTarget!
+205	Text.Quest.LethalEnforcer.Pt3.Desc	6275698d4f8f	$CombatTarget denen herifin Şanlı Önder'in şanlı saç kesimiyle alay ettiğine dair ihbarlar yağıyor!\n\nHatalarını görmelerini sağla!
+206	Text.Quest.LethalEnforcer.Pt4.Desc	7ebb0ea203b8	Çileden çıktım! $CombatTarget denen herif Şanlı Önder'in çizmesini öpmeyi reddetti!\n\nDerhal ondan ibret alınacak bir örnek yap!
+207	Text.Quest.LethalEnforcer.SecondObjective	e1684ecd3baf	Döv: $CombatTarget
+208	Text.Quest.LethalEnforcer.ThirdObjective	e1684ecd3baf	Döv: $CombatTarget
+209	Text.Quest.LocationLocationLocation.FirstObjective	e4aa1faf224e	$ItemToGet eşyasını al (konum: $ItemSpawnLocation)
+210	Text.Quest.LocationLocationLocation.Name	f85011cca82b	Konum Konum
+211	Text.Quest.Locksmith.FirstObjective	a9492086d3b8	Üret: $ItemToCraft
+212	Text.Quest.Locksmith.Name	5e81d917fb51	Çilingir
+213	Text.Quest.Locksmith.SecondObjective	62ed3a6f24f5	Üret: $ItemToCraft1
+214	Text.Quest.Locksmith.ThirdObjective	757aa25f6b1a	$QuestGiver için üret: $ItemToCraft2
+215	Text.Quest.LostProbe.Desc	1bfd3ec44334	Şu ajanlar beni sorguya çekme konusunda amma da ısrarcı!\n\nOnları neyin harekete geçirdiğini öğrenmek istiyorum ama önce birkaç şeye ihtiyacım var…
+216	Text.Quest.LostProbe.Desc	a9f445c61234	Bu insanlar gerçekten tuhaf organizmalar! Tezimi yayımlamadan önce üzerlerinde birkaç test daha yapmak istiyorum.\n\nİşleri hızlandırmak için bana birkaç eşya bulabilir misin?
+217	Text.Quest.LostProbe.Desc	5ca70e970fe2	Bu insanların hobim için olmazsa olmaz eşyalara el koymasından hiç hoşlanmıyorum.\n\nStoklarımı yenileyebilir misin?
+218	Text.Quest.LostProbe.Name	c49a54428ef0	Kayıp Sonda
+219	Text.Quest.LostProperty.FirstObjective	a994a4323697	$QuestGiver adlı kişinin kayıp eşyasını bul: $ItemToGet
+220	Text.Quest.LostProperty.Name	122146ffa9a5	Kayıp Eşya
+221	Text.Quest.P45.FirstObjective	9c36f1200b24	$JobTarget denen herifin $Job işini kaybetmesini sağla
+222	Text.Quest.P45.Name	a71bb7b7dd1d	Kapı Dışarı
+223	Text.Quest.SeaSick.Desc	011608b7d33b	Iyy… bu deniz havası midemi bulandırıyor.\n\n$ItemSpawnLocation tarafından bana bir $ItemToGet getirebilir misin? Çabuk ol, yoksa…
+224	Text.Quest.SeaSick.Desc	c0a7f165b17d	O yalancılar deniz suyu içmenin sağlıklı olduğuna beni inandırdı! Şimdi berbat haldeyim, onlar da gülmekten kırılıyor.\n\n$ItemSpawnLocation tarafından bana bir $ItemToGet kapabilir misin? Yoksa ortalığı... batıracağım
+225	Text.Quest.SeaSick.FirstObjective	e16af3eb4259	$QuestGiver için al: $ItemToGet
+226	Text.Quest.SeaSick.Name	9b98bc8c2fae	Deniz Tutması
+227	Text.Quest.SeaSick.SecondObjective	4990f4905c07	$QuestGiver için al: $ItemToGet
+228	Text.Quest.SeaSick_Pt2.Desc	959b9f6a7043	Hastalığıma kesinlikle iyi geldi ama biraz geç kaldın!\n\nYaptığım pisliği temizlemek için bir $ItemToGet olsa iyi olurdu…
+229	Text.Quest.SeaSick_Pt2.Desc	7d989201bed4	Hastalığım zirve yaptı; şuraya fena bir pislik yaptım!\n\nMillet içinde kaymadan temizlemek için bir $ItemToGet olsa iyi olurdu…
+230	Text.Quest.ShipsInTheNight.Desc	0e2d898b9e3d	Haftalardır $DeliverItemTo denen kişiye deli gibi tutulduğum bir sır değil. Ama açılamayacak kadar utangacım!\n\nMasamda her şeyi anlatan bir mektup var, benim yerime onu götürebilir misin?
+231	Text.Quest.ShipsInTheNight.Desc	6aeeae9b79b0	Masamda $DeliverItemTo denen kişiye karşı gerçek duygularımı itiraf ettiğim bir mektup var.\n\nOna verecek cesareti bir türlü toplayamadım, benim yerime sen verebilir misin?\n\nAma sakın okuma!
+232	Text.Quest.ShipsInTheNight.FirstObjective	1423b9bab415	$DeliverItemTo adlı kişiye teslim et: $ItemToGet
+233	Text.Quest.ShipsInTheNight.Name	48746f3b994d	Platonik Aşk
+234	Text.Quest.ShipsInTheNight.Pt2.Desc	426b6c9a3aeb	$DeliverTo perişan görünüyor! Benim mektubum yüzünden mi?\n\nBelki moralini düzeltmek için güzel bir hediye lazımdır?
+235	Text.Quest.ShipsInTheNight.Pt3.Desc	d250a31c977c	Ne yazık ki $DeliverTo o son hediyeden pek etkilenmiş görünmüyor...\n\nOna ne kadar güçlü hissettiğimi gösterecek bir şey göndermem lazım.
+236	Text.Quest.ShipsInTheNight.SecondObjective	049efb1a7420	Üret ve $DeliverTo adlı kişiye teslim et: $ItemToCraft
+237	Text.Quest.ShipsInTheNight.ThirdObjective	049efb1a7420	Üret ve $DeliverTo adlı kişiye teslim et: $ItemToCraft
+238	Text.Quest.SickNote.FirstObjective	0217bd5c43de	$QuestGiver için bul: $ItemToGet
+239	Text.Quest.SportsFan.Desc	77190dd5fe07	Bunu söylerken sakin olmaya çalış ama kıymetli spor hatıraları koleksiyonumu tamamlamak üzereyim!\n\nSadece birkaç nadir parça eksik. Yardım edebilir misin diye merak ediyordum?
+240	Text.Quest.SportsFan.FirstObjective	e4aa1faf224e	$ItemToGet eşyasını al (konum: $ItemSpawnLocation)
+241	Text.Quest.SportsFan.Name	89e512b6b1b2	Spor Koleksiyoncusu
+242	Text.Quest.SportsFan.Pt2.Desc	8655c4fc2143	Doğru mu duyuyorum, $ItemSpawnLocation elinde nadir bir $ItemToGet varmış?\n\nOna ihtiyacım var!
+243	Text.Quest.SportsFan.Pt3.Desc	b71a88f72bbd	Son sohbetimizden beri spor koleksiyonum için birkaç parça daha buldum. Şimdi tek ihtiyacım o yakalanması zor eksik parça: bir $ItemToCraft.\n\nBelki benim için bir tane üretirsin?
+244	Text.Quest.SportsFan.SecondObjective	e4aa1faf224e	$ItemToGet eşyasını al (konum: $ItemSpawnLocation)
+245	Text.Quest.SportsFan.ThirdObjective	57a500a99ee3	Üret: $ItemToCraft
+246	Text.Quest.StolenGoods.FirstObjective	3b6ba761d42e	$ItemToGet eşyasını geri al (elindeki kişi: $ItemSpawnLocation)
+247	Text.Quest.StolenGoods.Name	4bcf465f6263	Çalıntı Mallar
+248	Text.Quest.StolenTreasure.Desc	42b7ff524f98	Okyanustan çıkardığım ıvır zıvırın buralarda büyük kıskançlık yaratacağını biliyordum ama $ItemSpawnLocation denen kişiden daha iyisini beklerdim!\n\n$ItemToGet eşyamı geri alabilir misin?
+249	Text.Quest.StolenTreasure.FirstObjective	6b88e13149df	$ItemToGet eşyasını geri al (elindeki kişi: $ItemSpawnLocation)
+250	Text.Quest.StolenTreasure.Name	2905e630a229	Çalınan Hazine
+251	Text.Quest.StolenTreasure.Pt2.Desc	07aca819569d	Sonunda öbür parçanın yerini buldum!\n\nÇalınan $ItemToGet eşyam $ItemSpawnLocation denen kişiye satılmış ama geri vermeyi reddediyor! Lütfen araya gir...
+252	Text.Quest.StolenTreasure.SecondObjective	6b88e13149df	$ItemToGet eşyasını geri al (elindeki kişi: $ItemSpawnLocation)
+253	Text.Quest.TheArmsDealer.FirstObjective	0217bd5c43de	$QuestGiver için bul: $ItemToGet
+254	Text.Quest.TheArmsDealer.Name	484b7c0c7812	Silah Başına!
+255	Text.Quest.TheBeatdown.FirstObjective	e1684ecd3baf	Döv: $CombatTarget
+256	Text.Quest.TheBeatdown.Name	f9c2dbb92a34	Dayak
+257	Text.Quest.TheChef.FirstObjective	b15d1ab9f14b	$QuestGiver için bul: $ItemToGet
+258	Text.Quest.TheChef.Name	f604b96e0441	Aşçıbaşı
+259	Text.Quest.TheConductor.FirstObjective	0217bd5c43de	$QuestGiver için bul: $ItemToGet
+260	Text.Quest.TheConductor.Name	fb6076ebf9d1	Orkestra Şefi
+261	Text.Quest.TheConspiracyTheorist.Desc	4680628a5b6d	Uzaylılar geliyor!\n\nYıllardır insanları uyarmaktan kendime hazırlanmaya vakit bulamadım, yakalandım işte.\n\nZihnimi okumasınlar diye bana bir $ItemToCraft yap!
+262	Text.Quest.TheConspiracyTheorist.FirstObjective	b490b63692f1	Üret ve $DeliverTo adlı kişiye ver: $ItemToCraft
+263	Text.Quest.TheConspiracyTheorist.Name	6c92cdfadcda	Komplo Teorisyeni
+264	Text.Quest.TheConspiracyTheorist.Pt2.Desc	be998926a6fa	Sana uzaylıların geldiğini söylemiştim ama korkarım çoktan buradalar, aramızda kılık değiştirmiş dolaşıyorlar!\n\n$DeliverItemTo denen kişinin kertenkeleye benzediğini fark ettin mi? Bana sorarsan son derece şüpheli...\n\nBenim için onun masasına bir $ItemToGet yerleştir, emin olmam lazım!
+265	Text.Quest.TheConspiracyTheorist.Pt3.Desc	6fd08a93e1d8	Uzaylı ana gemisiyle iletişim kurabilsem onları ikna edip insanlığı yok olmaktan kurtarabilirim belki!\n\nBana bir $ItemToCraft getir, ne yapabileceğime bakayım.
+266	Text.Quest.TheConspiracyTheorist.SecondObjective	2eec2a8bb576	Bir $ItemToGet bul ve $DeliverItemTo adlı kişinin masasına yerleştir
+267	Text.Quest.TheConspiracyTheorist.ThirdObjective	57a500a99ee3	Üret: $ItemToCraft
+268	Text.Quest.TheDistraction.FirstObjective	36724de63c03	$RuckusType sırasında dikkatleri dağıt
+269	Text.Quest.TheDistraction.Name	14e74cf2e889	Oyalama
+270	Text.Quest.TheMule.FirstObjective	bdcf804b079b	$DeliverItemTo adlı kişiye teslim et: $ItemToGet
+271	Text.Quest.TheMule.Name	7390e8609e99	Taşıyıcı
+272	Text.Quest.ThePrisonSpecialist.Desc	96b9e107e815	Bu inanılmaz ütopya gerçek bir refah içinde yaşamamızı sağlıyor! Bütün dünya bize imreniyor!\n\nBunu mümkün kılan Şanlı Önderimize uygun bir şükran armağanı bulmamız gerektiğini düşünmüyor musun?
+273	Text.Quest.ThePrisonSpecialist.FirstObjective	6d403947d237	$ItemToGet eşyasını al (konum: $ItemSpawnLocation)
+274	Text.Quest.ThePrisonSpecialist.Name	9d460acbc0c6	Minnet Derneği
+275	Text.Quest.ThePrisonSpecialist.Pt2.Desc	637c82e7ec41	Doğrulandı!\n\nŞanlı Önder az önce kendi elleriyle bir düşman uçağını ele geçirdi, sonra da kehanette söylendiği gibi koca bir dağ ayısını yendi!\n\nÇabuk, minnetimizi göstermek için bir kurban armağanı daha toplamalıyız!
+276	Text.Quest.ThePrisonSpecialist.Pt3.Desc	e0a871f3c23b	Son dakika haberini kaçırdın mı?\n\nMuhteşem uzay programımız Ay'ı keşfetti ve Şanlı Önder adına sahiplendi! Uzay yolculuğunda öncüyüz!\n\nDerhal bir övgü armağanı bekleyecektir; bu şerefe bir kez daha nail olur musun?
+277	Text.Quest.ThePrisonSpecialist.SecondObjective	2062fdd0d01b	$ItemToGet1 eşyasını al (konum: $ItemSpawnLocation1)
+278	Text.Quest.ThePrisonSpecialist.ThirdObjective	36b5f10fa8d0	$ItemToGet2 eşyasını al (konum: $ItemSpawnLocation2)
+279	Text.Quest.TheSuckUp.FirstObjective	f074172ae5bf	$QuestGiver adlı kişinin kıyafetini temizleyip geri ver: $Uniform
+280	Text.Quest.TheSuckUp.Name	8c810dd74e59	Temizlikçi
+281	Text.Quest.TheWetBandit.FirstObjective	6db030071c9a	$FloodTarget adlı kişinin tuvaletini su bastır
+282	Text.Quest.TheWetBandit.Name	3d9e00645745	Islak Haydut
+283	Text.Quest.UpForParole.Desc	7fb2471a24f0	Heyecanlı günler!\n\nGelecek hafta şartlı tahliye görüşmem var, kurulu etkilemek için iyi görünmem lazım.\n\nBana bir $ItemToGet bul, sana biraz bozukluk vereyim.
+284	Text.Quest.UpForParole.FirstObjective	0217bd5c43de	$QuestGiver için bul: $ItemToGet
+285	Text.Quest.UpForParole.Name	31f82a15d071	Şartlı Tahliye Yolda
+286	Text.Quest.UpForParole.Pt2.Desc	e28160c08a39	İyi iş çıkardın ama o acımasız tahliye kurulunu etkilemek için daha fazlası lazım!\n\nBana bir $ItemToCraft üretebilir misin?
+287	Text.Quest.UpForParole.Pt3.Desc	eebbd7330623	Eyvah! Görünüşe göre bir rakibim var; $DeliverItemTo da şartlı tahliyeye çıkacakmış! Gardiyanlar bulsun diye şu $ItemToGet eşyasını onun masasına yerleştirmeye ne dersin... Eminim kusursuz sicilim tahliye görüşmesinde fark yaratır!
+288	Text.Quest.UpForParole.SecondObjective	3b4d05c881da	$QuestGiver için üret: $ItemToCraft
+289	Text.Quest.UpForParole.ThirdObjective	9663dcbbc73a	$ItemToGet eşyasını $DeliverItemTo adlı kişinin masasına yerleştir.
+290	Text.Quest.WantedDeadOrAlive.Desc	65f4c72ced70	Buralardaki birkaç it bana kötülük etti, rezil edilmeleri lazım.\n\nOnları benim için toparlamaya ne dersin?
+291	Text.Quest.WantedDeadOrAlive.Desc	00a3d1bc7a35	Buralarda saygı eksikliği var; bazılarına bir ders verilmesi lazım!\n\nÖğretmenlik yapmak ister misin?
+292	Text.Quest.WantedDeadOrAlive.FirstObjective	aa9fa7023fef	Döv ve bağla: $CombatTarget
+293	Text.Quest.WantedDeadOrAlive.Name	9f776170376b	Eli Kolu Bağlı
+294	Text.Quest.WantedDeadOrAlive.Pt2.Desc	d40ac825c337	Yiihaa! Biri tamam!\n\nSıradakinin düğümlerini iyice sıkı atmanı istiyorum…
+295	Text.Quest.WantedDeadOrAlive.Pt3.Desc	5da3c768b5f4	Vay, onlara gününü gösterdin ha!\n\nŞimdi iş biraz zorlaşıyor; sıradaki hedef bir gardiyan. Sana güvenebilir miyim?
+296	Text.Quest.WantedDeadOrAlive.SecondObjective	aa9fa7023fef	Döv ve bağla: $CombatTarget
+297	Text.Quest.WantedDeadOrAlive.ThirdObjective	aa9fa7023fef	Döv ve bağla: $CombatTarget
+298	Text.Quest.WasteManagement.FirstObjective	4e57b01c0244	$QuestGiver adlı kişinin eşyasını yok et: $ItemToDestroy
+299	Text.Quest.WasteManagement.Name	1cacc98021f0	Atık Yönetimi
+300	Text.Quest.WorldsWorstBirthday.Desc	4172238297d9	Doğum günüm yaklaşıyor ve sanırım arkadaşlarım yine plan yapmayı unuttu! Şapşallar!\n\nKendi partimi kendim düzenlemem gerekecek. Birkaç ayak işimi halletmeme yardım eder misin?
+301	Text.Quest.WorldsWorstBirthday.FifthObjective	acc41fd9f450	Klozete atıp sifonu çek: $ItemToDestroy
+302	Text.Quest.WorldsWorstBirthday.FirstObjective	bdcf804b079b	$DeliverItemTo adlı kişiye teslim et: $ItemToGet
+303	Text.Quest.WorldsWorstBirthday.ForthObjective	a9492086d3b8	Üret: $ItemToCraft
+304	Text.Quest.WorldsWorstBirthday.Name	d8f69bf3805f	Dünyanın En Kötü Doğum Günü
+305	Text.Quest.WorldsWorstBirthday.Pt2.Desc	e05fea9e0c45	Doğum günü hazırlıklarımı hallettiğin için sağ ol, güzel bir gün olacak!\n\nŞimdi sadece bir pasta lazım, kimse almaya zahmet etmediği için.
+306	Text.Quest.WorldsWorstBirthday.Pt3.Desc	f5b31ec1660e	Fiyasko… Partime kimse gelmiyor, ne kart var ne bir şey!\n\nPastayı yaptığın için sağ ol ama birden iştahım kaçtı. Kurtul şundan…
+307	Text.Quest.WorldsWorstBirthday.SecondObjective	e1e722ad29dc	$DeliverItemTo1 adlı kişiye teslim et: $ItemToGet1
+308	Text.Quest.WorldsWorstBirthday.ThirdObjective	cc0b31b34ed5	$DeliverItemTo2 adlı kişiye teslim et: $ItemToGet2
+309	Text.QuestRoutine.BreakfastTime	913d33c7fd39	Kahvaltı
+310	Text.QuestRoutine.DinnerTime	216713d08860	Akşam Yemeği
+311	Text.QuestRoutine.EveningRollCall	5854cd3cefd5	Akşam Sayımı
+312	Text.QuestRoutine.ExcerciseTime	6d5981ddf315	Spor Saati
+313	Text.QuestRoutine.LunchTime	74b7de10d879	Öğle Yemeği
+314	Text.QuestRoutine.MidDayRollCall	c6e0553d5f04	Öğlen Sayımı
+315	Text.QuestRoutine.MorningRollCall	e59b4a89c73d	Sabah Sayımı
+316	Text.QuestRoutine.ShowerTime	babf7e8f2250	Duş Saati
+317	Text.UI.FavourFailed	608c6da08adc	Bu iyiliği başaramadın!

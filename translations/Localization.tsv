@@ -1,0 +1,1380 @@
+row	id	en_sha	tr
+1	&Text.Emote.ChipSpeech	b976a47d27ef	Burayı del!
+2	&Text.Emote.CutSpeech	497ff9f54905	Burayı kes!
+3	&Text.Emote.DigSpeech	ba7fda850576	Burayı kaz!
+4	&Text.Emote.FightSpeech	e81d58076db5	Dalın şunlara!
+5	&Text.Emote.FollowSpeech	1c7a2eb8782b	Peşimden gel!
+6	&Text.Emote.HelloSpeech	89b8b8e48642	Selam millet!
+7	&Text.Emote.HelloSpeech	067a27c06ead	N'aber!
+8	&Text.Emote.HelloSpeech	942065810caf	Oo, selam!
+9	&Text.Emote.HelpSpeech	c97b3c050e2f	Biraz yardım fena olmazdı!
+10	&Text.Emote.HelpSpeech	3d320613dac5	Yardım lazım!
+11	&Text.Emote.HelpSpeech	8342d506afc1	Bana destek lazım!
+12	&Text.Emote.HelpSpeech	fd5f04709eb3	Yardım edecek kimse yok mu?!
+13	&Text.Emote.NotNowSpeech	ada0416192bf	Şimdi olmaz…
+14	&Text.Emote.OKSpeech	c79a4f748fb9	Tamam!
+15	&Text.Emote.Sorry	e0025fd3a87f	Pardon
+16	&Text.Emote.SorrySpeech	7f9545010216	Kusura bakma!
+17	&Text.Emote.SorrySpeech	5db9cf5a7b4e	ÇOK özür dilerim!
+18	&Text.Emote.SorrySpeech	eb7baa15871f	Kusura bakma, oldu bi' kere!
+19	&Text.Emote.ThanksSpeech	c586249f3931	Sağ ol!
+20	&Text.Emote.ThanksSpeech	17b59cb48955	Eyvallah!
+21	&Text.Emote.ThanksSpeech	adb7a0f98dc1	Eyvallah birader!
+22	&Text.Emote.ThanksSpeech	b68b2848096d	Sağ ol ahbap!
+23	&Text.Emote.ThanksSpeech	fac01580d896	Süper, teşekkürler!
+24	&Text.Emote.ThanksSpeech	ccec9353c8f4	Eline sağlık!
+25	&Text.Emote.WaitSpeech	86e84271a128	Burada bekle!
+26	&Text.Interact.Kennel	ac20a57bfde0	Saklan
+27	&Text.Interact.PeelPotatoes	f5dea228d5ac	Patates Soy
+28	&Text.Interact.Read	3ff5620b0294	Ders Çalış
+29	&Text.LoadingTip	07c9fb0f6647	Önemli bilgiler için hapishane bildirimlerine göz kulak olmayı unutma!
+30	&Text.LoadingTip	4fc9f26fae1b	Diğer mahkûmlara iyilik yaparsan sana olan sempatileri artar.
+31	&Text.LoadingTip	82d8b44aa524	İyilikleri tamamladığında karşılığında para, eşya ya da ikisini birden kazanırsın!
+32	&Text.LoadingTip	df1ab5d6c530	Kıyafetlerini güçlendirerek dövüşlerde daha iyi korunabilirsin!
+33	&Text.LoadingTip	2f6cfbff1c5f	Yolunu bulmak için mini haritayı kullanmayı unutma; hapishaneyi daha ayrıntılı görmek istersen haritayı büyütebilirsin!
+34	&Text.LoadingTip	cdf15e6ee3b4	Hapishanenin spor salonunu kullanarak gücünü ve kondisyonunu artır!
+35	&Text.LoadingTip	fa243f165528	Gardiyanların anahtarlarını ve kartlarını kopyalamak için gereken malzemeleri yanında bulundur. Yalnız gardiyan ayılmadan orijinalini üstüne geri koymayı unutma!
+36	&Text.LoadingTip	6da0f0bf9b91	Hapishane işlerine başvurmak için iş panosunu kullan!
+37	&Text.LoadingTip	097160278dfb	Tecritteyken patates soyarak çıkışını hızlandırabilirsin, ne dersin?
+38	&Text.LoadingTip	1aebacc26c64	İşsizsen iş memurlarına uğra; çalışmaya hevesli olduğunu göster, üstüne biraz da harçlık kap!
+39	&Text.LoadingTip	b0b76df5978e	Mini haritadaki ev simgesi hücrenin yerini gösterir.
+40	&Text.LoadingTip	1c6fa1519022	Mini haritanın üstündeki merdiven simgesi hangi katta olduğunu gösterir.
+41	&Text.LoadingTip	cd0b6d61b9eb	Günlüğün tüm iyiliklerini takip eder ve hangisini etkin yapacağını seçmeni sağlar!
+42	&Text.LoadingTip	605a2e303108	Mahkûmlara ve gardiyanlara hediye vermenin sana bakışlarını değiştirebileceğini unutma; bazen iyi yönde, bazen kötü!
+43	&Text.LoadingTip	4beae558c8ac	Çevrim içi oynarken hapishaneye, diğer oyuncuların da görebileceği bir işaret koyabilirsin!
+44	&Text.LoadingTip	d5356404af80	Unutma, ancak en fazla bir kat yükseklikten aşağı atlayabilirsin!
+45	&Text.LoadingTip	a0b8c6a12300	İş görecek en iyi aletler genelde üretilenlerdir; neler yapabileceğine bir göz atsana?
+46	&Text.LoadingTip	9c462abbf19b	Gardiyanlar her türlü şüpheli hareketi kontrol odasına bildirir!
+47	&Text.LoadingTip	8d01d1a14d96	Hücre yataklarından çarşaf alıp parmaklıklara asabilirsin; böylece meraklı gözler içeriyi göremez!
+48	&Text.LoadingTip	2eac526e9af7	Hapishaneni diğer oyuncuların katılımına açabilir ya da tek başına oynamak istersen çevrim dışı tutabilirsin. Bunu istediğin zaman değiştirebilirsin!
+49	&Text.LoadingTip	a8953c9bef1c	Mahkûmların ve gardiyanların profillerine bakıp senin hakkında ne düşündüklerini görebilirsin!
+50	&Text.LoadingTip	dcf62e339e0d	Başkalarının işini sabote edip kotalarını doldurmalarını engellersen boş kadro açabilirsin!
+51	&Text.LoadingTip	453d27eebeb4	Jeneratörleri kapatmak güvenlik kameralarını, elektrikli çitleri, kaçak eşya dedektörlerini ve ışıkları bir süreliğine devre dışı bırakır!
+52	&Text.LoadingTip	b11e45c4ba98	Hapishane işleri, işine yarayabilecek özel eşyalara ve bölgelere erişmeni sağlar.
+53	&Text.LoadingTip	dbfdcd7f9efd	Enerjini toplamak için duş al!
+54	&Text.LoadingTip	c69ddcdd7d07	Hapishanenin güvenlik seviyesi yükseldikçe kaçmak çok daha zorlaşır!
+55	&Text.LoadingTip	6cf2b54e5468	Bazı plastik eşyalar duvara sürtülerek bilenebilir ve silaha dönüştürülebilir.
+56	&Text.LoadingTip	0d7f07b11f8c	Bazı eşyaları üretmek için daha yüksek zekâ gerekir!
+57	&Text.LoadingTip	3fd03b46c1bc	Bazı mahkûmlar başkalarının masasından eşya araklar, haberin olsun!
+58	&Text.LoadingTip	9cece1feab1e	Bayılıp tecride gönderilirsen üzerindeki bütün kaçak eşyaları kaybedersin!
+59	&Text.LoadingTip	19ca76322159	Geceleri gardiyanları kandırmak için bir 'Yatak Mankeni' üretip yatağına yerleştir!
+60	&Text.LoadingTip	5172010c7de4	Bazı kaçış yöntemleri için arkadaşlara ihtiyacın olacak!
+61	&Text.LoadingTip	9d72b33ca7fb	Bir mahkûmun iyilik isteğini geri çevirirsen sana olan sempatisi düşer.
+62	&Text.LoadingTip	b813e21f31bd	Hapishane işleri, para kazanmanın yasal ve nispeten güvenli bir yoludur.
+63	&Text.LoadingTip	246a79d4abb3	Çevrim içi oyunda ışıklar söndükten sonra herkes yatarsa zaman hızlanır.
+64	&Text.LoadingTip	8c0982117619	Diğer mahkûmlarla sohbet etmek sana olan sempatilerini artırır.
+65	&Text.LoadingTip	7c0065e4d4ec	Duvardaki bir deliği gardiyanlardan gizlemek için üstüne poster as.
+66	&Text.LoadingTip	671a09a9fa13	Zekân ne kadar yüksekse o kadar çok eşya üretebilirsin.
+67	&Text.LoadingTip	9710e050d455	Kütüphanede kitap okumak zekânı artırır.
+68	&Text.LoadingTip	36f811bc4b07	Bazen en basit yol en etkilisidir. Başarılı bir kaçış için tesislerin dışındaki hapishane sınırına ulaş!
+69	&Text.LoadingTip	4a2179922839	Bedensel işler enerjini düşürür.
+70	&Text.LoadingTip	0e9dae789bd5	Duvar blokları çeşitli eşyalarla delinebilir.
+71	&Text.LoadingTip	58ee306f49f4	Her geçen gün hapishanenin güvenlik seviyesi kendiliğinden düşer.
+72	&Text.LoadingTip	5cdab6829190	Yemek yemek canını ve enerjini yeniler!
+73	&Text.LoadingTip	78d4cab96db2	Günlük programa uymazsan gardiyanların sana karşı şüphesi artar.
+74	&Text.LoadingTip	326cba86a18b	Bayılan mahkûmlar ve gardiyanlar revire taşınır.
+75	&Text.LoadingTip	3dcb856d3d06	Bayılan mahkûmların üstünü arayıp eşyalarını alabilirsin. Yeter ki gardiyanlar görmesin!
+76	&Text.LoadingTip	ecd976d80679	Dolaplar harika saklanma yerleridir.
+77	&Text.LoadingTip	c6fdae0b8f7a	Çevik kuvvet gardiyanları acayip dayanıklıdır… Onlara karşı şansın olsun istiyorsan silahlanıp zırhlanman lazım!
+78	&Text.LoadingTip	cc40e13c15cf	Oyundan yeni ayrılan oyuncular, hücrelerinde eşyalarıyla dolu bir ganimet çantası bırakır!
+79	&Text.LoadingTip	6a26d49f5a75	Tavandaki havalandırma kapaklarına ulaşmak için masaların üstüne çık.
+80	&Text.LoadingTip	3e19cd7b215d	Kazdığın deliğin fark edilmemesi için bir masayı kaldırıp üstüne koy!
+81	&Text.LoadingTip	8021735850e1	Gündüz dışarıda kazar, keser ya da delersen kuledeki keskin nişancılar seni indirir!
+82	&Text.LoadingTip	eca08eba5ade	Dövüşte daha fazla hasar vermek için bir silah kuşan.
+83	&Text.LoadingTip	6e2c5ae1d00c	Hapishanede dolaşırken kimliğini gizlemek için kılık değiştir!
+84	&Text.LoadingTip	0e5235ebbd89	Hapishane kapıları renk kodludur. Açmak için doğru anahtara ya da karta ihtiyacın var!
+85	&Text.LoadingTip	b77007683e91	Çitler ve havalandırma ızgaraları çeşitli kesici aletlerle sökülebilir.
+86	&Text.LoadingTip	bb319f3ed398	Sayımı kaçırırsan hapishanede sıkıyönetim ilan edilir.
+87	&Text.LoadingTip	8707c6ec6fd7	Bekçi köpekleri üzerindeki kaçak eşyaların kokusunu alır… Seni seviyorlarsa o başka tabii!
+88	&Text.LoadingTip	f3c00d8ac0ec	Serbest zamanda ziyaretçi bölümüne bir uğra. Otur bakalım, seni görmeye kim gelecek…
+89	&Text.LoadingTip	02a02e4d6103	Güvenlik seviyesi yüksekse gardiyanlar parmaklıklara asılmış çarşafları bulduğu anda söker!
+90	&Text.LoadingTip	65c5cbf5550b	Şüphe seviyen yükselirse bazı gardiyanlar seni şüpheli bulup bir süre peşine takılabilir.
+91	&Text.LoadingTip	525f20946401	Şüphe seviyen tavan yapar ve bayılırsan tecride gönderilirsin!
+92	&Text.LoadingTip	3908920b5a41	Tependeki bir havalandırmaya yetişemiyorsan derme çatma bir merdiven üret!
+93	&Text.LoadingTip	c286b61638b4	Kazdığın delikleri toprakla doldurup fark edilmelerini engelle!
+94	&Text.LoadingTip	e20e417594ea	Gece dışarıdaysan etrafı tarayan projektörlere dikkat et, sakın görünme!
+95	&Text.LoadingTip	0615858383f1	Üzerinde yasak eşya varken kaçak eşya dedektörlerinden geçerken dikkatli ol.
+96	&Text.LoadingTip	e51c5b6a1fb4	Şüphe seviyen yüksekken gündüz dışarı çıkarsan keskin nişancılar ateş açar!
+97	&Text.LoadingTip	aa5ad91b05ef	Arkadaşlarınla oynarken talimat ve önemli bilgi iletmek için ifade sistemini kullanmayı unutma!
+98	&Text.LoadingTip	10ba97c9f0db	Bir gardiyanı bir olayı bildirmeden önce bayıltırsan, kafasına yediği darbe yüzünden bildirmeyi unutur!
+99	&Text.LoadingTip	16c6a7ac76e4	Hücre araması yapılacaksa masanda kaçak eşya olmadığından emin ol.
+100	&Text.LoadingTip	2051c2a84c38	Önemli bilgiler ve olaylar mini haritada gösterilir!
+101	&Text.LoadingTip	91db7ca2ba3a	Hapishanedeki hasar bildirildiğinde onarmak için bakım ekibi gönderilir.
+102	&Text.LoadingTip	ac249edc8b81	Kaşıktan küreğe kadar pek çok eşyayla kazı yapabilirsin.
+103	&Text.Quest.DeliveryDriver.Desc	eaf74c709afb	Duyduğuma göre dışarıdayken kuryeymişsin?\n\nÇok iyi, çünkü- ne diyorsun? Yanlış mı duymuşum? Hay aksi…\n\nKuryeymiş gibi yapsan olmaz mı? Müşterilere gidecek birkaç siparişim hazır…
+104	&Text.Quest.DeliveryDriver.Desc	9fc6b39cfa4a	Eski bir kurye ha? Eh, sana göre birkaç işim var ahbap…\n\nNe dersin?
+105	&Text.Quest.DeliveryDriver.Desc	36c0c3273d91	Vay vay vay. Geçen gün mahkûmlardan biri senden bahsediyordu.\n\nGüvenilir bir eski kurye lazımsa kapısı çalınacak kişi senmişsin!\n\nVar mısın?
+106	&Text.Quest.DeliveryDriver.Desc	b3aafd13c53a	Yapabilirim, *YAPABİLİRİM*… Aa, merhaba! Pardon, ben sadece… kendi kendime konuşuyordum.\n\nAyak işlerimi görecek biri lazım. Bana yardım edebilir misin?
+107	&Text.Visitor.AreaBanterJoin	0c356bdfbcc2	Bir şey daha…
+108	&Text.Visitor.AreaBanterJoin	36054bb9f689	Anlat bakalım…
+109	&Text.Visitor.AreaBanterJoin	625f3d0115f5	Seninle işim bitmedi daha…
+110	&Text.Visitor.AreaBanterJoin	e849191ebe19	Şunu bir cevapla…
+111	EscapeMethods.TakeControlOfShip	296a44502d0a	Dümen Artık Bizde
+112	EscapeMethods.Crate	70c2fe1e00aa	Kargoya Verildi
+113	EscapeMethods.Dictator_StolenHelicopter	92c5c0bd44ef	Helikoptere, çabuk!
+114	EscapeMethods.DisconnectGuardsCar	297b146a4df9	Vagon Koptu!
+115	EscapeMethods.Documentary	d3bdff959e9a	Ekiple Tanışın
+116	EscapeMethods.Dolphin	42092324c948	Yunuslarla Yüzmek
+117	EscapeMethods.EscapePod	2cf35665c34b	Aynı Kapsülün Yolcuları
+118	EscapeMethods.FeignDeath	46eabc41e34b	Ölü Numarası
+119	EscapeMethods.ForceEmergencyLanding	146365c6717b	Özgürlüğe Pasaport
+120	EscapeMethods.Glider	e9930e5d0712	Zafere Süzül
+121	EscapeMethods.GrappleGantry	bd58f8125a9e	Kancayı Taktım
+122	EscapeMethods.HorseEscape	120b2d190014	Midilli Numarası
+123	EscapeMethods.HumanDisguise	e0cc45cc7f1c	Ben de İnsanım
+124	EscapeMethods.Jetpack	8b43dea9ca2e	Uzaydan Firar
+125	EscapeMethods.LifeRaft	82a62e176e15	Su Gibi
+126	EscapeMethods.Motorcycle	e2ffae872728	Büyük Firar
+127	EscapeMethods.MultiplayerTrashBag	b77d72408f08	Çöpü Dışarı Çıkar
+128	EscapeMethods.NothingSpecial	0ad448dd71f4	Sınır Dışı
+129	EscapeMethods.Parachute	e6ca0ddf3ac7	Uçuk Plan
+130	EscapeMethods.ScubaGear	4f61629d098c	Dalgıç Dalavere
+131	EscapeMethods.Sewers	7f55123cb0cf	Esaretin Bedeli
+132	EscapeMethods.SingleplayerTrashBag	d531c4a14912	Çöp Muhabbeti
+133	EscapeMethods.StolenJeep	4adfbd6ad7b1	Cip Safarisi
+134	EscapeMethods.StolenJetski	8bc5cb315504	Dalga Geçtik!
+135	EscapeMethods.Submarine	a4fbf8c88cea	Art Niyet
+136	EscapeMethods.TakeControlLocomotive	461e4e1269f8	Makinist Benim!
+137	EscapeMethods.TakeControlPlane	608e0c7e9eed	Kontrol Bizde
+138	EscapeMethods.Boat_StolenHelicopter	3a8d37f052d1	İllüzyon Ustaları
+139	EscapeMethods.UFO	5ec570ec3ff0	Uzaylı Teknolojisi…
+140	EscapeMethods.Unknown	307a3b09fca4	Helal Olsun!
+141	EscapeMethods.Unknown	6ad80c4a74d0	Sonuçlar:
+142	EscapeMethods.Zipline	0b4b340e1c73	Telden Kaydık
+143	HUD.Interact.Job.BlacksmithStepA	8593f1f34697	Metal Levhalar
+144	HUD.Interact.Job.BlacksmithStepB	7891a7dc105a	Tavlama Makinesi
+145	HUD.Interact.Job.BlacksmithStepC	00c581d47b70	Hatıra Tabakları
+146	HUD.Interact.Job.DogBowl	1b64f1dbed1d	Köpek Kapları
+147	HUD.Interact.Job.DogFood	43188542d968	Köpek Maması
+148	HUD.Interact.Job.EngineeringStepA	7b7674613cf0	Havya ve Gözlük
+149	HUD.Interact.Job.FarmingStepA	ae1322c97fe5	Malalar
+150	HUD.Interact.Job.FarmingStepB	45a195454fe2	Tohumlar
+151	HUD.Interact.Job.FarmingStepC	98caf7c43c6f	Mahsul
+152	HUD.Interact.Job.GlovesMask	3e6dd6829bd8	Eldiven ve Maske
+153	HUD.Interact.Job.HeavyDutyProtectors	5b7da6d317dd	Ağır İş Koruyucuları
+154	HUD.Interact.Job.KennelsStepA	1b64f1dbed1d	Köpek Kapları
+155	HUD.Interact.Job.KennelsStepB	27ec855fcf6f	Köpek Yemi
+156	HUD.Interact.Job.KitchenStepA	0d4eb323e5fb	Yemek Malzemeleri
+157	HUD.Interact.Job.KitchenStepB	47e7bdb23fe4	Fırın
+158	HUD.Interact.Job.KitchenStepC	e590b19c60fd	Hazır Yemek
+159	HUD.Interact.Job.MailSortingStepA	e63bcb45a8e9	Posta Çuvalları
+160	HUD.Interact.Job.MailSortingStepB	7569a4ad507a	Ayıklama Makinesi
+161	HUD.Interact.Job.MailSortingStepC	5d9b6536dbcf	Ayıklanmış Mektuplar
+162	HUD.Interact.Job.MiningA	5b7da6d317dd	Ağır İş Koruyucuları
+163	HUD.Interact.Job.PaintingStepA	c76700b48cfb	Fırça ve Boya
+164	HUD.Interact.Job.PlumbingStepA	80baa513da29	Lavabo Pompaları
+165	HUD.Interact.Job.ShoemakerStepA	37333b9928e0	Taban ve Kalıplar
+166	HUD.Interact.Job.ShoemakerStepB	616d25208e44	Ayakkabı Presi
+167	HUD.Interact.Job.ShoemakerStepC	53916d920966	Ayakkabılar
+168	HUD.Interact.Job.WasteDisposalStepA	c25be9d8e062	Maske ve Eldiven
+169	HUD.Interact.Job.WasteDisposalStepB	f734f9b7f370	Atık
+170	HUD.Interact.Job.WasteDisposalStepC	284828549c32	Atık Öğütücüler
+171	HUD.Interact.Job.WoodworkStepA	4966ebda764a	Mobilya Malzemeleri
+172	HUD.Interact.Job.WoodworkStepB	db19a7b4b2b3	Cila Makinesi
+173	HUD.Interact.Job.WoodworkStepC	c50440e0e411	Mobilya
+174	HUD.Routine.Breakfast	3f3b0478d881	Kahvaltı Saati
+175	HUD.Routine.Dinner	719cfcfa4789	Akşam Yemeği
+176	HUD.Routine.DinnerTime	719cfcfa4789	Akşam Yemeği
+177	HUD.Routine.Exercise	6d5981ddf315	Spor Saati
+178	HUD.Routine.FreeTime	dbb632699ae8	Serbest Zaman
+179	HUD.Routine.Job	9747e09cd0cc	Mesai
+180	HUD.Routine.LightsOut	743e5d91843b	Işıklar Söndü
+181	HUD.Routine.Lockdown	90f856c19355	SIKIYÖNETİM
+182	HUD.Routine.LockdownGrace	9310253ded1e	HÜCRENE DÖN
+183	HUD.Routine.LunchTime	0c1198050ff3	Öğle Yemeği
+184	HUD.Routine.Name	61c5f73c87d1	*İsim Lazım*
+185	HUD.Routine.RollCall	ef331e3b9e7c	Sayım
+186	HUD.Routine.Shower	babf7e8f2250	Duş Saati
+187	HUD.TransportPrison.TimeLeft	f30f042d7edc	KALAN SÜRE
+188	Text.Autosave	c0b599ac8268	Bu oyunda otomatik kayıt özelliği vardır. Göstergeyi gördüğünde oyunu kapatma.
+190	Text.Calendar.DaysToRelease	5f83937bb9ce	Tahliyeye Kalan Gün
+191	Text.Calendar.Month	310ca503ef36	Ay
+192	Text.ClueHint.BOAT1.A	7013d6060e71	KAÇIŞ İPUCU: Dalga Geçtik!
+193	Text.ClueHint.BOAT1.B	b44c30966e5d	Su sporlarıyla aram pek yoktur ama ıslanmaya aldırmıyorsan bu tam sana göre.\n\nGeminin doğu tarafında, denize bakan bir jet ski var ama yeniden çalışması için biraz bakım istiyor.\n\nDoğru malzemeleri bul ve bas git buradan!
+194	Text.ClueHint.BOAT2.A	b79a2156a898	KAÇIŞ İPUCU: Dalgıç Dalavere
+195	Text.ClueHint.BOAT2.B	10e407122ac9	Becerebilirsen sana bir planım var!\n\nSu altında nefes almanı sağlayacak bir şey üretmek için bir sürü malzemeye ihtiyacın olacak. Sonra geminin güney tarafına gidip bu tekneden inmenin bir yolunu bul!
+196	Text.ClueHint.BOAT3.A	feea13deb22e	KAÇIŞ İPUCU: İllüzyon Ustaları (çok oyunculu İPUCU!)
+197	Text.ClueHint.BOAT3.B	a5d70d5deafc	Tam risk-ödül kafasında bir kaçış bu, ama bunu okuyorsan özgürlük için yanıp tutuştuğunu düşünüyorum!\n\nPekâlâ, ilk iş, bu işi çekip çevirmek için sahte bir silah yapacak malzemeleri bulman gerek.\n\nSilahlandıktan sonra doğuya git ve… Eh, helikopteri görünce gerisini çözersin herhalde…
+198	Text.ClueHint.PLANE1.A	e644d6449a5d	KAÇIŞ İPUCU: Uçuk Plan!
+199	Text.ClueHint.PLANE1.B	2ad9e9254fe6	Yapılabileceğini düşünmesem önermezdim, değil mi?\n\nİhtiyacın olan bütün eşyaları ararken gardiyanlara görünmeden gizlice dolaşman gerekecek. Bulduklarını birleştirince elinde bir paraşüt olacak. Biliyorum, biliyorum! Delilik, değil mi?! Gerekenleri topladıktan sonra şu kadarını söyleyeyim: başlangıç hücrelerinin hemen yukarısında ve sağında bir kapı var.\n\nBol şans!
+200	Text.ClueHint.PLANE2.A	809fdda049d7	KAÇIŞ İPUCU: Özgürlüğe Pasaport!
+201	Text.ClueHint.PLANE2.B	ed251d82381a	Bak, bu uçaktan inmek istiyorsan bunu baştan sona dikkatle okuman şart.\n\nKurnaz ve becerikli olman gerekecek ama en çok da… Cesur!\n\nBu meretin kontrolünü sağlayan bilgisayar uçağın kuzey tarafında.\n\nÖzgürlük planlarını hızlandırmak için ona bir şekilde müdahale etmen lazım!
+202	Text.ClueHint.PLANE3.A	8df7e68c729d	KAÇIŞ İPUCU: Su Gibi (çok oyunculu İPUCU!)
+203	Text.ClueHint.PLANE3.B	8c50461b1e5d	Söylesene, hiç şu filmi izledin mi… Yok yok, şimdi sırası değil. Bu uçağın kargo bölümünde ilgini çekecek bir şey var; uçaktan zamanında inmek istiyorsan onunla biraz uğraşman gerekecek.\n\nBana inanmıyorsan git kendi gözünle gör!
+204	Text.ClueHint.TRAIN1.A	a4598dbb7e49	KAÇIŞ İPUCU: Kancayı Taktım
+205	Text.ClueHint.TRAIN1.B	387c8817f4f1	Salak Bobbi'nin daha da salakça bir fikri vardı: doğru aletlerle bir kanca üretip vagonun tepesine çıkacak, tepeden geçen bir köprüye takılıp bu trenden kurtulacaktı.\n\nRivayete göre o deli herif bunu başarmış… Ama bilmem… Bana biraz uçuk geliyor!
+206	Text.ClueHint.TRAIN2.A	edfcd36db9c6	KAÇIŞ İPUCU: Midilli Numarası
+207	Text.ClueHint.TRAIN2.B	16454c353d7c	Bir zamanlar Deli Jo'yla takılmıştım; buraların meşhur mahkûmlarındandır ve doğru yöntemle atların kolayca kandırılabileceğini iddia ederdi.\n\nDaha fazlasını sorduğumda sahte havuçlarla ilgili bir şeyler mırıldanıp durdu... Ama Deli Jo işte, ne bekliyordun!
+208	Text.ClueHint.TRAIN3.A	c29779b0bf51	KAÇIŞ İPUCU: Vagon Koptu! (çok oyunculu İPUCU!)
+209	Text.ClueHint.TRAIN3.B	183d06338029	Pekâlâ, iyi dinle: o pis ellerine birkaç levye geçirip batı uçtaki vagona gidebilirsen, belki gardiyanlara yakalanmadan vagonu ayırabilirsin.\n\nYalnız ayırırken doğru vagonda durduğundan emin ol! Bol şans!
+210	Text.Cutlery.CulteryDrawer	bd2fd1b7c64a	Çatal Bıçak Çekmecesi
+211	Text.Cutscene.A17.Generic.A	5b3212eb0811	Yakala şunu!
+212	Text.Cutscene.A17.Generic.B	903fb6c7565b	Gel buraya seni küçük…
+213	Text.Cutscene.A17.Generic.C	c6a8f7ad51a9	Ha! Şimdi yakaladık seni!
+214	Text.Cutscene.A17.Generic.D	d52db32ab0c5	Dur, ne?!
+215	Text.Cutscene.A17.Generic.E	999c8fe56b87	ARRGHHH!
+216	Text.Cutscene.A17.Generic.F	7f7a6e597a51	OFF!
+217	Text.Cutscene.A17.Generic.G	79335a582796	Kaçak nerede?!
+218	Text.Cutscene.A17.Intro.A	543be570b898	Ah, son deneğimiz nihayet geldi!
+219	Text.Cutscene.A17.Intro.B	8acfab745b69	Beni duyabildiğini sanmıyorum ama turumuza devam edelim…
+220	Text.Cutscene.A17.Intro.C	af128cb3491e	Sayım burada yapılır.
+221	Text.Cutscene.A17.Intro.D	fb942e924149	Günlük besin ve vitaminlerini almak için buraya gel.
+222	Text.Cutscene.A17.Intro.E	1f01f6387195	Başın dönüyorsa, miden bulanıyorsa ya da canın azalmışsa buradaki parlak tıp bilimcilerimizle konuşmayı unutma.
+223	Text.Cutscene.A17.Intro.F	ff2c7ca17c33	İnsanlar para karşılığı iş yapmayı sever; burada bunun tadına bakabilirsin.
+224	Text.Cutscene.A17.Intro.G	51e3094cac79	Kendini biraz, cılız hissediyorsan. İdman yeri burası.
+225	Text.Cutscene.A17.Intro.H	69b61747ecba	Ajanlarımızın sana soracak çok sorusu var; oturup bir "sohbet" etmekten çekinme.
+226	Text.Cutscene.A17.Intro.I	745339691f3e	Ve son olarak, burası evinden uzaktaki yeni evin. Umarım beğenirsin?
+227	Text.Cutscene.A17.Intro.J	0c0e43e33ae8	Şimdi, şu meretin yeniden çalışmasıyla ilgilenebiliriz…
+228	Text.Cutscene.A17.MP.A	cc2e0d74b56e	UFO'nun bir daha asla uçmayacağından eminler…
+229	Text.Cutscene.A17.MP.B	85e13fe2d1be	Eee…
+230	Text.Cutscene.A17.SP.A	1d73ef1d9dc1	Bu sabah seni gördüğümü hatırlamıyorum?
+231	Text.Cutscene.A17.SP.B	866eb28f05cb	Olumlu. Ben de seni görmedim.
+232	Text.Cutscene.A17.SP.C	480ba87864cb	Peki. Sen geçici eleman falan mısın?
+233	Text.Cutscene.A17.SP.D	b15e9c591d8d	Ben geçici eleman falanım.
+234	Text.Cutscene.A17.SP.E	f645beed2aa1	Tamam. Neyse, evrakların eksiksiz.
+235	Text.Cutscene.A17.SP.F	8a34c4d1f0d9	İyi akşamlar.
+236	Text.Cutscene.A17.SP.G	d1776d8b0abd	Bu gece hoş oksijen seviyelerinin tadını çıkar.
+237	Text.Cutscene.A17.SP.H	3fe2a07691e5	Dur, ne?
+238	Text.Cutscene.A17.SP.I	35a70f651487	Yani. Sonra koklaşırız kanka.
+239	Text.Cutscene.A17.SP.J	8a8de823d5ed	?
+240	Text.Cutscene.Boat.Intro.A	1bb5eaa5d050	Kilitlerin bozuk olması hücreni terk etmen için bahane değil.
+241	Text.Cutscene.Boat.Intro.B	1ab0a8e48313	Lütfen gitme...
+242	Text.Cutscene.Boat.Intro.C	a2fb786307bd	Seni bir daha görürsem bu gece dalgalı olanın sadece deniz olmadığını anlarsın!
+243	Text.Cutscene.Boat.MP.Helicopter.A	09e1948cdc62	İn helikopterden!
+244	Text.Cutscene.Boat.MP.Helicopter.B	9304b5479895	Bana zarar verme!
+245	Text.Cutscene.Boat.MP.Helicopter.C	55c3e5daec20	Ha?
+246	Text.Cutscene.Boat.MP.Helicopter.D	8466db0ed4f9	Bu da ne...?
+247	Text.Cutscene.Boat.MP.Helicopter.E	d962097327f7	Buna kim izin verdi?!
+248	Text.Cutscene.Boat.MP.Helicopter.F	573b8a595fc8	Alışveriş listesine 'Yeni Helikopter' ekleyin.
+249	Text.Cutscene.Boat.MP.TakeControl.A	ffcf2705af67	Bu şeyi nasıl kullanacağımıza dair fikri olan var mı?
+250	Text.Cutscene.Boat.MP.TakeControl.B	d21b2ed8dc90	Belki şu dümen gibi şey çeviriyordur kaptan?
+251	Text.Cutscene.Boat.MP.TakeControl.C	95f37e8a55cd	Basıp gidelim buradan, tayfalarım!
+252	Text.Cutscene.Boat.SP.Jetski.A	4db0c53eb737	Bunu buraya kim koydu?!
+253	Text.Cutscene.Boat.SP.Scuba.A	453ea03a4591	Koli bandı ve biraz hortum... Ne ters gidebilir ki?
+254	Text.Cutscene.Boat.SP.Scuba.B	3d186bfd7d0d	*Gurul gurul*
+255	Text.Cutscene.Dictator.Generic.A	aff8f6d49748	Sanırım haftaya altıncı bir gün ekleyip ona kendi adımı vereceğim.
+256	Text.Cutscene.Dictator.Generic.B	55c3e5daec20	Ha?
+257	Text.Cutscene.Dictator.Generic.C	965902495ada	Şanlı Önder!!
+258	Text.Cutscene.Dictator.Generic.D	f98600defab8	SÖZÜMÜ KESME!
+259	Text.Cutscene.Dictator.Generic.E	48a1192d1b0a	Diyordum ki...
+260	Text.Cutscene.Dictator.Generic.F	4e8033d8ff37	Bakın, Şanlı Önder!
+261	Text.Cutscene.Dictator.Generic.G	13287c0197c3	Duvarda bir kaçak var!
+262	Text.Cutscene.Dictator.Generic.H	6358d4a35056	ORADA HİÇBİR ŞEY YOK?!
+263	Text.Cutscene.Dictator.Generic.I	aa5feeef451f	LAFIMI BÖLMEYİ KES!
+264	Text.Cutscene.Dictator.Generic.J	b5f4366525b9	BEN BEN BEN BEN! BEN KONUŞUYORUM!!
+265	Text.Cutscene.Dictator.Generic.K	d4fde6883f1e	BEN SİZİN ÖNDERİNİZİM!
+266	Text.Cutscene.Dictator.Generic.L	4305843a67a4	Ama…
+267	Text.Cutscene.Dictator.Generic.M	dddd8c86494c	SUS! SANA KONUŞMA İZNİ VERMEDİM.
+268	Text.Cutscene.Dictator.Generic.N	27b3a5c851fe	BEN KONUŞURKEN SEN DİNLERSİN.
+269	Text.Cutscene.Dictator.Generic.O	562e2a6255de	ŞİMDİ. Devam edelim.
+270	Text.Cutscene.Dictator.Intro.A	0c8bc527da32	Dünyada yaşanacak en güzel yere hoş geldin.
+271	Text.Cutscene.Dictator.Intro.B	6968d8791df6	Şanlı Önderimizin kendi elleriyle, tuğla tuğla inşa edildi.
+272	Text.Cutscene.Dictator.Intro.C	eac8e3bce85a	Sayım burada yapılır.
+273	Text.Cutscene.Dictator.Intro.D	3d546adfa328	Şanlı Önderimizin gölgesinde.
+274	Text.Cutscene.Dictator.Intro.E	8c78e6461cc2	En nefis yemekler.
+275	Text.Cutscene.Dictator.Intro.F	39b44a43265e	Burada sunulur.
+276	Text.Cutscene.Dictator.Intro.G	4e89d57999bf	Şanlı Önderimizin cömert ikramıyla.
+277	Text.Cutscene.Dictator.Intro.H	a07c060bf382	Beklenmedik her türlü yaralanma.
+278	Text.Cutscene.Dictator.Intro.I	e6e6329f15e7	Burada en iyi doktorlarca iyileştirilir.
+279	Text.Cutscene.Dictator.Intro.J	3a5179d2908e	Şanlı Önderimiz sayesinde.
+280	Text.Cutscene.Dictator.Intro.K	aac33c7583d8	Bedenimizi ve zihnimizi burada çalıştırırız.
+281	Text.Cutscene.Dictator.Intro.L	b144cb24e150	Ki Şanlı Önderimiz kadar güçlü olabilelim.
+282	Text.Cutscene.Dictator.Intro.M	3f3de078493f	Selamlar ziyaretçi.
+283	Text.Cutscene.Dictator.Intro.N	1629077ed41d	Selamlar dostum.
+284	Text.Cutscene.Dictator.Intro.O	6721ce98e9b6	Neye şükrediyorsun?
+285	Text.Cutscene.Dictator.Intro.P	8f996245a663	Bu Ziyaretçi Merkezi, Şanlı Önderimizin armağanıdır.
+286	Text.Cutscene.Dictator.Intro.Q	79b9a38f5315	Burada bir iş edineceksin.
+287	Text.Cutscene.Dictator.Intro.R	e26106213e16	Ama zaten bir işimiz var.
+288	Text.Cutscene.Dictator.Intro.S	3a5179d2908e	Şanlı Önderimiz sayesinde.
+289	Text.Cutscene.Dictator.Intro.T	6aab11a69405	Ve sonunda, Şanlı Önderimiz geliyor!
+290	Text.Cutscene.Dictator.Intro.U	067af71c2a0f	Buna tanık olamazsın. Odana gitme vakti.
+291	Text.Cutscene.Dictator.MP.A	24b9683dcd77	Al işte!
+292	Text.Cutscene.Dictator.MP.B	241611da0a57	HAYIR! O BENİM!
+293	Text.Cutscene.Dictator.MP.C	e1e55789db93	AAARRGHHHH!
+294	Text.Cutscene.Dictator.MP.D	a4da75357824	BIRAKIN BENİ!!
+295	Text.Cutscene.Dictator.MP.E	c1b879d12c9b	BENİM helikopterimi çaldılar!
+296	Text.Cutscene.Dictator.MP.F	cf627ff76604	AARRGHHH!
+297	Text.Cutscene.Dictator.MP.G	14b4478b10ec	HAYIR HAYIR HAYIR HAYIR!
+298	Text.Cutscene.Dictator.SP.A	55c3e5daec20	Ha?
+299	Text.Cutscene.Dictator.SP.B	fb59a7be0e3f	Nihayet buralarda ilginç bir şey oluyor...
+300	Text.Cutscene.Dictator.SP.C	8a48e9fff2a8	Eh, 20 dakika da böyle geçti…
+301	Text.Cutscene.Gulag.Generic.A	79af577e6a1c	Bu nehir canavarını yakalamak için doğru yem lazım…
+302	Text.Cutscene.Gulag.Generic.B	b0d8dc98e2c1	Vurdu!
+303	Text.Cutscene.Gulag.Generic.C	355b81276a9e	Bu da ne?!
+304	Text.Cutscene.Gulag.Generic.D	1a64cf5c892e	Vay! Aşağısı amma soğukmuş!
+305	Text.Cutscene.Gulag.Generic.E	6c3d2451723f	Eee...
+306	Text.Cutscene.Gulag.Intro.A	5e08cf14aa25	Çabuk, soğuk rüzgâr esiyor… Bir de ayılar. Bir sürü ayı.
+307	Text.Cutscene.Gulag.Intro.B	e119990f5fa8	Buradaki yemek seni sıcak tutar.
+308	Text.Cutscene.Gulag.Intro.C	667134bc2d25	İn oradan!
+309	Text.Cutscene.Gulag.Intro.D	8d8d3a3b5adc	Revir personeli elinden geleni yapar ama söz vermiyoruz.
+310	Text.Cutscene.Gulag.Intro.E	6fcd2731530b	Buradaki görevliler iş bulmana yardım eder.
+311	Text.Cutscene.Gulag.Intro.F	ae4cdb513fbe	Bu hapishanede.
+312	Text.Cutscene.Gulag.Intro.G	40f8e3ad5d3b	Temiz hava ciğerlerini dolduracak…
+313	Text.Cutscene.Gulag.Intro.H	e0fe2b1adbfd	Burada idman yaparsan ayı gibi güçlenirsin.
+314	Text.Cutscene.Gulag.Intro.I	653ac6ec9cd8	Eğer bir gün ziyaretçilere izin verirsek…
+315	Text.Cutscene.Gulag.Intro.J	7d009bad3d9d	Ve onlar da soğuktan ve ayılardan sağ kurtulursa…
+316	Text.Cutscene.Gulag.Intro.K	00543ce6e2d3	O zaman buraya gelecekler.
+317	Text.Cutscene.Gulag.Intro.L	3ddab9875526	Ve turumuz burada sona eriyor.
+318	Text.Cutscene.Gulag.Intro.M	55b2c30137f2	Gördüğün gibi buraya ne bir şey girer, ne de buradan bir şey çıkar.
+319	Text.Cutscene.Gulag.Intro.N	7bee2d44b4f2	*Koklar, koklar*
+320	Text.Cutscene.Gulag.MP.A	095bd41ae6cb	Araba kullanabiliyorsun, değil mi?
+321	Text.Cutscene.Gulag.MP.B	7e793141b845	Evet evet evet...
+322	Text.Cutscene.Gulag.MP.C	8b57b133d586	Hadi bakalım! Bas gaza!
+323	Text.Cutscene.Gulag.MP.D	a983320b886b	Hoppala!
+324	Text.Cutscene.Gulag.MP.E	20a232682e78	HEY! GERİ GEL BURAYA!
+325	Text.Cutscene.Gulag.SP.A	dce7761054d3	Bunu neden Stroganoff gecesinin ertesi sabahı yaptım ki...
+326	Text.Cutscene.Gulag.SP.B	c36469efd426	Ahır gibi kokuyorum!
+327	Text.Cutscene.Gulag.SP.C	7166d2d67345	Bu da ne...
+328	Text.Cutscene.Gulag.SP.D	89a93cbde102	Aman tanrım!
+329	Text.Cutscene.Gulag.SP.E	cc2f38ad45ef	Bakım ekibini çağırın! Kanalizasyon yine köpekleri korkutuyor!
+330	Text.Cutscene.OWF.Generic.A	8c07adacb4bd	Geri gel buraya, seni!
+331	Text.Cutscene.OWF.Generic.B	db301fb651d7	ASIL SEN geri gel buraya!
+332	Text.Cutscene.OWF.Generic.C	b06cdbbde40e	Buna ne diyorsun bakalım?!
+333	Text.Cutscene.OWF.Generic.D	1dfbd16788a8	Bu nasıl oluyor!
+334	Text.Cutscene.OWF.Generic.E	3abb84e31505	Offf!
+335	Text.Cutscene.OWF.Intro.A	b57f73fb6660	Selam ortak, gözlerinin göreceği en sağlam kaleye hoş geldin.
+336	Text.Cutscene.OWF.Intro.B	cdf86655a30b	Sayımı burada yaparız, sakın gelmeyi unutma!
+337	Text.Cutscene.OWF.Intro.C	c57830386bde	Karnın mı acıktı? Burada canının çektiği kadar kuş eti var
+338	Text.Cutscene.OWF.Intro.D	97f7740c33f2	İşler sarpa sardığında gideceğin yer burası
+339	Text.Cutscene.OWF.Intro.E	d3ddca839e57	İşlerimiz bunlar. Sonunda burada alnının teriyle ekmeğini kazanabilirsin.
+340	Text.Cutscene.OWF.Intro.F	2ac07a6dde7b	Gördüğün gibi son teknoloji spor salonumuz için hiçbir masraftan kaçınılmadı
+341	Text.Cutscene.OWF.Intro.G	000c80866bb6	İlginç bir bilgi. Bu hapishanenin tamamı eski, çürük bir madenin üstüne kurulu. O yüzden adımına dikkat et!
+342	Text.Cutscene.OWF.MP.A	d9fab4ef975b	Ay!
+343	Text.Cutscene.OWF.MP.B	55c3e5daec20	Ha?
+344	Text.Cutscene.OWF.MP.C	afd705773205	Bu plan kokuyor. Kelimenin tam anlamıyla.
+345	Text.Cutscene.OWF.SP.A	ede7a37c4ffe	Vuhuuuu!
+346	Text.Cutscene.OWF.SP.B	a72453b17b4f	Özgürlük!
+347	Text.Cutscene.Perks.Generic.A	e230bc5f62b3	Kaset durumu nasıl?
+348	Text.Cutscene.Perks.Generic.B	6041d439c892	Eyvah! Gardiyanlar!
+349	Text.Cutscene.Perks.Generic.C	b7f232d0fcf8	Ve...
+350	Text.Cutscene.Perks.Generic.D	a661dcbddb2e	MOTOR!
+351	Text.Cutscene.Perks.Generic.E	55c3e5daec20	Ha?
+352	Text.Cutscene.Perks.Generic.F	c6a1f1b0a721	Hadi AMA!
+353	Text.Cutscene.Perks.Generic.G	02b965b1a52a	İşte buradasın!
+354	Text.Cutscene.Perks.Intro.A	176306fe8bd8	Center Perks 2.0'a hoş geldin. Islahın burada başlıyor.
+355	Text.Cutscene.Perks.Intro.B	a162038ce0d2	Sayıma katılmak zorunludur.
+356	Text.Cutscene.Perks.Intro.C	bfb2700b66f0	Sen orada olmazsan hapishanede sıkıyönetim ilan edilir.
+357	Text.Cutscene.Perks.Intro.D	c10d77d3783d	Yemekhanemizde sunulan yemekler harika bir can ve enerji kaynağıdır.
+358	Text.Cutscene.Perks.Intro.E	a8cc4965c460	Kaçış girişimleri kontrol odamıza bildirilir.
+359	Text.Cutscene.Perks.Intro.F	37bf6534750e	Kitaplarımızı okuyarak zekânı artır…
+360	Text.Cutscene.Perks.Intro.G	da3c87f855bf	... spor aletlerini kullanarak da gücünü ve hızını.
+361	Text.Cutscene.Perks.Intro.H	c784495087ae	İş memurlarımızı ziyaret ederek biraz para kazan.
+362	Text.Cutscene.Perks.Intro.I	1b1fa017a9e5	Kalman için bu odalardan birini sana ayıracağız.
+363	Text.Cutscene.Perks.Intro.J	78274151d820	Gördüğün gibi bir süreliğine aramızda bir film ekibi var.
+364	Text.Cutscene.Perks.Intro.K	75174cd0f692	Lütfen çekimlerini bölme.
+365	Text.Cutscene.Perks.MP.A	0596a200aa81	*Öhö*
+366	Text.Cutscene.Perks.MP.B	138f2dc0a5e7	Şşşşt!
+367	Text.Cutscene.Perks.SP.A	22c1e8eb9db2	O tayfanın daha ne kadar görüntüsünü çekmemiz lazım?
+368	Text.Cutscene.Perks.SP.B	0451d8ba45be	Pek de hareketli bir grup sayılmazlar…
+369	Text.Cutscene.Perks.SP.C	2db36670d165	Belgeselde bol şans, serseriler!
+370	Text.Cutscene.Plane.Intro.A	3e2fd6040af0	Bu son uyarındı mahkûm…
+371	Text.Cutscene.Plane.Intro.B	e9490e6f99d5	Seni bir daha hücrenin dışında yakalarsak…
+372	Text.Cutscene.Plane.Intro.C	1fc4bc2fe22a	Bu kadar kibar olmayacağız!
+373	Text.Cutscene.Plane.MP.Raft.A	8bdc5a5f51d4	Düğmeye bas! Buradan gitme vakti!
+374	Text.Cutscene.Plane.MP.Raft.B	09ba16181daa	Bu tamamen güvenli.
+375	Text.Cutscene.Plane.MP.TakeControl.A	f1253022558e	Otopilota nereye gitmesini söylüyoruz?
+376	Text.Cutscene.Plane.MP.TakeControl.B	fe69dd008a44	Sıcak, tropik bir yere!
+377	Text.Cutscene.Plane.MP.TakeControl.C	aca2a322337d	Tamamdır!
+378	Text.Cutscene.Plane.MP.TakeControl.D	cac608ad4e2e	İşte başlıyoruz!
+379	Text.Cutscene.Plane.MP.TakeControl.E	01ad83d03f2f	Burası.... burası tropik değil ki?
+380	Text.Cutscene.Plane.MP.TakeControl.F	de2070079dec	Vuhuuu!
+381	Text.Cutscene.Plane.MP.TakeControl.G	b90c669f1b3e	Plaj nerede?
+382	Text.Cutscene.Plane.SP.Forcelanding.A	a96652ae247b	Hadi ama...
+383	Text.Cutscene.Plane.SP.Forcelanding.B	7146686eedc9	Kır artık!
+384	Text.Cutscene.Plane.SP.Forcelanding.C	ca671a1b4c99	İşte oldu!
+385	Text.Cutscene.Plane.SP.Forcelanding.D	fed5338282d1	UYARI! Derhal güvenli bir iniş alanı bulun.
+386	Text.Cutscene.Plane.SP.Forcelanding.E	841eaf4d4026	Millerimi sonra toplarım!
+387	Text.Cutscene.Plane.SP.Parachute.A	54bdf0882eb5	Tamam. Derin nefes.
+388	Text.Cutscene.Plane.SP.Parachute.B	86ee356d3f11	Şimdi yavaşça çıkalım...
+389	Text.Cutscene.POW.Generic.A	ecb8e86c3c30	Şurada!
+390	Text.Cutscene.POW.Generic.B	6e84bfe387c6	Durun!
+391	Text.Cutscene.POW.Generic.C	c5d51ad44d1b	Bekle! Bu...
+392	Text.Cutscene.POW.Generic.D	18775f28bab1	Hoppala!
+393	Text.Cutscene.POW.Generic.E	ba84268a6cf1	Neredesin?!
+394	Text.Cutscene.POW.Generic.F	f7e96b5eb957	*Kaynn*
+395	Text.Cutscene.POW.Generic.G	55c3e5daec20	Ha?
+396	Text.Cutscene.POW.Generic.H	0853742246df	Hehehe!
+397	Text.Cutscene.POW.Generic.I	dd5da55b3112	Serserinin teki üniformamı çaldı!
+398	Text.Cutscene.POW.Intro.A	e33498239b40	Ah, hoş geldin. Demek HER hapishaneden kaçabileceğini sanan sensin. Eh, göreceğiz bakalım.
+399	Text.Cutscene.POW.Intro.B	42aeaf9b5eb0	Her askeri kampta olduğu gibi sayımlar düzenli ve zorunludur. Sayıma katılmak ZORUNDASIN.
+400	Text.Cutscene.POW.Intro.C	e4eeac3d091e	Yemekler bu salonda verilir; eminim yöresel mutfağa da çabucak alışırsın.
+401	Text.Cutscene.POW.Intro.D	27c01577d72c	Revirimiz son derece verimli çalışır.
+402	Text.Cutscene.POW.Intro.E	a6be4400a3c9	Kendini büsbütün işe yaramaz hissetmeyesin diye sana burada iş vereceğiz.
+403	Text.Cutscene.POW.Intro.F	b8384a5d4ed3	Açık havada idman yapmayı kim sevmez ki?!
+404	Text.Cutscene.POW.Intro.G	447405f4a649	Serbest zamanda ziyaretçi kabul edilir… tabii seni görmek isteyen biri varsa.
+405	Text.Cutscene.POW.Intro.H	e031950b1557	SAKIN yukarı çıkma... orası perili!
+406	Text.Cutscene.POW.Intro.I	347a91fd8907	ARTIK DAYANAMIYORUM!
+407	Text.Cutscene.POW.MP.A	2385a3f6a16b	Kaçış girişimlerinden uzak, şanlı bir gün daha!
+408	Text.Cutscene.POW.MP.B	ba71c89598ee	Müdürü çağırın! Uçakları kaldırın! Köpekleri salın! Bir tank getirin! Ne olursa!
+409	Text.Cutscene.POW.SP.A	496cab375252	İşte bu. Rampaya nişan al.
+410	Text.Cutscene.POW.SP.B	355b81276a9e	Bu da ne?!
+411	Text.Cutscene.POW.SP.C	8c9ae3f7dbfb	AAAAAARRRRRGHHHHH!!!
+412	Text.Cutscene.POW.SP.D	ccdcf5c58de2	Ah, Müdür buna BAYILACAK!
+413	Text.Cutscene.Rig.BlueTug.A	315a1dc9b503	Beni kimse zapt EDEMEZ!
+414	Text.Cutscene.Rig.Intro.A	80a3a2db37d1	Ahoy! Gemiye hoş geldin. Umarım yolculuğun keyifli geçmiştir?
+415	Text.Cutscene.Rig.Intro.B	ed7773d77e57	Sayım için yukarı çık
+416	Text.Cutscene.Rig.Intro.C	a34b7df97b27	İliklerine kadar üşütmek için temiz deniz havası gibisi yoktur...
+417	Text.Cutscene.Rig.Intro.D	574c0112c8f9	Yemeği burada yeriz. Balık her pazartesi, salı...
+418	Text.Cutscene.Rig.Intro.E	3930ccc0accf	Çarşamba, perşembe...
+419	Text.Cutscene.Rig.Intro.F	59fdbc10c802	Cuma...
+420	Text.Cutscene.Rig.Intro.G	9fbe72d2d0cd	Cumartesi ve pazar verilir
+421	Text.Cutscene.Rig.Intro.H	624b9eefa930	Midenin bulandığını hissedersen, ayaklarını yeniden yere basmak için buraya gel
+422	Text.Cutscene.Rig.Intro.I	84b1bca8c7cf	Sağımızda da İş Ofisi var, vakit geçirecek bir şey ararsan diye
+423	Text.Cutscene.Rig.Intro.J	3c7515072394	Biraz stres atmak istersen spor salonu orada
+424	Text.Cutscene.Rig.Intro.K	91f075a49ae2	Ve işte kamaralarınız, ya da sizin deyişinizle, hücreler
+425	Text.Cutscene.Rig.Intro.L	4a56816dd92e	Son olarak, lütfen yerel yunusları rahatsız etmeyin
+426	Text.Cutscene.Rig.Intro.M	89c5392b8759	Bir konuşmaya başladılar mı, bir daha susmuyorlar…
+427	Text.Cutscene.Rig.Intro.N	ce2b0733221f	Tık, tık
+428	Text.Cutscene.Rig.Intro.O	6dbc04c8d2b2	Fiyuv, fiyuv, fiyuv
+429	Text.Cutscene.Rig.MP.A	1ae51a4ac51a	DALIŞ! DALIŞ! DALIŞ!
+430	Text.Cutscene.Rig.MP.B	6abae5829ead	Denizaltıdan hiçbir iz yok efendim...
+431	Text.Cutscene.Rig.RedTug.A	ec9cb7bf351a	Yeni küçük kırmızı teknemi çok seviyorum!
+432	Text.Cutscene.Rig.Snoot.A	17bf01076059	Pekâlâ. Ben anlaşmadaki payıma düşeni yaptım, şimdi sıra sende...
+433	Text.Cutscene.Rig.Snoot.B	5550577db69c	Hayatımın.
+434	Text.Cutscene.Rig.Snoot.C	c7342464987f	En güzel.
+435	Text.Cutscene.Rig.Snoot.D	ce5e76b2ef68	Günü!
+436	Text.Cutscene.Rig.SP.A	609cee51e31b	Bu çuvallar gittikçe ağırlaşıyor...
+437	Text.Cutscene.Rig.SP.B	7f7a6e597a51	OFF!
+438	Text.Cutscene.Rig.SP.C	ebfef32a223d	Umarım gittiğimiz yerde duş vardır...
+439	Text.Cutscene.Space.Generic.A	9fcaf38a25af	Navigasyon düğmesi nerede?
+440	Text.Cutscene.Space.Generic.B	05b4fcd76071	Belki bu?
+441	Text.Cutscene.Space.Generic.C	a983320b886b	Hoppala!
+442	Text.Cutscene.Space.Generic.D	739646309892	Yok, o değilmiş...
+443	Text.Cutscene.Space.Generic.E	3a9419e42edc	Nerede bu?!
+444	Text.Cutscene.Space.Generic.F	4c0b097d8b81	Lütfen mümkün olan ilk yerde yasal bir U dönüşü yapın.
+445	Text.Cutscene.Space.Generic.G	9b7bd7c64110	Bu iş görür!
+446	Text.Cutscene.Space.Intro.A	c1e09d529a2f	Yaklaş, mahkûm.
+447	Text.Cutscene.Space.Intro.B	765540ad34a8	Bu hapishaneye ulaşmak için 70 yıl kriyojenik uykuda kaldın; artık 12 aylık cezana başlayabilirsin.
+448	Text.Cutscene.Space.Intro.C	2d814347f77c	Tüm mahkûmların sayıma katılması zorunludur.
+449	Text.Cutscene.Space.Intro.D	32319cdf537f	Burada çeşitli besinler dağıtılır.
+450	Text.Cutscene.Space.Intro.E	0d43c203546c	Lezzet derecelendirme taraması başlatılıyor.
+451	Text.Cutscene.Space.Intro.F	61ab85ff53f7	Lütfen tüketimi sınırlayın.
+452	Text.Cutscene.Space.Intro.G	e8c1a51f56f7	Sonuç: 0/10.
+453	Text.Cutscene.Space.Intro.H	3336ef4d654b	Ölümlü bedenin hasar görürse Revir'e uğra.
+454	Text.Cutscene.Space.Intro.I	254341863c7a	Bunlar tamirci değildir.
+455	Text.Cutscene.Space.Intro.J	adde92e20a8e	Spor aletleriyle çalışma kapasiteni artır.
+456	Text.Cutscene.Space.Intro.K	3c00ea6bf59e	Burada ufak birkaç değişiklikle…
+457	Text.Cutscene.Space.Intro.L	a686ddd2fe4e	Ah hayır, lütfen, lütfen DUR!
+458	Text.Cutscene.Space.Intro.M	b25e756b2ce4	ÇOK HIZLI!
+459	Text.Cutscene.Space.Intro.N	ae1444cc2447	Bu makineler sana bir iş verecek.
+460	Text.Cutscene.Space.Intro.O	37e95ad1abd0	Mahkûm.
+461	Text.Cutscene.Space.Intro.P	82b4c2d56fb8	Acil bir durumda lütfen mevcut kaçış kapsüllerini kullanın.
+462	Text.Cutscene.Space.Intro.Q	b483c0335b52	Çalışır hale geldiklerinde.
+463	Text.Cutscene.Space.MP.A	ef477a390435	Geldik mi?
+464	Text.Cutscene.Space.MP.B	38178a20b470	Hayır.
+465	Text.Cutscene.Space.MP.C	c3753bba632a	LÜTFEN! SORUP DURMA!
+466	Text.Cutscene.Space.SP.A	085ce9c088bc	Ona basma…
+467	Text.Cutscene.Space.SP.B	b4a137b33985	VAZGEÇ.
+468	Text.Cutscene.Space.SP.C	3f83efa463eb	HATA. YARDIM. YÖNETİCİYİ. ÇAĞIR.
+469	Text.Cutscene.Train.Intro.A	b329316e87c2	Seni hücrenin dışında görürsek zorla hizaya sokarız.
+470	Text.Cutscene.Train.Intro.B	eb1db310d43f	Seni gördüğümüz yerde saldırırız, bunu BİL.
+471	Text.Cutscene.Train.Intro.C	8116e69b1229	İyi yolculuklar.
+472	Text.Cutscene.Train.MP.Caboose.A	107633072084	İşte bu, sınıra doğru koşun!
+473	Text.Cutscene.Train.MP.Caboose.B	efed384df94e	Sınır nerede?
+474	Text.Cutscene.Train.MP.Caboose.C	aa2e51472eab	Eee... bir yön seç ve koş!
+475	Text.Cutscene.Train.MP.TakeControl.A	b699bf45e776	Ah, buna inanamıyorum…
+476	Text.Cutscene.Train.MP.TakeControl.B	705953d7ab95	HAHAHA!
+477	Text.Cutscene.Train.MP.TakeControl.C	2af0ae494df7	Herkes trene!
+478	Text.Cutscene.Train.SP.Gantry.A	0941dd5d5fac	Pekâlâ, ben neredeyim?
+479	Text.Cutscene.Train.SP.Gantry.B	80154c79684f	Eee...?
+480	Text.Cutscene.Train.SP.Gantry.C	c8554e772077	Neyse. Olan olmuş.
+481	Text.Cutscene.Train.SP.Horse.A	b27e6c3b2b4c	Atçığım!
+482	Text.Cutscene.Train.SP.Horse.B	65d09fe61064	Gel buraya....
+483	Text.Cutscene.Train.SP.Horse.C	71ec681f2bd8	Lütfen...
+484	Text.Cutscene.Train.SP.Horse.D	fcdca943b39d	İşte bu!
+485	Text.Cutscene.Train.SP.Horse.E	527a7e52cc71	At nasıl durdurulur?!
+486	Text.Cutscene.Train.SP.Horse.F	d72a3d8627f0	Bilen yok mu?!
+487	Text.Desk.Contents	f3195eccad2e	Masanın İçindekiler
+488	Text.Desk.ContrabandDesk	be307199f77f	Kaçak Eşya Masası
+489	Text.Desk.GuardsDesk	57efa03814ce	Gardiyan Masası
+490	Text.Desk.HiddenCompartment	f95a9b13a3a2	Gizli Bölme
+491	Text.Desk.MaintenanceDesk	290d1c4c14f0	Bakım Masası
+492	Text.Desk.MedicDesk	a4743bd008f0	Sağlıkçı Masası
+493	Text.Desk.UnownedDesk	210e51e01936	Masa
+494	Text.Dialog.LeaderboardWarning	a2fa8ef8b2fa	UYARI!
+495	Text.Dialog.LeaderboardWarning.Body	c4ab2d47d33f	Oyun modunu Çevrim Dışı'ndan Çevrim İçi'ne geçirirsen artık Tek Oyunculu Lider Tablosu'na skor gönderemezsin. Skorların Çok Oyunculu Lider Tablosu'na gönderilir.
+496	Text.Dialog.LobbyFull	a2fa8ef8b2fa	UYARI!
+497	Text.Dialog.LobbyFull.Body	8e46327ec4a4	Oyun oturumu dolu olduğu için katılamıyorsun.
+498	Text.Dialog.Net.JoinRoom.FailedBody	8e46327ec4a4	Oyun oturumu dolu olduğu için katılamıyorsun.
+499	Text.Dialog.Net.JoinRoom.FailedBodyB	06e5061c167e	Oyun kapandı.
+500	Text.Dialog.Net.JoinRoom.FailedBodyC	3b9d813d1363	Oyuna katılınamadı.
+501	Text.Dialog.Net.JoinRoom.GameFull	8e46327ec4a4	Oyun oturumu dolu olduğu için katılamıyorsun.
+502	Text.Dialog.Net.JoinRoom.GameUnavailableBody	5d1652d735ca	Bu oturum artık mevcut değil.
+503	Text.Dialog.NetworkDisconnect.PhotonGame.Body	474e5c49183b	Çevrim içi hizmetlerle bağlantın koptu.
+504	Text.Dialog.NetworkTimeOutDuringLoad	8cd97534f74e	Oturuma katılınamadı. Lütfen bağlantını kontrol edip tekrar dene.
+505	Text.Dialog.NotOurQuestItem	99af40b129c0	Bu benim için değil!
+506	Text.Dialog.Prompt.Cancel	ad8d698573fc	İPTAL
+507	Text.Dialog.Prompt.No	23794d91c53a	HAYIR
+508	Text.Dialog.Prompt.Ok	565339bc4d33	TAMAM
+509	Text.Dialog.Prompt.Retry	e464c6605abc	TEKRAR DENE
+510	Text.Dialog.Prompt.Yes	f91711645937	EVET
+511	Text.Emote.Chip	722389087c7a	Del
+512	Text.Emote.Cut	1f45f02561f4	Kes
+513	Text.Emote.Dig	02f700ef4c22	Kaz
+514	Text.Emote.Fight	1ef142c8213e	Dövüş
+515	Text.Emote.Follow	641d1ef657bd	Takip Et
+516	Text.Emote.Hello	185f8db32271	Selam
+517	Text.Emote.Help	b79cac926e0b	Yardım
+518	Text.Emote.ItemNotEquipped	c6adfc9f68d0	Önce şunu kuşanmam lazım: $ItemToGet…
+519	Text.Emote.NotNow	a0e63d7c7125	Şimdi olmaz
+520	Text.Emote.OK	565339bc4d33	Tamam
+521	Text.Emote.Surrender	a406dbe32ed0	Teslim Ol
+522	Text.Emote.SurrenderSpeech	c1e45c80f7dd	Teslim oluyorum!
+523	Text.Emote.Thanks	bb47b8ff5f62	Sağ Ol
+524	Text.Emote.Wait	26b83994dca8	Bekle
+525	Text.Escape.Crate.Interact	037c968467aa	Kaç
+526	Text.Escape.Helicopter.MultiplayerProximity	1c28a9cb033d	Diğer oyuncular olmadan bir yere gitmem!
+527	Text.Escape.Helicopter.Stage01.Wrong	cb0b39af4d28	Bu helikopteri ele geçirmek için Sahte Silah lazım!
+528	Text.Escape.Helicopter.TooFewPlayers	3d3f9bcf6595	Bunu tek başıma uçuramam, daha fazla oyuncu lazım!
+529	Text.Escape.Trash.Interact	c560122ac470	Çöp
+530	Text.Escape.Trash.Wrong	6accebecacf3	Bir Nefes Alabilen Çöp Torbası daha üretip eklemem lazım…
+531	Text.Favour.Maybe	da318d11754e	Belki
+532	Text.Favour.No	a2d285b35287	Reddet
+533	Text.Favour.Reward	55ac8cbae095	Ödül
+534	Text.Favour.Yes	89713b9c9c1b	Kabul Et
+535	Text.FE.Verus.PlaylistAll	77cb36e2b311	Bu oynatma listesiyle tüm hapishaneleri ve türleri rastgele sırayla oynayabilirsin.
+536	Text.FE.Verus.PlaylistAllTag	e6fdc0b6709c	Tüm Hapishaneler
+537	Text.FE.Verus.PlaylistClassic	c1ac1a483831	Bu oynatma listesiyle tüm klasik hapishaneleri rastgele sırayla oynayabilirsin.
+538	Text.FE.Verus.PlaylistClassicTag	be48c91e33e0	Tüm Klasik Hapishaneler
+539	Text.FE.Verus.PlaylistTransport	e0321bc9e6b8	Bu oynatma listesiyle tüm nakil hapishanelerini rastgele sırayla oynayabilirsin.
+540	Text.FE.Verus.PlaylistTransportTag	4ca37c9d5419	Tüm Nakil Hapishaneleri
+541	Text.Feed.NewCustomisation	f334b4be09be	Yeni Kişiselleştirme Eşyası Açıldı.
+542	Text.Fishing.NeedBaitedFishingRod	1c40048b4405	Şimdi Yemli Olta lazım!
+543	Text.Fishing.NeedFishingRod	a72f5a76b199	Önce bir Olta üretmem lazım…
+544	Text.Format.TimeServed	4e8bb8c34000	$days Gün
+545	Text.Game.Roles.Guard	84087bfad7af	Gardiyan
+546	Text.Game.Roles.NoJob	c6eab75d10cb	İşsiz
+547	Text.General.N/A	1601ecf53703	Puan Verilmedi
+548	Text.Gifting.CurrentOpinion	5faabadb26ed	Şu Anki Sempati
+549	Text.Gifting.GiveButton	c6402106c821	Ver
+550	Text.Gifting.Item	652bcc3a4784	Eşya
+551	Text.Gifting.Title	55f25f65d64a	Eşya/Para Ver
+552	Text.Gym.Distance	b7bdf7a2d6e7	Mesafe
+553	Text.Gym.Peeled	8dcb57b1a8f9	Soyulan
+554	Text.Gym.Repetitions	591d1d40831e	Tekrar
+555	Text.Header.Escapes	3f00c07e2b10	Kaçışlar
+556	Text.HowToplay.Section1	fb8e7a1a3cb7	Eşyalar
+557	Text.HowToplay.Section10	3981a2b9c1ef	İletişim
+558	Text.HowToplay.Section2	000b821603b6	Üretim
+559	Text.HowToplay.Section3	49fcf2c78b50	Dövüş
+560	Text.HowToplay.Section4	1aa35834e38b	Durum/Özellikler
+561	Text.HowToplay.Section5	6de1e0ba18ff	Yağma
+562	Text.HowToplay.Section6	aa7d102a4785	Hapishane Kuralları
+563	Text.HowToplay.Section7	6b973baf32d0	Güvenlik Seviyesi
+564	Text.HowToplay.Section8	215db04bdade	Özellikleri Artırma
+565	Text.HowToplay.Section9	6fac39e2845b	Karakterler
+566	Text.HUD.CharacterInfo	84a335fefe83	Karakter Bilgisi
+567	Text.HUD.JobQuota	9966026f1b28	İş Kotası
+568	Text.HUD.SolitaryTimer	9e65f5595e54	Kalan Süre
+569	Text.Inmates.DetachedFromEquipment.Doggie	134385795b54	Ayrıldı
+570	Text.Interact.Action	04adda4ac0c7	Etkileşim
+571	Text.Interact.BedSheet	d6698c38c2e1	Çarşafı İndir
+572	Text.Interact.BedSheetOnBars	a57e79dc4988	Çarşafı Kaldır
+573	Text.Interact.Crawl	ec5ba0abb717	Gir
+574	Text.Interact.DeskName	4d16cb1cc086	Masa: $CharacterName
+575	Text.Interact.DeskOpening	f4b13e93df07	Açılıyor
+576	Text.Interact.Escape	037c968467aa	Kaç
+577	Text.Interact.Fish	d970ef23ad48	Balık Tut
+578	Text.Interact.Generator	fcb44e627bc0	Kapat
+579	Text.Interact.HealSleep	05863ec2c378	Dinlen
+580	Text.Interact.HoldOpen	face051e4c6f	Açık Tut
+581	Text.Interact.JobItems	9624fef09ab4	İş Malzemeleri
+582	Text.Interact.MealTray	d3867d09b7f6	Tepsi Al
+583	Text.Interact.PlayATune	4ce026b71b17	Enstrüman Çal
+584	Text.Interact.PushMe	5f59585c0a38	Düğmeye Bas
+585	Text.Interact.RemovedBedSheet	c3812fc4acb8	Kaldır
+586	Text.Interact.Shower	01db9e7c1967	Duş Al
+587	Text.Interact.SitDown	85b7653fd560	Otur
+588	Text.Interact.Sleep	05863ec2c378	Dinlen
+589	Text.Interact.SwagBagName	934e9d689e73	Ganimet Çantası: $CharacterName
+590	Text.Interact.Toilet	2f44791db23d	Eşyaları Klozete At
+591	Text.Interact.Toilet.Plunger	b21680c30535	Klozeti Onar
+592	Text.Interact.WorkOutFitness	85556f317726	İdman: Kondisyon
+593	Text.Interact.WorkOutIntellect	3ceec1860c32	İdman: Zekâ
+594	Text.Interact.WorkOutStrength	fffb5ddb3041	İdman: Güç
+595	Text.Interaction.Mould	86c2697dd14f	[IN=SecondaryInteraction] Kalıp Al
+596	Text.Item.RiotGuardOutfit	e1bd08bad11a	Çevik Kuvvet Kıyafeti
+597	Text.Item.TubeOfArtPaintsB	80a396c42097	Resim Boyası Tüpü
+598	Text.JobBoard.ApplyForJob	b76d29014559	İşe Başvur
+599	Text.JobBoard.CanAccessJob	800aff592cdb	İş Müsait
+600	Text.JobBoard.JobAccepted	d7d16fcc89a8	Başvurun kabul edildi, artık bu işte çalışıyorsun.
+601	Text.JobBoard.JobFilled	63d59b87eeb9	Bu işte çalışan: $JobEmployee
+602	Text.JobBoard.QuitCurrentJobForNew	84ead0d0e102	İş Değiştir
+603	Text.JobBoard.QuitJob	c105eee6280a	İşten Ayrıl
+604	Text.JobBoard.RequirementNotMet	e8d02285717b	Şartlar Karşılanmıyor
+605	Text.JobBoard.Title	4d2e9bf0ab11	İŞ PANOSU
+606	Text.Journal.Info	170322a32f3c	Bilgi
+607	Text.Journal.Name	dcd1d5223f73	İsim
+608	Text.Journal.NoFavours	a4280f60497f	Şu an etkin bir iyiliğin yok.
+609	Text.Journal.Reward	55ac8cbae095	Ödül
+610	Text.Journal.Title	cd2aa9bb345c	İyilikler
+611	Text.LE.Blocked.Cell	6a4049b16bfe	Hücrelerden biri her yere ulaşamıyor.
+612	Text.LE.Blocked.Cells	0af7a460122a	Bazı hücreler her yere ulaşamıyor.
+613	Text.LE.Blocked.Medics	28e73b1b58d6	Sağlıkçılar ihtiyaç duyulacak her yere ulaşamıyor.
+614	Text.LE.Limit.Cell.Error	f6fdca07913a	Hapishanende daha fazla Mahkûm Hücresi olmalı.
+615	Text.LE.Limit.Cell.Title	9a0e68d97212	Mahkûm Hücreleri
+616	Text.LE.NoGym	6cbf98ea1a83	Programında Spor Saati var ama spor yapılacak bir yer yok.
+617	Text.LE.NoMealArea	8afc021e70d6	Programında Yemek Saati var ama yemek yenecek bir yer yok.
+618	Text.LE.Rout.AtLeast	18e870191e09	Programda en az bir $routine dilimi olmalı.
+619	Text.LE.Rout.H.Exercise	6d5981ddf315	Spor Saati
+620	Text.LE.Rout.H.FreeTime	dbb632699ae8	Serbest Zaman
+621	Text.LE.Rout.H.JobTime	9747e09cd0cc	Mesai
+622	Text.LE.Rout.H.MealTime	672a353197cf	Yemek Saati
+623	Text.LE.Rout.H.RollCall	ef331e3b9e7c	Sayım
+624	Text.LE.Rout.H.Shower	babf7e8f2250	Duş Saati
+625	Text.LE.Rout.I.Exercise	6d5981ddf315	Spor Saati
+626	Text.LE.Rout.I.JobTime	9747e09cd0cc	Mesai
+627	Text.LE.Rout.I.MealTime	672a353197cf	Yemek Saati
+628	Text.LE.Rout.I.RollCall	ef331e3b9e7c	Sayım
+629	Text.Leaderboards.ToolTip.Multiplayer	5f459b0ff432	ORTAK LİDER TABLOSU'na yalnızca oyunu başlatan ev sahibi oyuncuysan ve bir ya da daha fazla oyuncunun yardımıyla kaçarsan süre gönderebilirsin.\n\nLider Tablosu'nda yalnızca ev sahibi oyuncunun adı gösterilir.\n\nNot: Tüm süreler oyun içi zamanla gösterilir; gün, saat, dakika ve saniye olarak.
+630	Text.Leaderboards.ToolTip.SinglePlayer	1ecdb0a02736	TEK OYUNCULU LİDER TABLOSU'na yalnızca oyunun başından kaçışına kadar oyundaki TEK oyuncu olarak kalırsan süre gönderebilirsin. Yalnızca en iyi süren gönderilir.\n\nNot: Tüm süreler oyun içi zamanla gösterilir; gün, saat, dakika ve saniye olarak.
+631	Text.Leaderboards.ToolTip.Versus	9647ace65ab0	REKABET, ana oyundan ayrı, yalnızca çok oyunculu bir moddur. Bazı kurallar değişir…\n\n- BU BİR YARIŞ - ilk kaçan oyuncu kazanır!\n- Oyun yalnızca 1 gün sürer\n- Günlük program yok\n- Görev yok\n- Keskin nişancı yok\n- Dışarıda serbestçe kesip, delip, kazabilirsin\n- Satıcılar eşyaları bedavaya verir\n- Hücre kapıları gece kilitlenmez
+632	Text.Legend.Accept	22655acc6c55	KABUL ET
+633	Text.Legend.Back	639807a2e018	GERİ
+634	Text.Legend.Page	0a30a815d67d	Sayfa
+635	Text.Legend.Pages	6bc259199825	ÖNCEKİ / SONRAKİ SAYFA
+636	Text.Legend.Tabs	fb7c083f419d	SOL / SAĞ SEKME
+637	Text.Looting.Pockets	09fbcea7adb3	Ceplere Bak
+638	Text.Map.CarPark	20497d53a43a	Otopark
+639	Text.Map.CharacterHome	0589f14a2523	Hücre: $NAME
+640	Text.Map.ContrabandRoom	51214e48e03e	Kaçak Eşya Odası
+641	Text.Map.ControlRoom	27e5a18544c0	Kontrol Odası
+642	Text.Map.FoodHall	e0bb4b40ac90	Yemekhane
+643	Text.Map.GuardRoom	c05bd02706d5	Gardiyan Odası
+644	Text.Map.GuardTower	a1d35be579fa	Gözetleme Kulesi
+645	Text.Map.Gym	fbeb6d88367e	Spor Salonu
+646	Text.Map.Infirmary	d0bedcbfd5a0	Revir
+647	Text.Map.InmateCell	75fa386342e8	Hücre
+648	Text.Map.JobOffice	d71db9e870a8	İş Ofisi
+649	Text.Map.JobRoom	a1ef9012d302	İş Odası
+650	Text.Map.Kennels	abff9cc76375	Köpek Kulübeleri
+651	Text.Map.Key.Dogs	246b0deffb9d	Köpekler
+652	Text.Map.Key.Doors	7989480e41e3	Kapılar
+653	Text.Map.Key.DoubleDoors	e6d44edf42f6	Çift Kapılar
+654	Text.Map.Key.FavourObjective	b6ee93776835	İyilik Hedefi
+655	Text.Map.Key.Favours	cd2aa9bb345c	İyilikler
+656	Text.Map.Key.Generator	1ade60abe93f	Jeneratör
+657	Text.Map.Key.Guards	948e5af90585	Gardiyanlar
+658	Text.Map.Key.Home	3a78695388b3	Hücren
+659	Text.Map.Key.Inmates	850216f4c138	Mahkûmlar
+660	Text.Map.Key.Maintenance	17ccfa5b681e	Bakım
+661	Text.Map.Key.Medics	844feb9db70e	Sağlıkçılar
+662	Text.Map.Key.Players	84e12ac655dd	Oyuncular
+663	Text.Map.Key.Shops	ae71ba566c67	Dükkânlar
+664	Text.Map.Key.SlidingDoors	0d1ab5026524	Sürgülü Kapılar
+665	Text.Map.Key.Vents	ca854cecffbc	Havalandırmalar
+666	Text.Map.KeyTitle	5ca24005b740	GÖSTERGE
+667	Text.Map.Library	dc20b3d5d2cd	Kütüphane
+668	Text.Map.Maintenance	17ccfa5b681e	Bakım
+669	Text.Map.RollCall	ef331e3b9e7c	Sayım
+670	Text.Map.Showers	b77eaa0a3fb6	Duşlar
+671	Text.Map.Social	f1b7505afa5c	Sosyal Alan
+672	Text.Map.Solitary	53c1ce243661	Tecrit
+673	Text.Map.Tag.Player01	db3f94fede66	İşaretli Yer
+674	Text.Map.Tag.Player02	db3f94fede66	İşaretli Yer
+675	Text.Map.Tag.Player03	db3f94fede66	İşaretli Yer
+676	Text.Map.Tag.Player04	db3f94fede66	İşaretli Yer
+677	Text.Map.VisitorsRoom	86ca1d31e2c4	Ziyaretçi Odası
+678	text.Map.WardenOffice	9811211fdda0	Müdürün Odası
+679	Text.Map.WasteCollection	1e220d8995d7	Çöp Toplama
+680	Text.MapFilter.All	a52ace420f21	Tümü
+681	Text.MapFilter.Characters	6fac39e2845b	Karakterler
+682	Text.MapFilter.Favours	cd2aa9bb345c	İyilikler
+683	Text.MapFilter.Objectives	eba929538994	Hedefler
+684	Text.MapFilter.Shops	ae71ba566c67	Dükkânlar
+685	Text.MapFilter.Tags	1331275bc537	İşaretler
+686	Text.MapFloorname.Floor_Prison0	cdf74d50ee83	Kat 0
+687	Text.MapFloorname.Floor_Prison1	5ae8deef6e00	Kat 1
+688	Text.MapFloorname.Floor_Prison-1	9e4fba019658	Yeraltı
+689	Text.MapFloorname.Floor_Prison10	685f14a052c1	Kat 10
+690	Text.MapFloorname.Floor_Prison2	0d299fa3a73c	Kat 2
+691	Text.MapFloorname.Floor_Prison3	c4e60e2b996d	Kat 3
+692	Text.MapFloorname.Floor_Prison4	7b5e13139f08	Kat 4
+693	Text.MapFloorname.Floor_Prison5	8f229405e002	Kat 5
+694	Text.MapFloorname.Floor_Prison6	b511ca29289f	Kat 6
+695	Text.MapFloorname.Floor_Prison7	f743a9117c8f	Kat 7
+696	Text.MapFloorname.Floor_Prison8	423f24257c78	Kat 8
+697	Text.MapFloorname.Floor_Prison9	d0c1118929a0	Kat 9
+698	Text.MapFloorname.Floor_Roof1	199d112efea0	Çatı 1
+699	Text.MapFloorname.Floor_Roof2	b849b6865cb1	Çatı 2
+700	Text.MapFloorname.Floor_Roof3	18b732f4a410	Çatı 3
+701	Text.MapFloorname.Floor_Roof4	6d6871031737	Çatı 4
+702	Text.MapFloorname.Floor_Roof5	b56274a28f8b	Çatı 5
+703	Text.MapFloorname.Floor_UnderGround0	9e4fba019658	Yeraltı
+704	Text.MapFloorname.Floor_UnderGround-1	9e4fba019658	Yeraltı
+705	Text.MapFloorname.Floor_Vent1	afe617dbdb4e	Havalandırma 1
+706	Text.MapFloorname.Floor_Vent10	7a7be90ad9fd	Havalandırma 10
+707	Text.MapFloorname.Floor_Vent2	694a73d1a11e	Havalandırma 2
+708	Text.MapFloorname.Floor_Vent3	582e9370671e	Havalandırma 3
+709	Text.MapFloorname.Floor_Vent4	695997549971	Havalandırma 4
+710	Text.MapFloorname.Floor_Vent5	1b413e3088d2	Havalandırma 5
+711	Text.MapFloorname.Floor_Vent6	197a1dbaa668	Havalandırma 6
+712	Text.MapFloorname.Floor_Vent7	8364cc1a715c	Havalandırma 7
+713	Text.MapFloorname.Floor_Vent8	8bec1ad54309	Havalandırma 8
+714	Text.MapFloorname.Floor_Vent9	376d7b29b65a	Havalandırma 9
+715	Text.Menu.Apply	2cbf6555f21e	UYGULA
+716	Text.Menu.BrowseGames	842bdacf4cc9	OYUNLARA GÖZ AT
+717	Text.Menu.BuyRecipe	6279963ad3b3	Üretim Tarifi Satın Al:
+718	Text.Menu.Campaign	48656023c1ca	OYNA
+719	Text.Menu.Cancel	ad8d698573fc	İPTAL
+720	Text.Menu.Collectables	850438fc07f2	KOLEKSİYON
+721	Text.Menu.Confirm	8adb7edfc88f	ONAYLA
+722	Text.Menu.Continue	628db0c75988	DEVAM ET
+723	Text.Menu.CoopGoal	6ab3af89ad82	Hapishaneden tek başına ya da diğer oyuncularla kaç!
+724	Text.Menu.CraftingTitle	d5d6798b98af	ÜRETİM
+725	Text.Menu.Credits	4325a27b45a8	YAPIMCILAR
+726	Text.Menu.CriminalRecord	cd2a13ee10ac	SABIKA KAYDI
+727	Text.Menu.CriminalRecord.Completion	557fe004f344	Tamamlanma
+728	Text.Menu.CriminalRecord.Escapes	3f00c07e2b10	Kaçışlar
+729	Text.Menu.CriminalRecord.Header	4034c4d8e042	Sabıka Kaydı
+730	Text.Menu.CriminalRecord.TimeServed	e766782d289b	Yatılan Süre
+731	Text.Menu.CriminalRecord.Title	2b7edcb26f63	Adalet Bakanlığı
+732	Text.Menu.CriminalRecord.Unlocks	7a97b66e0b4e	Açılanlar
+733	Text.Menu.CriminalRecordTitle.Title	7e8cd2056da7	Unvan
+734	Text.Menu.Customisation	08411f5c0209	KARAKTERLERİM
+735	Text.Menu.Customisation.CancelDialog.Message	08a31ece2e6b	Kaydedilmemiş değişikliklerin var. Bu ekrandan çıkmak istediğine emin misin? Tüm değişiklikler kaybolacak.
+736	Text.Menu.Customisation.CancelDialog.Title	a2fa8ef8b2fa	UYARI!
+737	Text.Menu.Customise	80f979d08b0e	MAHKÛMLARI VE GARDİYANLARI ÖZELLEŞTİR
+738	Text.Menu.CutlreyDrawerTitle	766ffcab8f44	ÇATAL BIÇAK
+739	Text.Menu.Day	c45bc4a7dc2c	GÜN
+740	Text.Menu.Defaults	92d31979c987	VARSAYILANLAR
+741	Text.Menu.DeskTitle	808a7ae0cd1e	MASA
+742	Text.Menu.FaceType	60692b13bfed	YÜZ TİPİ
+743	Text.Menu.FavourTitle	910435738b73	İYİLİK
+744	Text.Menu.Filters	29ded9643ef6	FİLTRELER
+745	Text.Menu.FindGames	a6b244e5b292	OYUN BUL
+746	Text.Menu.Full	008dacb6d1e8	Dolu
+747	Text.Menu.GameTitle	a303f7336a02	THE ESCAPISTS 2
+748	Text.Menu.Gender	0a6d1918b031	CİNSİYET
+749	Text.Menu.GiftingTitle	f4577198e715	HEDİYE
+750	Text.Menu.Hat	aab88c203e80	ŞAPKA
+751	Text.Menu.HelpAndOptions	ebf6caf139c0	YARDIM VE AYARLAR
+752	Text.Menu.Info	cda14d0b2d95	BİLGİ
+753	Text.Menu.InmateAccessory	331bfb4ee980	ALT YÜZ
+754	Text.Menu.InmateFace	608677da6336	ÜST YÜZ
+755	Text.Menu.InmateHair	3ba4bceecdd0	SAÇ
+756	Text.Menu.InmateHead	b5180223165a	KAFA
+757	Text.Menu.InmateInfo	cda14d0b2d95	BİLGİ
+758	Text.Menu.InmateInfoTitle	52639258e471	PROFİL
+759	Text.Menu.InmateSelection	795e07819378	KARAKTERİNİ SEÇ
+760	Text.Menu.Join	a9e153ee4bba	KATIL
+761	Text.Menu.JournalTitle	e4bc3b1d551f	GÜNLÜK
+762	Text.Menu.Leaderboards	7cf35fdce3eb	LİDER TABLOLARI
+763	Text.Menu.LeaderboardTime	5888675d99b9	SÜRE
+764	Text.Menu.LevelName	2a2335289762	Bölüm Adı
+765	Text.Menu.Load	d438686e54df	YÜKLE
+766	Text.Menu.LoadSaveDialog	4fdc8a4cc7e1	KAYIT YUVALARI
+767	Text.Menu.Local	646c19373ac9	YEREL
+768	Text.Menu.LocalVersus	aa0b5484aa4e	YEREL REKABET
+769	Text.Menu.LootingTitle	998f5cd6b272	YAĞMA
+770	Text.Menu.LowerFace	331bfb4ee980	ALT YÜZ
+771	Text.Menu.Matchmaking.SearchingForBody	b4639f6ee185	Oyun aranıyor: $PLAYLIST_NAME…
+772	Text.Menu.Mode	5e23ec6a300d	Mod
+773	Text.Menu.Name	eaa589322731	İSİM
+774	Text.Menu.NewGame	f5615c7fe53e	YENİ OYUN
+775	Text.Menu.NoEntries	ea543ae59d7c	Bu Lider Tablosu'nda hiç kayıt yok
+776	Text.Menu.OkToExit	52f1e9abcb0f	Çıkmak istediğine emin misin?
+777	Text.Menu.OnlineLobbyPrivate	f2d7d7e788b8	ÖZEL REKABET
+778	Text.Menu.OnlineLobbyPublic	e79a5d7f218d	HERKESE AÇIK REKABET
+779	Text.Menu.OnlinePrisoners	3e65dca30f0d	Çevrim İçi Mahkûmlar
+780	Text.Menu.Open	ed077f3d8125	Açık
+781	Text.Menu.Options	d0b1a869600d	AYARLAR
+782	Text.Menu.Options.Controls	e910f44e38d3	KONTROLLER
+783	Text.Menu.Options.HowToPlay	9733b1fc5f97	NASIL OYNANIR
+784	Text.Menu.Options.VideoAudio	d0b1a869600d	AYARLAR
+785	Text.Menu.PageTitle	c62ae84fb200	SAYFA 
+786	Text.Menu.PanelTitle	a3bd42ab64a5	Panel Başlığı
+787	Text.Menu.Perk	26046b7010fd	AYRICALIK
+788	Text.Menu.Platform	c78ffe195710	Platform
+789	Text.Menu.Player1	f994e779e71b	1. OYUNCU
+790	Text.Menu.Player2	6f04ec9a3e70	2. OYUNCU
+791	Text.Menu.Player3	d17b0af80e80	3. OYUNCU
+792	Text.Menu.Player4	6f255531daa3	4. OYUNCU
+793	Text.Menu.PlayerCount	bd26ac071e44	Oyuncu Sayısı
+794	Text.Menu.Players	a1e4b72d1fe8	OYUNCULAR
+795	Text.Menu.PlayMode	d1c2cf26ebbc	OYUN MODU
+796	Text.Menu.Prison	b46e2e86f895	HAPİSHANE
+797	Text.Menu.PrisonName	b46e2e86f895	HAPİSHANE
+798	Text.Menu.PrisonSelect	3a7e3c734c48	HAPİSHANE SEÇ
+799	Text.Menu.PrisonSetup	06888de4f54a	HAPİSHANE AYARLARI
+800	Text.Menu.Private	7109ec0807d8	ÖZEL
+801	Text.Menu.PrivateVersus	f2d7d7e788b8	ÖZEL REKABET
+802	Text.Menu.ProfileTitle	52639258e471	PROFİL
+803	Text.Menu.Progress	cd2a13ee10ac	SABIKA KAYDI
+804	Text.Menu.Public	d9262e7fb868	HERKESE AÇIK
+805	Text.Menu.PublicVersus	e79a5d7f218d	HERKESE AÇIK REKABET
+806	Text.Menu.Quit	a872f6738494	ÇIKIŞ
+807	Text.Menu.Randomise	b58d2049ef04	RASTGELE
+808	Text.Menu.Rank	3d5bba79375b	SIRA
+809	Text.Menu.RegionInfo	3f2b7e48e977	Yalnızca bulunduğun bölgedeki oyuncularla eşleşirsin. Herhangi bir bölgedeki arkadaşlarınla oynamak için davet gönderebilirsin.
+810	Text.Menu.Resume	0747c96a23db	DEVAM ET
+811	Text.Menu.RoomName	770af2048466	Oda Adı
+812	Text.Menu.SaveChangesBody	9ae1b5e9f88c	Kaydedilmemiş değişikliklerin var. Şimdi kaydetmek ister misin?
+813	Text.Menu.SaveChangesTitle	0827d49e6b3f	DEĞİŞİKLİKLERİ KAYDET
+814	Text.Menu.Score	a60ffbb10dc4	SKOR
+815	Text.Menu.Searching	0bdd45e32076	ARANIYOR…
+816	Text.Menu.Settings	ebf6caf139c0	YARDIM VE AYARLAR
+817	Text.Menu.Shop.WillSell	9ac1edbe6231	$vendor seni sevdiği için sana mal satar.
+818	Text.Menu.Shop.WontSell	cd25eb5e2230	$vendor seni sevmediği için sana mal satmaz.
+819	Text.Menu.ShopTitle	1ed8f0748b41	DÜKKÂN
+820	Text.Menu.SkinColour	741b4dd708f8	TEN RENGİ
+821	Text.Menu.SoloGoal	abe0133f38b0	Yalnızca tek oyunculu bir eğitim hapishanesi.
+822	Text.Menu.Start	39f17ec6ebcf	BAŞLA
+823	Text.Menu.StartGame	edc89c635497	OYUNU BAŞLAT
+824	Text.Menu.SwagBagTitle	019afd7ee8ff	GANİMET ÇANTASI
+825	Text.Menu.TierLevel	5a5eb234a275	Kademe
+826	Text.Menu.ToiletTitle	5cff037d5d05	KLOZET
+827	Text.Menu.User	92b7b421992e	KULLANICI
+828	Text.Menu.Versus	c1c661cdf969	REKABET OYNA
+829	Text.Menu.Versus.InvitePlayer	1ab283312bdb	Oyuncu Davet Et
+830	Text.Menu.Versus.Public.WaitingForPlayerSlot	25d0beeb226e	Oyuncu aranıyor…
+831	Text.Menu.VersusGoal	87ac93c94886	İlk kaçan oyuncu oyunu kazanır!
+832	Text.Menu.VersusGoalNew	fb267691ee82	Süre dolmadan ilk kaçan oyuncu kazanır!
+833	Text.Menu.Visible	8411f5abb4c7	Görünür
+834	Text.Message.EmoteSpam	e16a5d733675	Lütfen bekle, kısa sürede çok fazla ifade mesajı gönderdin!
+835	Text.Milestone.Area17.Escape1	0ad448dd71f4	Sınır Dışı
+836	Text.Milestone.Area17.Escape2	e0cc45cc7f1c	Ben de İnsanım
+837	Text.Milestone.Area17.Escape3	5ec570ec3ff0	Uzaylı Teknolojisi…
+838	Text.Milestone.Area17.Name	5e70e2b70039	Area 17
+839	Text.Milestone.Boat.Escape1	4f61629d098c	Dalgıç Dalavere
+840	Text.Milestone.Boat.Escape2	8bc5cb315504	Dalga Geçtik!
+841	Text.Milestone.Boat.Escape3	3a8d37f052d1	İllüzyon Ustaları
+842	Text.Milestone.Boat.Escape4	296a44502d0a	Dümen Artık Bizde
+843	Text.Milestone.Boat.Name	912c3fdc21a1	H.M.S Orca
+844	Text.Milestone.CenterPerks.Escape1	0ad448dd71f4	Sınır Dışı
+845	Text.Milestone.CenterPerks.Escape2	d3bdff959e9a	Ekiple Tanışın
+846	Text.Milestone.CenterPerks.Escape3	70c2fe1e00aa	Kargoya Verildi
+847	Text.Milestone.CenterPerks.Name	65af4337f745	Center Perks 2.0
+848	Text.Milestone.Gulag.Escape1	0ad448dd71f4	Sınır Dışı
+849	Text.Milestone.Gulag.Escape2	7f55123cb0cf	Esaretin Bedeli
+850	Text.Milestone.Gulag.Escape3	4adfbd6ad7b1	Cip Safarisi
+851	Text.Milestone.Gulag.Name	3b2141607d97	Fort Tundra
+852	Text.Milestone.OilRig.Escape1	0ad448dd71f4	Sınır Dışı
+853	Text.Milestone.OilRig.Escape2	d531c4a14912	Çöp Muhabbeti
+854	Text.Milestone.OilRig.Escape3	a4fbf8c88cea	Art Niyet
+855	Text.Milestone.OilRig.Escape4	42092324c948	Yunuslarla Yüzmek
+856	Text.Milestone.OilRig.Name	124e399e8b72	H.M.P Offshore
+857	Text.Milestone.Plane.Escape1	146365c6717b	Özgürlüğe Pasaport
+858	Text.Milestone.Plane.Escape2	e6ca0ddf3ac7	Uçuk Plan
+859	Text.Milestone.Plane.Escape3	608e0c7e9eed	Kontrol Bizde
+860	Text.Milestone.Plane.Escape4	82a62e176e15	Su Gibi
+861	Text.Milestone.Plane.Name	d64921de48e2	Air Force Con
+862	Text.Milestone.POW.Escape1	0ad448dd71f4	Sınır Dışı
+863	Text.Milestone.POW.Escape2	e2ffae872728	Büyük Firar
+864	Text.Milestone.POW.Escape3	e9930e5d0712	Zafere Süzül
+865	Text.Milestone.POW.Name	dc98f3350f02	K.A.P.O.W Camp
+866	Text.Milestone.Reward	55ac8cbae095	Ödül
+867	Text.Milestone.Space.Escape1	0ad448dd71f4	Sınır Dışı
+868	Text.Milestone.Space.Escape2	8b43dea9ca2e	Uzaydan Firar
+869	Text.Milestone.Space.Escape3	2cf35665c34b	Aynı Kapsülün Yolcuları
+870	Text.Milestone.Space.Name	99e2cf5749fe	U.S.S Anomaly
+871	Text.Milestone.Train.Escape1	120b2d190014	Midilli Numarası
+872	Text.Milestone.Train.Escape2	bd58f8125a9e	Kancayı Taktım
+873	Text.Milestone.Train.Escape3	461e4e1269f8	Makinist Benim!
+874	Text.Milestone.Train.Escape4	297b146a4df9	Vagon Koptu!
+875	Text.Milestone.Train.Name	74241ef05012	Cougar Creek Railroad
+876	Text.Milestone.WildWest.Escape1	0ad448dd71f4	Sınır Dışı
+877	Text.Milestone.WildWest.Escape2	0b4b340e1c73	Telden Kaydık
+878	Text.Milestone.WildWest.Escape3	b77d72408f08	Çöpü Dışarı Çıkar
+879	Text.Milestone.WildWest.Name	c2740c6ad60d	Rattlesnake Springs
+880	Text.Multiplayer.AccessPointBubble	861f4d752ee4	Bunu açık tutacak bir oyuncu daha lazım!
+881	Text.Name.Nobody	3fad99b521aa	Hiç kimse
+882	Text.Name.Officer	d3a89a30ad8c	Gardiyan $guardName
+883	Text.NamePrefix.Agent	b8e4051ba58b	Ajan $name
+884	Text.NamePrefix.Captain	cecd864e6151	Kaptan $name
+885	Text.NamePrefix.Chef	9df1c938bb59	Aşçı $name
+886	Text.NamePrefix.Guard	502e4a560088	Gardiyan $name
+887	Text.NamePrefix.Medic	30ea0b8edfcb	Sağlıkçı $name
+888	Text.NamePrefix.Warden	fe0f78416973	Müdür $name
+889	Text.No	23794d91c53a	HAYIR
+890	Text.Objective.Freeman.EighthObjective	a9492086d3b8	Üret: $ItemToCraft
+891	Text.Objective.Freeman.FifthObjective	463e173e2053	Bayılt: $CombatTarget
+892	Text.Objective.Freeman.FirstObjective	6bb6d419bd2c	Bana getir: $ItemToGet
+893	Text.Objective.Freeman.ForthObjective	170e3ccba2f8	Korunmam için bana getir: $ItemToCraft
+894	Text.Objective.Freeman.SecondObjective	6bb6d419bd2c	Bana getir: $ItemToGet
+895	Text.Objective.Freeman.SeventhObjective	48afc0a303a0	Bayılt: $CombatTarget
+896	Text.Objective.Freeman.SixthObjective	e4aa1faf224e	$ItemToGet eşyasını al (konum: $ItemSpawnLocation)
+897	Text.Objective.Freeman.ThirdObjective	4c10421c87d5	Ortadan kaldır: $ItemToDestroy
+898	Text.Objective.Snooty	d9c1a62da814	Snooty'nin Çağrısı
+899	Text.Objective.Snooty.BookObjective	e899f4e5b039	Snooty'yi anlamanın bir yolunu bul!
+900	Text.Objective.Snooty.CakeObjective	ebdb64b35406	Yap: $ItemToCraft
+901	Text.OnlineMode.Offline	5c15059e9810	Oyun artık Yerel
+902	Text.OnlineMode.Private	2b3fd5138949	Oyun artık Özel
+903	Text.OnlineMode.Public	1ee02603944d	Oyun artık Herkese Açık
+904	Text.OnlineState.Away	af16c830c510	Uzakta
+905	Text.OnlineState.Offline	a1794783aab7	Çevrim Dışı
+906	Text.OnlineState.Online	0d21bd52022c	Çevrim İçi
+907	Text.OnlineState.Ingame_Public	588da9a2f702	Herkese Açık Oyun
+908	Text.OnlineState.Ingame_Private	b84ee7f2e783	Özel Oyun
+909	Text.OnlineState.Ingame_Menus	12a75bdfb7bb	Menülerde
+910	Text.OnlineState.Unknown	b764cdc0eab7	Bilinmiyor
+911	Text.PauseMenu.PlayerManagement	6252428d51c1	OYUNCU YÖNETİMİ
+912	Text.PauseMenu.Quit	a872f6738494	ÇIKIŞ
+913	Text.PauseMenu.Resume	0747c96a23db	DEVAM ET
+914	Text.PauseMenu.SessionMode	d1c2cf26ebbc	OYUN MODU
+915	Text.PauseMenu.Settings	02f6ea12816a	AYARLAR
+916	Text.PauseMenu.Title	626adbd0125b	OYUN YÖNETİMİ
+917	Text.Payphone.ReviewHint	91efc44cd00b	İpucunu Gör
+918	Text.Payphone.ReviewHint	9aeaef92c358	İpucuna Tekrar Bak
+919	Text.Payphone.Title	699ea084adc2	ANKESÖRLÜ TELEFON
+920	Text.PayphoneHint.AREA1.A	508e8e81a307	KAÇIŞ İPUCU: Uzaylı teknolojisi… (ÇOK OYUNCULU İPUCU!)
+921	Text.PayphoneHint.AREA1.B	aa5f388b145a	Bir keresinde buradaki patronların gevezeliğine kulak misafiri oldum... Hangarlardan birinde bir UFO ya da öyle bir şey varmış.\n\nGüya bir süredir çalışmıyormuş... Düşünsene, o şeyi çalıştırmanın bir yolu olsa?! Belki ay iniş setine bir bak... Ya da işe yarar eşyalar bulabileceğin başka bir yere....
+922	Text.PayphoneHint.AREA2.A	20f5287b43a4	KAÇIŞ İPUCU: Herkesin gözü önünde…
+923	Text.PayphoneHint.AREA2.B	2f8d7b709f56	Bu Dünya yerleşkesinin başındaki kaçıklar bizi nasıl esir tutacaklarını bildiklerini sanıyorlar.\n\nHah! Hiçbir şeyden haberleri yok.\n\nDoğru aletlerle kılık değiştirip kendini bu teknolojiden bihaber salaklardan biri gibi gösterebilirsin.\n\nGardiyanlardan bir güvenlik kartı alman lazım; bir de duyduğuma göre bakımcı adam masasında yedek kıyafet falan tutuyormuş. Ancak o zaman yerleşkenin güneybatısındaki resepsiyondan çıkabileceğini düşünüyorum... Belki?
+924	Text.PayphoneHint.CP3.A	583bf34a908a	KAÇIŞ İPUCU: Ekiple Tanışın
+925	Text.PayphoneHint.CP3.B	eabdcc774de0	Buralarda bizi ve parmaklıklar ardındaki hayatımızı çeken birkaç yabancı görebilirsin.\n\nBence doğru kıyafetlerle mahkûm kıyafetini atıp daha… sivil bir şeylere bürünebilirsin.\n\nBunu aklında tutarsan, gardiyanların beklediği kuzey çıkışından süzülüp gidebilirsin diye düşünüyorum!
+926	Text.PayphoneHint.DIC1.A	d3191920cf9a	KAÇIŞ İPUCU: Helikoptere, çabuk! (çok oyunculu İPUCU!)
+927	Text.PayphoneHint.DIC1.B	ff6cbd628a29	Müdürü ziyarete gelen suç ortağına dikkat et... Helikopterle çatıya iniyor. Valla ben silahlanmadan o helikopteri ele geçirmeye kalkışmazdım…\n\nYa da en azından silahlıymış gibi 'görünmeden'!
+928	Text.PayphoneHint.DIC2.A	1a99959d55ce	KAÇIŞ İPUCU: Ölü Numarası 1. Kısım
+929	Text.PayphoneHint.DIC2.B	073a0e4c9e25	Uzun zaman önce mahkûmlardan biri buradan çıkmanın tek yolunun ceset torbası olduğunu söylemişti.\n\nNe demek istediğini ancak sonunda buradan gittiğinde gerçekten anladım.\n\nİnanılmaz riskli bir iş ama buz torbalarıyla kalp atışını yavaşlatmayı göze alıyorsan... Ölmeyi de göze alıyorsun demektir... Ya da en azından ölmüş gibi yapmayı...
+930	Text.PayphoneHint.DIC3.A	bf301b7e5077	KAÇIŞ İPUCU: Ölü Numarası 2. Kısım
+931	Text.PayphoneHint.DIC3.B	11527c8c5d9b	… Dediğim gibi, kendi ölümünü taklit etmek riskli bir taktik ama gereken malları bulabilirsen yapbozun son parçasını üretip buradan çıkabilirsin.\n\nYeri mi? Yerleşkenin doğusundaki revire gitmen lazım.\n\nÖbür tarafta görüşürüz yoldaş!
+932	Text.PayphoneHint.GU1.A	327142fa36d8	KAÇIŞ İPUCU: Esaretin Bedeli!
+933	Text.PayphoneHint.GU1.B	3cdbb8bef707	Rivayete göre buradaki mahkûmlardan biri her şeyi bulabiliyormuş. Ama her şeyi!\n\nHızlı Eddie tanıdığım bir adamdı ve bir Kaya Çekici bulmaya çalışıyordu. Kanalizasyondan geçip buradan kaçmak gibi kafadan kontak bir planı vardı.\n\nO salağın düpedüz kafayı yediğini düşünmüştüm... Lanet olsun, Hızlı Eddie'yi özlüyorum.
+934	Text.PayphoneHint.OIL1.A	8df530c5bcb0	KAÇIŞ İPUCU: Yunuslarla Yüzmek
+935	Text.PayphoneHint.OIL1.B	ea59529d6d38	Kaçığın biri aşağıda, suyun kenarında bir yunusla arkadaş olduğunu söyledi.\n\nOnunla bağ kurmuş falan... Bu nasıl oluyor ki, insanlar 'Yunusça' konuşabiliyor mu ya?!
+936	Text.PayphoneHint.OIL2.A	43ddc86dce35	KAÇIŞ İPUCU: Çöp Muhabbeti
+937	Text.PayphoneHint.OIL2.B	d683b99c5660	Eskiden biri, başka birinin kaçmak için akla hayale gelmeyecek bir fikir ortaya attığına kulak misafiri olmuş.\n\nDemiş ki çöplerin toplandığı yerde kılık değiştirebilirsen… Seni buradan alıp götürürlermiş!\n\nBana sorarsan çöp gibi bir fikir!
+938	Text.PayphoneHint.POW1.A	d8777f0f3a21	KAÇIŞ İPUCU: Zafere süzül… (çok oyunculu İPUCU!)
+939	Text.PayphoneHint.POW1.B	907b4baec1e6	Buradaki mahkûmlardan biri bu hapishaneden düpedüz 'uçarak' çıkacağına inanmıştı.\n\nGüya rüyasında, eldeki malzemelerle bir uçak... Ya da planör gibi bir şey yaptığını görmüş.\n\nHeh. Burada zaman bile 'uçup gitmiyor'! Herif kafayı yemiş!\n\nKalkış yeri olarak kalenin en yüksek noktasını öneririm!
+940	Text.PayphoneHint.POW2.A	5a7be0b02291	KAÇIŞ İPUCU: Büyük Firar
+941	Text.PayphoneHint.POW2.B	1317b2bba3e1	Güya yerleşkenin güneybatısında, gardiyanların göz bebeği olan bir taşıtın durduğu bir bina varmış.\n\nBir süredir pek iyi durumda değil ama doğru aletlerle bu potansiyel hız canavarı seni buradan çıkarabilir bence!
+942	Text.PayphoneHint.SPA1.A	774c31086a3b	KAÇIŞ İPUCU: Uzaydan firar…
+943	Text.PayphoneHint.SPA1.B	9376f475673e	İnsanoğlu yıllardır uzayı fethetmek istedi... Ama böyle değil. Sana üstünlük sağlayıp kaçmaya çalışman için yerçekimi kontrolünün nerede olduğunu biliyorum.\n\nYerçekimi kontrolüne ulaşmak için müdürün odasına gitmen lazım; o iş hallolunca ben itki gücüyle çalışan bir şey kullanırdım, Jetpack gibi... Belki hapishanenin doğusundaki gardiyan koğuşundan bir tane araklayabilirsin!
+944	Text.PayphoneHint.SPA2.A	44bf18d160b5	KAÇIŞ İPUCU: Aynı kapsülün yolcuları! (çok oyunculu İPUCU!)
+945	Text.PayphoneHint.SPA2.B	d7a3a25b05c8	Servis droidlerinden birinin bozuk bir mekik hakkında robot ağzıyla çenesini yorduğu duyulmuş.\n\nBence hapishanenin kuzeydoğusunda, çünkü bozuk araçların servis bölümü orada.\n\nOraya gidersen nasıl tamir edeceğini çözersin diye düşünüyorum!
+946	Text.PayphoneHint.WW1.A	40ac4f26b34a	KAÇIŞ İPUCU: Telden kaydık!
+947	Text.PayphoneHint.WW1.B	ed66b4de236d	Selam! İçerisi nasıl, idare ediyor musun? Duymak isteyeceğin ballı bir bilgim var.\n\nEskiden 'Stringer' adında bir mahkûm, bu mekânın kuzeydeki binasından karşıya ip fırlatmanın bir yolunu bulabilirse halatla kayıp kaçabileceğini söylemişti. Başarıp başaramadığını bugün hâlâ kimse bilmiyor.\n\nYüksek seslerden hoşlanmazdı ama tanrım, ne yemek yerdi!
+948	Text.PayphoneHint.WW3.A	01f0a1924db3	Belirsiz İpucu (Vahşi Batı)
+949	Text.PayphoneHint.WW3.B	9f24d695e4e0	Satın aldığın ipucunun tamamı bu.
+950	Text.Player.NeedKeycard	fbc1bfd3a8be	Doğru anahtar kart lazım!
+951	Text.PlayerSelect.Available	e674447337e8	Müsait
+952	Text.PlayerSelect.Local	8c31e6e72230	Yerel
+953	Text.PlayerSelect.Remote	0d21bd52022c	Çevrim İçi
+954	Text.Presence.TimedOutPrison	12946d3a26b3	Süresi doldu!
+955	Text.Presence.VersusLoss	be5fd448e315	Rekabet modunda içeri tıkıldı
+956	Text.Prison.Area_17	97e66927cfa4	Area 17
+957	Text.Prison.Area_17.Description	c65de8d33aa5	Çölün ortasındaki bu gizli askeri üs, yüksek güvenliğin ta kendisi. İşine son derece bağlı gardiyanları atlatabilirsen bu dünyadan olmayan teknolojilere bile rastlayabilirsin...
+958	Text.Prison.Centre_Perks	65af4337f745	Center Perks 2.0
+959	Text.Prison.Centre_Perks.Description	fb464f39e598	Saçma sapan sayıda firarın ve teftiş kurulundan gelen yerle bir edici bir raporun ardından Center Perks'ün müdürü, çok sevdiği hapishanesini yıkıp daha güvenli bir versiyonunu inşa etmeye karar verdi. Ama derler ya, 'bazıları asla ders almaz'.
+960	Text.Prison.Dictator	d78e253693f0	The Glorious Regime
+961	Text.Prison.Dictator.Description	b33aed3f039a	Şanlı Önder'in kapsamlı propaganda kampanyası, bir zamanlar mutlu ve özgür olan bu yerin sakinlerinin beynini yıkayıp onları dünyanın en büyük, en müreffeh ulusunda yaşadıklarına inandırdı. Ama sen öyle olmadığını biliyorsun…
+962	Text.Prison.Gulag_Prison	3b2141607d97	Fort Tundra
+963	Text.Prison.Gulag_Prison.Description	f868de1bbcb0	*Brrrrrrrr* - Pek de soğuk bir karşılama! Kendini Sibirya tundrasının en soğuk köşesine postalanmış, berbat koşullarda çalışmaya mecbur buluyorsun. Çok geçmeden sıcak iklimlerin ve medeniyete dönüş yolunun hasretini çekmeye başlıyorsun!
+964	Text.Prison.Oil_Rig	124e399e8b72	H.M.P Offshore
+965	Text.Prison.Oil_Rig.Description	5aa65bfa396a	Kimse bu mahkûmlar kadar denizin ortasında kalmış hissetmiyor! 'Zeki'nin teki, bu dökülen sondaj platformunun suçluları kapatmak için mükemmel bir yer olduğuna karar verdi; ve haklıydı da. Kilometrelerce deniz manzarasından başka hiçbir şey olmayınca sıfır firar rekoru olması hiç şaşırtıcı değil.
+966	Text.Prison.OldWestFort	c2740c6ad60d	Rattlesnake Springs
+967	Text.Prison.OldWestFort.Description	2f3e2073d78b	Merhaba ortak! Vahşi Batı'da herkes bilir: idam ipinden yakayı sıyırırsan yerel şerif seni Fort Rattlesnake'e gönderir. İlçenin en aşağılık kanun kaçaklarıyla birlikte tıkıldığın bu kodestan, ne yapıp edip kaçmaya karar veriyorsun!
+968	Text.Prison.POW_Camp	dc98f3350f02	K.A.P.O.W Camp
+969	Text.Prison.POW_Camp.Description	ed7c36c3c1b6	Düşman hatlarının gerisinde yakalanan sen ve filon, kendinizi meşhur K.A.P.O.W. kampına tıkılmış buluyorsunuz. Savaşın geri kalanını burada oturarak geçirmeye niyetin yok; perçemini tarayıp tam bir Hollywood jönü gibi bu kodestan bir çıkış yolu bulmaya karar veriyorsun!
+970	Text.Prison.Space_Prison	99e2cf5749fe	U.S.S Anomaly
+971	Text.Prison.Space_Prison.Description	06b0b2b69b81	Çok da uzak olmayan bir gelecekte, fazla maaş alan öncü bir düşünce kuruluşu 'Uzayda Mahkûmlar' diye kafadan uçuk bir fikir ortaya attı. Dünya'daki tıklım tıklım hapishaneler sorununa çözüm olarak tasarlanan güvenli yıldızlararası istasyonlara gönderilmiş, uzaya alıştırılmış suçlular işte burada.
+972	Text.Prison.Transport_Boat	912c3fdc21a1	H.M.S Orca
+973	Text.Prison.Transport_Boat.Description	4ce6fd37b776	Mahkûmlar sürüler halinde, medeniyetten çok ama çok uzaktaki ıssız bir adaya gönderiliyor. Bir adaya terk edilmeye hiç hevesli olmadığın için, sudan çıkmış balığa dönmeden bu gemiden inmenin bir yolunu bulmayı tercih ediyorsun.
+974	Text.Prison.Transport_Plane	d64921de48e2	Air Force Con
+975	Text.Prison.Transport_Plane.Description	c98a3fdeeec4	Kemerlerinizi bağlayın mahkûmlar! Nakil sırasında koca bir uçak ancak en azılı suçlulara tahsis edilir. Kesin olan bir şey var: bu tek yönlü bir bilet, o yüzden iniş yapmadan önce çabuk davransan iyi olur.
+976	Text.Prison.Transport_Train	74241ef05012	Cougar Creek Railroad
+977	Text.Prison.Transport_Train.Description	537812e6f3b1	Bu tren hattın sonuna vardığında seni hangi kaderin beklediğini hem sen hem de tepende dönen akbabalar biliyorsunuz. Bir gün doğumu daha görmek istiyorsan, ne gerekiyorsa yapıp bu trenden insen iyi olur.
+978	Text.Prison.Tutorial	01d5aab786aa	Precinct 17
+979	Text.Prison.Tutorial.Description	baae21fd1d1f	Suçlular için bu isteğe bağlı gözaltı merkezi, tam anlamıyla içeri tıkıldığında ihtiyaç duyacağın temel bilgileri öğrenmek ya da tazelemek için mükemmel bir yer.
+980	Text.PrisonAlert.Caused	d73b12ca95d4	Sıkıyönetim ilan edildi
+981	Text.PrisonAlert.Chipping	988621fe0190	çünkü $PlayerName duvar delerken yakalandı.
+982	Text.PrisonAlert.Contraband	4cdec419a009	çünkü yerde kaçak eşya bulundu.
+983	Text.PrisonAlert.Cutting	32855b0cecb5	çünkü $PlayerName bir şeyleri keserken yakalandı.
+984	Text.PrisonAlert.DamagedTile	cdcafddf5f7f	çünkü hapishanede hasar tespit edildi.
+985	Text.PrisonAlert.Decreased	2669ada6face	Güvenlik Seviyesi düştü
+986	Text.PrisonAlert.Digging	e4a2bc715b4c	çünkü $PlayerName kazı yaparken yakalandı.
+987	Text.PrisonAlert.DugHole	a4aacd916163	çünkü kazılmış bir delik bulundu.
+988	Text.PrisonAlert.ItemMissing	1cebd0abf685	çünkü bir anahtar kayıp.
+989	Text.PrisonAlert.MissedRoutine	59e6a6397912	çünkü $PlayerName programa uymadı.
+990	Text.PrisonAlert.MissingTile	cdcafddf5f7f	çünkü hapishanede hasar tespit edildi.
+991	Text.PrisonAlert.OutLightsOut	082d1ae536df	çünkü $PlayerName hücresinde değildi.
+992	Text.PrisonAlert.Raised	c0305ab21452	Güvenlik Seviyesi arttı
+993	Text.Quest.Freeman	04b269a2c0a9	Esaretin Bedeli
+994	Text.Quest.Freeman.Desc	98c973d44c76	Bak dostum… Buna ancak sonuna kadar gitmeye niyetin varsa başla.\n\nBu yolu seçersen sana yardım edebilirim.\n\nBana okuyacak bir şeyler bulmaya ne dersin?
+995	Text.Quest.Freeman.Desc1	72ec3ce1e3f6	Vay… Etkilendim. Bana $ItemSpawnLocation tarafından ufak bir şey getirmeye ne dersin?
+996	Text.Quest.Freeman.Desc2	904710704fe4	Mesele şu, çalınan kitap olayından beri gardiyanların gözü üzerimde; o yüzden yardımın lazım!\n\nDostluk et de benim için bir şey al, olur mu?\n\nOnu $ItemLocation tarafından aldıktan sonra en iyisi bir klozete atıp sifonu çekmek.
+997	Text.Quest.Freeman.Desc3	a5aa4a118786	Diğer mahkûmlar yüzünden biraz endişeliyim\n\nBana zarar vermek istediklerini düşünüyorum ama klasik bir yumruk yumruğa kavga için fazla yaşlandım.\n\nKendimi korumam için bana bir şey yapabilir misin?
+998	Text.Quest.Freeman.Desc4	a1ff288e0a8e	Bu silaha rağmen bu mekândaki birkaç mahkûm yüzünden hâlâ tedirginim.\n\nSen güçlü görünüyorsun… Kaslı da!\n\nBenim için birine gününü gösterebilir misin?
+999	Text.Quest.Freeman.Desc5	46a688508728	İyi iş çıkardın. Çok iyi.\n\nAma şimdi de suç ortağı kanımı istiyor.\n\nOnu tepemden atman lazım!
+1000	Text.Quest.Freeman.Desc6	5451ccc612e2	Yardımın için çok teşekkürler… SENİN bu kadar çalışman bende güzel bir kitap okuma hevesi uyandırdı!\n\nBana bir kitap getirmeye ne dersin ahbap?
+1001	Text.Quest.Freeman.Desc7	8e9ab1ed4c15	Bu kötü, ÇOK kötü.\n\nHani birkaç mahkûmu dövmeyi kafana koymuştun ya? Eh… Bunu gardiyanlardan birine yetiştirmişler.\n\nŞimdi ne yapman gerektiğini biliyorsun herhalde, değil mi?
+1002	Text.Quest.Freeman.Desc8	393c4abf6c36	Keşke buradan çıkabilsem ama artık başaramayacak kadar yaşlıyım.\n\nYine de son bir ricam var: bana gerçekten 'çarpan' bir silah ayarlayabilirsen, beni almaya gelene kadar bekleyeceğim.\n\nBunu benim için yap, sana buradan çıkış biletini vereyim!
+1003	Text.Quest.Freeman.FirstObjective	6bb6d419bd2c	Bana getir: $ItemToGet
+1004	Text.Quest.Freeman.SecondObjective	6bb6d419bd2c	Bana getir: $ItemToGet
+1005	Text.Quest.Freeman.ThirdObjective	4c10421c87d5	Ortadan kaldır: $ItemToDestroy
+1006	Text.Quest.Snooty.Desc	4c78ab402162	Iik…. Tık! Iiiik, Iik, Tık… Tık… Iik, Iiiik!, Tık, Tık…. Iiik!
+1007	Text.Quest.Snooty.Desc1	733d58d31b9c	Balık güzel hoş da biraz değişiklik istiyorum; biz yunuslar *aslında* tatlı şeylere bayılırız. Pasta gibi!\n\nMadem bacakların var, gidip bana bir tane getirsene ahbap?
+1008	Text.RapSheet.Title01	685f62adb3fc	Çaylak
+1009	Text.RapSheet.Title02	8e0f2c361c0a	İlk Suç
+1010	Text.RapSheet.Title03	166b1b9314f9	Haylaz Velet
+1011	Text.RapSheet.Title04	b3bb135d7353	Yankesici
+1012	Text.RapSheet.Title05	0c69aa838099	Yeraltı Suçlusu
+1013	Text.RapSheet.Title06	365bde664987	Hükümlü
+1014	Text.RapSheet.Title07	41e669537ae9	Kodes Müdavimi
+1015	Text.RapSheet.Title08	271df8408180	Sabıkalı
+1016	Text.RapSheet.Title09	05ef5f82381c	Meslekten Suçlu
+1017	Text.RapSheet.Title10	1a2e07aba370	Müebbetlik
+1018	Text.RapSheet.Title11	f28df290e347	Firari
+1019	Text.Results.Escaped	e372d7346f35	Kaçtın!
+1020	Text.Results.Escaped	a27341efb06e	KAÇTIN!
+1021	Text.Results.FavoursCompleted	e518c878b0eb	TAMAMLANAN İYİLİKLER
+1022	Text.Results.ItemsCrafted	579d12777dae	ÜRETİLEN EŞYALAR
+1023	Text.Results.Knockouts	a9288f1fe791	NAKAVTLAR
+1024	Text.Results.LastPlayerLeft	21e73c3307fb	SON KALAN OYUNCU
+1025	Text.Results.Lost	e7cb3bdddb1d	KAYBETTİN!
+1026	Text.Results.NobodyEscaped	da31f82735d9	KİMSE KAÇAMADI!
+1027	Text.Results.NoEscapes	da31f82735d9	KİMSE KAÇAMADI!
+1028	Text.Results.TilesDestroyed	69d250b11d1d	YOK EDİLEN BLOKLAR
+1029	Text.Results.TimesUp	40a67859572c	SÜRE DOLDU!
+1030	Text.Results.Won	3ff1fd18cb78	KAZANDIN!
+1031	Text.SF.Directory.Detail	d0f2fefb9f84	Bu, kayıt verilerinin genel görünümünü içerir.
+1032	Text.SF.Directory.SubTitle	0b596995f20d	Kayıt Verisi Koleksiyonu
+1033	Text.SF.Directory.Title	857a650d0ed6	SİSTEM VERİSİ
+1034	Text.SF.Prison.Detail	0e19aac8ca57	Hapishanede geçirilen toplam gün: $dayofsave.
+1035	Text.SF.Prison.SubTitle	68b8a909f012	Kayıt Verisi
+1036	Text.SF.Prison.Title	cf967f75f633	$prison
+1037	Text.Shop.ForSale	1a83dec1476e	Satılık
+1038	Text.SlotStatus.Corrupt	65ab90abfc58	Bozuk
+1039	Text.SlotStatus.Empty	c6c094bc0054	Boş
+1040	Text.SlotStatus.INVALID	96c34a0719eb	Geçersiz
+1041	Text.SlotStatus.OldVersion	673e941e81ec	Eski Sürüm
+1042	Text.SlotStatus.Used	22ea25037291	Gün: $dayNumber
+1043	Text.Snooty	bf49aaafa83c	Snooty
+1044	Text.SS.CantDelete.Body	af2cddd44839	Kayıt verisi silinemedi.
+1045	Text.SS.CantDelete.BodyUsed	d2b82843ea22	Kaydettiğin oyun silinemedi ($dayofsave).
+1046	Text.SS.CantDelete.Title	e131aee6fc21	SİLME HATASI
+1047	Text.SS.Corrupt.Body	46c4f47f249a	Bu bozuk kayıt verisini silmek ister misin?
+1048	Text.SS.Corrupt.BodyUsed	ecc517a0cd62	Bozuk kaydı silmek ister misin? ($dayofsave)
+1049	Text.SS.Corrupt.Title	b2e04d67fc80	BOZUK KAYIT VERİSİ
+1050	Text.SS.CorruptDir.Body	9833e2a37c3b	Bozuk kayıt verisini silip tekrar denemek ister misin?
+1051	Text.SS.CorruptDir.Title	b2e04d67fc80	BOZUK KAYIT VERİSİ
+1052	Text.SS.Delete.Body	c41d2482e9df	Bu kayıt verisini silmek istediğine emin misin?
+1053	Text.SS.Delete.BodyUsed	abc1a318dfc5	Bu kaydı silmek istediğine emin misin? ($dayofsave)
+1054	Text.SS.Delete.Title	677d794c2b47	KAYIT VERİSİNİ SİL
+1055	Text.SS.Missing.Body	08ddb5afab31	Seçtiğin kayıt verisi bulunamadı.
+1056	Text.SS.Missing.BodyUsed	8030debb38e9	Kaydettiğin oyun bulunamadı ($dayofsave).
+1057	Text.SS.Missing.Title	3548dcd1ee04	KAYIT VERİSİ BULUNAMADI
+1058	Text.SS.Overwrite.Body	e77f0603f794	Bu kayıt verisinin üzerine yazmak istediğine emin misin?
+1059	Text.SS.Overwrite.BodyUsed	8f704458c3f8	Bu kaydın üzerine yazmak istediğine emin misin? ($dayofsave)
+1060	Text.SS.Overwrite.Title	e0d496685b2a	KAYDIN ÜZERİNE YAZ
+1061	Text.SS.Purpose.GuestSave	ffac9fd26bd3	KAYIT YUVASI SEÇ
+1062	Text.SS.Purpose.LoadGame	850643427a4c	OYUN YÜKLE
+1063	Text.SS.Purpose.NewGame	ffac9fd26bd3	KAYIT YUVASI SEÇ
+1064	Text.Stats.Fitness	d04ee91a02df	Kondisyon
+1065	Text.Stats.Health	55898449eb74	Can
+1066	Text.Stats.Heat	ee2556352ebb	Şüphe
+1067	Text.Stats.Intelligence	add761913729	Zekâ
+1068	Text.Stats.Job	ad617a0fdd57	İş
+1069	Text.Stats.Money	5ccc2e8715d7	Para
+1070	Text.Stats.Name	dcd1d5223f73	İsim
+1071	Text.Stats.Opinions	9c282840b68d	Sempati
+1072	Text.Stats.OutfitDefense	6d3b491cc4b3	Savunma
+1073	Text.Stats.OutfitType	baaddf70fb5d	Tür
+1074	Text.Stats.Stamina	cc350ea33939	Enerji
+1075	Text.Stats.Strength	63ee3a1b965a	Güç
+1076	Text.Stats.TimeServed	e766782d289b	Yatılan Süre
+1077	Text.Stats.WeaponDamage	0c874f581a45	Hasar
+1078	Text.Stats.WeaponRange	5de74a81b192	Menzil
+1079	Text.Stats.WeaponSpeed	c372fee9b456	Hız
+1080	Text.StatsDaysWorked	63858f60af4b	Çalışılan Gün
+1081	Text.SwagBag.Contents	9eea41f26466	Ganimet Çantasının İçindekiler
+1082	Text.System.HostChanged	db114a8bab0a	Yeni ev sahibi: $HostName.
+1083	Text.System.PlayerJoined	72545f511788	$PlayerName oyuna katıldı.
+1084	Text.System.PlayerLeft	644dfab82587	$PlayerName oyundan ayrıldı.
+1085	Text.Tip	ab744fe26b88	İpucu:
+1086	Text.Toilet.FlushButton	1278166f1434	Sifonu Çek
+1087	Text.Toilet.FlushItems	2f44791db23d	Eşyaları Sifona Ver
+1088	Text.UI.Accept	89713b9c9c1b	Kabul Et
+1089	Text.UI.AmericaRegion	98d7f113aa13	Amerika
+1090	Text.UI.AsiaRegion	7ac02ec1c874	Asya
+1091	Text.UI.AutomaticRegion	d461a493a375	Otomatik
+1092	Text.UI.ChinaRegion	10436829032f	Çin
+1093	Text.UI.Cancel	ad8d698573fc	İPTAL
+1094	Text.UI.Confirm	8adb7edfc88f	ONAYLA
+1095	Text.UI.ControllerVibration	bdbfd5ddd759	Kumanda Titreşimi
+1096	Text.UI.Craft	57f64bf97158	Üret
+1097	text.ui.day	8f2364e11b8b	Gün
+1098	Text.UI.Decline	160fad7466f0	REDDET
+1099	Text.UI.Empty	c6c094bc0054	Boş
+1100	Text.UI.EuropeRegion	e595f45dc6c9	Avrupa
+1101	Text.UI.FavourCompleted	27f7b550596a	İyilik Tamamlandı
+1102	Text.UI.InRoom	7d6e50c95dc2	Herkese Açık Hapishane
+1103	Text.UI.Invite	96bfc81cd68f	DAVET ET
+1104	Text.UI.Join	a9e153ee4bba	KATIL
+1105	Text.UI.JoinGame	a9e153ee4bba	KATIL
+1106	Text.UI.Kick	b880b38fa7b1	AT
+1107	Text.UI.MusicVolume	b3f848c2a09a	Müzik Ses Düzeyi
+1108	Text.UI.Mute	699ea8f5b381	SESİ KAPAT
+1109	Text.UI.Quit	a872f6738494	ÇIKIŞ
+1110	Text.UI.Region	d3a008ef1335	Bölge
+1111	Text.UI.SearchingAgainIn	0617cd06b1b3	Yeniden Arama:
+1112	Text.UI.SFXVolume	fe7a222aa955	Efekt Ses Düzeyi
+1113	Text.UI.Unmute	29c88ddd4a97	SESİ AÇ
+1114	Text.Versus.NoPlayersLeftBody	4e720e9bd473	Tüm oyuncular oyundan ayrıldı.
+1115	Text.Versus.NoPlayersLeftTitle	efaff4447d25	HİÇ OYUNCU KALMADI
+1116	Text.Yes	f91711645937	EVET
+1117	Text.Escape.Zipline.Stage2.Wrong	9286ec5fedbe	Bir Hazır Arbalet üretmem lazım
+1118	Text.Menu.Autosave	d5565d2bf024	OTOMATİK KAYIT
+1119	Text.General.ON	b2f580387f54	Açık
+1120	Text.General.OFF	ca7981b46ecf	Kapalı
+1121	Text.ChatFeed.TimedUnlock	cf77651e0e01	Yeni Kişiselleştirme Eşyası Açıldı!
+1122	Text.NamePrefix.Doctor	1237ac44f054	Dr. $name
+1123	Text.NamePrefix.Glorious	ec196af2193c	Şanlı $name
+1124	Text.NamePrefix.Major	c83367671bd2	Binbaşı $name
+1125	Text.NamePrefix.Colonel	f4d751d2d4fe	Albay $name
+1126	Text.Player.ContrabandDetect	c8331ca2c30c	Kaçak eşyalarım tespit edildi!
+1127	Text.Player.PouchUsed	9be0ef31a34b	Kaçak eşya kesemin tek kullanımlık ömrü kaldı…
+1128	Text.JobBoard.Back	639807a2e018	GERİ
+1129	Text.FE.KeysRemainingOLD	7f0f1bb6b65b	Bu hapishaneyi açmak için $keys anahtar daha lazım
+1130	Text.HUD.PinMarker	c849c3aaef36	Sana yol göstermesi için haritaya bir işaret koyacağım!
+1131	Text.Title.WelcomePrisoner	db8b4e5ca30c	HOŞ GELDİN, MAHKÛM!
+1132	Text.Body.WelcomePrisoner	68c66d11bafb	The Escapists 2, amacın hapishaneden kaçmak olan bir sandbox oyunu. Oyunda yapabileceğin pek çok şey ve her hapishaneden kaçmanın PEK ÇOK farklı yolu var. Nasıl kaçacağın sana kalmış!\n\n<color=#CF7D48FF>The Escapists 2'nin yepyeni bir kontrol şeması var.</color> Precinct 17, kontrolleri ve oyunun temellerini öğrenmek için iyi bir yer.
+1133	Text.Title.Welcome.CenterPerks	65af4337f745	Center Perks 2.0
+1134	Text.Welcome.CenterPerksBlurbNew	9dff0c50dd3a	Center Perks 2.0 ilk gerçek hapishane; ama gardiyanlar her şeyi kafana göre yapmana izin vermez, bu zorlu bir oyun!
+1135	Text.Welcome.CenterPerksBlurbNewB	b90d6a15090b	İpuçları:\n- Günlük programa uymak ve dikkat çekmemek için sarı oku takip et\n- Hapishaneyi iyice keşfet, zayıf noktaları kolla\n- Kaçış aletlerini üretmek için gereken malzemeleri bul\n- Gardiyanlarla başın derde girmesin diye Şüphe ve Güvenlik Seviyesini düşük tutmaya çalış!\n\nKaçmanın en dolaysız yolu hapishanenin sınırını aşmaktır. Örneğin tünel kazabilir, duvar delebilir ya da çit kesebilirsin. Bol şans!
+1136	Text.VersusBlurb.MainMenu	9647ace65ab0	REKABET, ana oyundan ayrı, yalnızca çok oyunculu bir moddur. Bazı kurallar değişir…\n\n- BU BİR YARIŞ - ilk kaçan oyuncu kazanır!\n- Oyun yalnızca 1 gün sürer\n- Günlük program yok\n- Görev yok\n- Keskin nişancı yok\n- Dışarıda serbestçe kesip, delip, kazabilirsin\n- Satıcılar eşyaları bedavaya verir\n- Hücre kapıları gece kilitlenmez
+1137	Text.PayphoneHint.CP3.B	9980a80057c6	Buralarda bizi ve parmaklıklar ardındaki hayatımızı çeken birkaç yabancı görebilirsin.\n\nBence doğru kıyafetlerle mahkûm kıyafetini atıp daha… sivil bir şeylere bürünebilirsin. Ama ekibin arasına gerçekten karışmak istiyorsan Sahte Ses Ekipmanı'na benzeyen bir şey üretmen iyi olur.\n\nBütün bunları aklında tutarsan, kuzeydeki resepsiyondan süzülüp gidebilirsin diye düşünüyorum
+1139	Text.Stats.DaysWorked	63858f60af4b	Çalışılan Gün
+1140	Text.Stats.DolphinDaysWorked	f8078bb418bf	Yenen Balık
+1141	Text.Stats.DolphinJob	059dadb8b2e6	Yüzme Hocası
+1142	Text.Item.Payphone	e0c2619214fb	Ankesörlü Telefon
+1144	Text.JobName.BlacksmithMapLabel	44ca256df9a9	Demircilik İşi
+1145	Text.JobName.KitchenMapLabel	06dd642dd61e	Mutfak İşi
+1146	Text.JobName.PaintingMapLabel	11ae7c19334a	Boyacılık İşi
+1147	Text.JobName.ShoeMakingMapLabel	42f868835b7d	Ayakkabıcılık İşi
+1148	Text.JobName.WasteDisposalMapLabel	b9d6c08eaff8	Atık İmha İşi
+1149	Text.JobName.MailSortingMapLabel	f20729da42ac	Posta Ayıklama İşi
+1150	Text.JobName.WoodworkMapLabel	62b351e12321	Marangozluk İşi
+1151	Text.JobName.KennelsMapLabel	c5340d5b721f	Köpek Bakımı İşi
+1152	Text.JobName.MiningMapLabel	04bb8a96c4f0	Madencilik İşi
+1153	Text.JobName.PlumbingMapLabel	2d0b7fdcf270	Tesisatçılık İşi
+1154	Text.JobName.FarmingMapLabel	4efba4d9a6b3	Çiftçilik İşi
+1155	Text.JobName.EngineerMaplabel	6c6c5deacea1	Mühendislik İşi
+1156	Text.UI.Resolution	d4055fafa379	Çözünürlük
+1157	Text.UI.ConfirmResolutionBody	d434d34ee705	Bu ayarları korumak istiyor musun? Geri alınıyor: %...
+1158	Text.UI.ConfirmResolutionTitle	cf0c5b94a90d	GÖRÜNTÜ AYARLARI DEĞİŞTİ
+1160	Text.RoundResults.Winner	105dc74a45e3	Kazanan
+1161	Text.Player.CannotPlaceBedDummy	57355ecf0e5c	Önce yatağa Yastık ve Çarşaf koymam lazım!
+1162	Text.Item.JobInstructionBoard	afcd4fa6f6d6	İş Talimatları
+1164	Text.Menu.PIPMedic	66a4265b808b	Sağlıkçı Gönderildi
+1165	Text.Menu.PIPMaintenance	8645260a0547	Hasar Onarıldı
+1166	Text.Menu.PIPContraband	0701bc58f1d2	Kaçak Eşya Bulundu
+1167	Text.Menu.PIPDamage	fa6a5ede147b	Hasar Tespit Edildi
+1168	Text.Menu.PIPVisitor	cf9f5896322a	Ziyaretçi
+1169	Text.Menu.PIPSearch	fa1f3aaf885c	Masa Araması
+1170	Text.Player.CannotPlaceBedDummy	57355ecf0e5c	Önce yatağa Yastık ve Çarşaf koymam lazım!
+1171	Text.Item.JobInstructionBoard	afcd4fa6f6d6	İş Talimatları
+1172	Text.HowToplay.Section11	53c1ce243661	Tecrit
+1173	Text.HowToPlay.Solitary	6ba590020668	Sayımı kaçırırsan, Işıklar Söndü vaktinde hücrende bulunmazsan ya da kazı yaparken, duvar delerken veya çit keserken yakalanırsan sıkıyönetim ilan edilir. Yakalandığında belirli bir süreliğine Tecrite götürülürsün. Patates soymak Tecritten çıkışını hızlandırır.
+1174	HUD.Tutorial.QuickMouldHeader	4157a586c777	KALIP/KOPYA
+1175	HUD.Tutorial.QuickMouldInfo	f2f03787d806	Baygın bir gardiyanın üstünü ararken anahtarının kalıbını ya da anahtar kartının kopyasını hızlıca çıkarabilirsin. Bunun için en az 50 Zekâ gerekir. Anahtar için 'Macun Topağı', anahtar kart için 'Devre Kartı' ve 'Tel' gerekir.
+1176	Text.Hud.Surrender	9c24ee379111	Teslim ol ve Tecrite gönderil. Envanterine el konulur.
+1177	Text.HUD.Unlocked	78ebf3d0ab61	Yeni Kişiselleştirme Açıldı!
+1178	Text.Player.FullInventory	2e41d90b6e3b	Daha fazla eşya taşıyamam!
+1180	Text.NamePlateDistance.Seat	36ffddf6722e	 Koltuk
+1181	Text.NamePlateDistance.Bed	cdf133f22a5b	 Yatak
+1182	Text.NamePlateDistance.Lounger	68b6385d3b7f	 Şezlong
+1183	Text.NamePlateDistance.Toilet	d313bea3b07c	 Tuvalet
+1184	Text.NamePlateDistance.Payphone	a8dd43e4df4a	 Ankesörlü Telefon
+1185	Text.NamePlateDistance.Noticeboard	055a2afce380	 İlan Panosu
+1186	Text.NamePlateDistance.Food	469cf75686af	 Yemek
+1187	Text.NamePlateDistance.Locker	718c3c07737b	 Dolap
+1188	Text.NamePlateDistance.Bookcase	1518459e88e0	 Kitaplık
+1189	Text.NamePlateDistance.Instrument	577ad2b940e2	 Enstrüman
+1190	Text.NamePlateDistance.Generator	a2fb223d7263	 Jeneratör Şalteri
+1191	Text.NamePlateDistance.JobsBoard	2371347f6330	 İş Panosu
+1192	Text.NamePlateDistance.MPButton	7409e4940c4e	 Kart Düğmesi
+1193	Text.NamePlateDistance.MPDoor	64981e8f50e7	 Kepenk Kapı
+1194	Text.NamePlateDistance.GymEquipment	a997f371c5ea	 Spor Aleti
+1195	Text.NamePlateDistance.EscapeTip	41fe4290f751	 Kaçış İpucu
+1196	Text.NamePlateDistance.Kennel	285fe9d9b57e	 Köpek Kulübesi
+1197	Text.NamePlateDistance.JobInstructions	4149f673fcbb	 İş Talimatları
+1198	Text.NamePlateDistance.Fridge	b4988df26f18	 Buzdolabı
+1199	Text.NamePlateDistance.Trash	48e8c62d173a	 Çöp Konteyneri
+1200	Text.NamePlateDistance.MailBags	8349a3bf0775	 Posta Çuvalları
+1201	Text.NamePlateDistance.MailSorting	ed7ef9095b72	 Posta Ayıklama Makinesi
+1202	Text.NamePlateDistance.MailContainers	082c8dabf0e8	 Posta Konteyneri
+1203	Text.NamePlateDistance.PaintJobSupplies	9a34f86b27ec	 Boyacılık Malzemeleri
+1204	Text.NamePlateDistance.ShoeMaterials	a342af2fe928	 Ayakkabı Malzemeleri
+1205	Text.NamePlateDistance.ShoeContainer	85767ae42203	 Ayakkabı Konteyneri
+1206	Text.NamePlateDistance.DogBowlMat	c8e9c20212b4	 Köpek Kabı Altlığı
+1207	Text.NamePlateDistance.PlumbingJobSupplies	4e82b1f361aa	 Tesisatçılık Malzemeleri
+1208	Text.NamePlateDistance.EngineeringJobSupplies	ebe1ea5c1b7d	 Mühendislik Malzemeleri
+1209	Text.NamePlateDistance.FarmingJobSupplies	11ac400090a4	 Çiftçilik Malzemeleri
+1210	Text.NamePlateDistance.Rocks	8a3e49539bf0	 Taş Konteyneri
+1212	Text.Menu.LevelsUnlocked	89b4adf88f65	Yeni Hapishaneler Açıldı
+1213	Text.Menu.LevelsUnlockedSpace	b091b2cf2ca6	Yeni Hapishane Açıldı
+1214	Text.Menu.UnlockDescription1	20258bb43e92	Düşman hatlarının derinliklerindeki ‘K.A.P.O.W’ Camp, kaçışını askeri bir hassasiyetle planlamanı gerektirecek. \n\nTemiz deniz havasına hasretsen, ayak basacağın en romantiklikten uzak, en lüksten yoksun gemi olan H.M.S Orca'da kısa bir tatile ne dersin? \n\nYeni kazandığın denizci bacaklarıyla, sondaj platformundan bozma yüksek güvenlikli hapishane H.M.P Offshore'a meydan oku!
+1215	Text.Menu.UnlockDescription2	c6a5ce8c37df	Rüzgârlarının soğuğunu ancak şakası olmayan gardiyanlarının buz gibi bakışlarının geçebildiği Fort Tundra'nın temiz kutup altı havasının tadını çıkar. \n\nDaha sıcak bir iklim mi tercih edersin? Gizemli Area 17'nin ve bu dünyadan olmayan mahkûmlarının bulunduğu çöle git. \n\nYükseklik korkun yoksa Air Force Con'la bir uçuşa çık… bir daha ucuz havayollarından asla şikâyet etmezsin!
+1216	Text.Menu.UnlockDescription3	60fedc7ca1eb	Bir mahkûm için küçük, bir ıslahevi için büyük bir adım… Buraya kadar geldiysen gerçekten usta bir kaçaksın; ama artık son sınırla yüzleşme vakti. Kelimenin tam anlamıyla bu dünyadan olmayan bir hapishaneye fırlatılmaya hazır ol…
+1218	Text.OnlineState.Ingame	b07541dc4965	Oyunda
+1220	Text.HUD.DeskSearchMessage	8a7886b60798	$CharacterName adlı mahkûmun masası aranacak!
+1222	Text.Menu.GuestWarning	a280035e405b	Misafir olarak, bu oturumdan ayrıldığında Özelliklerin ve Paran kaydedilmez. Eşyaların bir Ganimet Çantası içinde geride kalır.
+1224	Text.Milestone.Dictator.Name	d78e253693f0	The Glorious Regime
+1225	Text.Milestone.Dictator.Escape1	0ad448dd71f4	Sınır Dışı
+1226	Text.Milestone.Dictator.Escape2	46eabc41e34b	Ölü Numarası
+1227	Text.Milestone.Dictator.Escape3	92c5c0bd44ef	Helikoptere, çabuk!
+1228	Text.Milestone.Halloween.Name	9ecc46e3d8eb	Wicked Ward
+1229	Text.Milestone.Halloween.Escape1	0ad448dd71f4	Sınır Dışı
+1230	Text.Milestone.Halloween.Escape2	e0109e4f9114	Yeraltı İşleri
+1231	Text.Milestone.Halloween.Escape3	9682b9ea7ea3	Canavar Partisi
+1233	Text.PrisonAlert.Contraband.Container	fea077bef806	çünkü bir masada kaçak eşya bulundu.
+1234	Text.PrisonAlert.Contraband.Person	812ef7dab23f	çünkü bir mahkûmun üstünde kaçak eşya bulundu.
+1236	Text.Menu.Streamers	81c7e302c312	Yayıncılar (etkinleşmesi için RASTGELE'ye bas)
+1238	Text.Player.Interactions.OnlyUsableDuringJobtime	f82a6e7c5ba4	Bunu yalnızca Mesai sırasında kullanabilirim!
+1240	Text.UI.RussiaRegion	555383b4d851	Asya-2
+1244	Text.InmateHint.Interaction	5d6ce757b516	Mahkûm Notu
+1245	Text.InmateHint.Anomaly.Interaction	82dfe48ed03a	Güvenlik Raporu
+1247	Text.InmateHint.Perks.Title	c164ec3c625d	Bir dosttan mesaj…
+1248	Text.InmateHint.Perks.A	9a8ef0913c5e	Burası kazmaya başlamak için iyi bir yer, gardiyanlar buraya hiç girmez (tabii seni kovalayıp buraya kadar gelmezlerse!) Tünel girişlerinin üstüne masa koyarak onları gizlemeyi unutma…\n\nKazı için Kürek, Kazma ve Mala gibi aletleri kullan.
+1249	Text.InmateHint.Perks.B	fdc0df9acbd3	Buraya hiç gardiyan girdiğini görmedim, hiç kullanılmayan bir depo sadece. Kazmaya başlamak için iyi bir yer olabilir mi? Bu mesafeden Sağlam Kürek daha iyi bir alet olur. Aletlerin güçlü versiyonları için üretim menüne bakmayı unutma!
+1250	Text.InmateHint.Perks.C	88df8d88eaaa	Şu çift kapının arkasında, kamera ekibinin çekim yapmadığı zamanlarda takıldığı dinlenme alanı var. Geride 'ödünç alınabilecek' birkaç ekipman bırakmış olabilirler…
+1251	Text.InmateHint.Perks.D	31284214e8bd	Bu duvarın arkasından sürekli mahkûmların yaptığı ayakkabılarla dolu büyük paletler gönderiyorlar… büyük, insan boyunda paletler. O odaya girmek için yardım lazım; koca kepenk kapı tek bir kişinin açıp geçemeyeceği kadar ağır.
+1252	Text.InmateHint.Perks.E	0dea91ed0ab9	Hapishaneden duvar delerek çıkmak için mükemmel bir yer! Deldiğin duvarları gizlemek için Sahte Duvar Bloğu ya da Poster üretebilirsin; bu özellikle hücren gibi bir odadan duvar delerken çok işe yarar.\n\nDuvar delmek için Kazma, Kürek ve Levye gibi aletleri kullan.
+1253	Text.InmateHint.Perks.F	900a32115c5a	Gardiyanlar bu çitin yanında devriye gezmez… kesip kaçmak için birebir bir yer. Yine de dikkatli ol, gündüz vakti gözetleme kuleleri çitlerle oynadığını hemen görür. \n\nKesmek için Tel Makası, Eğe ve Kesici İp gibi aletleri kullan.
+1255	Text.InmateHint.Rattlesnake.Title	42b58d5abdc3	Sana biraz yardım, ahbap...
+1256	Text.InmateHint.Rattlesnake.A	9ffebf5ee7cd	Buraya tek bir personelin bile burnunu soktuğunu görmedim! Aşağı doğru kazıp şu madene girmek için iyi bir yer olabilir…
+1258	Text.InmateHint.Rattlesnake.C	5217a4264e6d	Haritanı kullanıp işine yarayacak yerleri bulmayı unutma… hapishanenin dışında ama yine de dış çitin içinde kalan birkaç küçük bina var. Oraya giren kimseyi görmedim; hapishaneden dışarıya kadar kazı yapan biri için iyi bir mola noktası olur.
+1261	Text.InmateHint.POW.Title	a43e3540b6d5	Günlük Kaydı…
+1262	Text.InmateHint.POW.A	6601826760f5	Bu konumu birkaç gündür izliyorum. Henüz giren bir gardiyan görülmedi. Kazıya başlamak için olası bir konum olarak not ediyorum.
+1263	Text.InmateHint.POW.C	03e4422ba334	Büyük depo odası. Jeneratör odasına yakın. Henüz buraya giren bir gardiyan görülmedi.
+1265	Text.InmateHint.Offshore.Title	c10e392e16d7	Denizde Kayboldun mu?
+1266	Text.InmateHint.Offshore.A	6944baa1e1fb	Bu platformun güneydoğu köşesinin dibinde bağlı bir tekne var ama elektrikli bir çitin arkasında… Sadece kesici aletlere ve en başta oraya inebilmek için anahtara ihtiyacın olmayacak; elektrikli çiti devre dışı bırakmak için o jeneratör şalterini indirmeyi de unutma!
+1267	Text.InmateHint.Offshore.C	357e5aee104b	Bu merdivenlerin dibinde, gardiyanların yaşadığı daha küçük bir platforma giden bir geçit var. Orada epey iyi yaşıyorlar, bağlı bir tekneleri bile var! Epey riskli ama gardiyan koğuşuna girmek için gereken anahtarları üretip o platformun derinliklerine inersen, muhtemelen o tekneye inmenin bir yolu vardır…
+1269	Text.InmateHint.Tundra.Title	8d84d546631a	Bakın buraya yoldaşlar…
+1270	Text.InmateHint.Tundra.A	d4ef3dcf91dd	Bizimkilerden biri mutfağa girmeyi başarmış; meğer mutfak dış çite epey yakın inşa edilmiş! Yeşil anahtarın bir kopyasını çıkarırsan o mutfağa girmek çocuk oyuncağı; mutfak personeli umursamayacak kadar düşük maaş alıyor. Kazmaya başlamak için harika bir yer olur…
+1271	Text.InmateHint.Tundra.B	17025011cdde	Buraya giren hiç gardiyan görmedik, herhalde içerisi dışarıdan daha sıcak olmadığı için… yine de en azından meraklı gözlerden uzakta kazı yapmak için iyi bir yer!
+1273	Text.InmateHint.A17.Title	3677843f8480	Yalnızca Dünyalı olmayan gözler için!
+1274	Text.InmateHint.A17.A	72443e5aba9d	İnsanların bu alana girdiği henüz gözlemlenmedi; burada toprak kazma aletleri avantaj sağlayacaktır.
+1276	Text.InmateHint.Anomaly.Title	91ae612743cb	SİMÜLASYON RAPORU
+1277	Text.InmateHint.Anomaly.A	d37fb8bf1f31	TEST – KAÇIŞ SİMÜLASYONU 105.B – İniş Pisti 2 \n\n AÇIK TESPİT EDİLDİ: Çit ve konteynerler, gardiyanların iniş pistine devriyesini engelliyor. Alanın tamamında devriye ya da tarama yapılamıyor.
+1278	Text.InmateHint.Anomaly.B	6c052cadb604	TEST – KAÇIŞ SİMÜLASYONU 23.A – İniş Pisti 1 \n\n Kapılar kilitli. Kaçak Eşya Dedektörleri etkin. Çit durumu: normal. \n\nAlan güvenli. Gardiyan devriyesine gerek yok.
+1280	Text.Menu.GameTypeExplained.Public	497086b1fb09	Herkes oyununu görüp katılabilir.
+1281	Text.Menu.GameTypeExplained.Private	44ab7fc6e27a	Oyunun herkese açık görünmez. Kimi davet edeceğini ve kimin oynayacağını sen belirlersin.
+1282	Text.Menu.GameTypeExplained.Local	2c20e44bd45c	Yalnızca bölünmüş ekranda oyna. Oyunun herkese açık olarak ya da çevrim içi arkadaşlarına görünmez.
+1284	Text.Saving.ManualTitle	e23216d7b519	MANUEL KAYIT
+1285	Text.Saving.ManualBody	2d6091223371	Kayıt şu an MANUEL olarak ayarlı. \n\nKaydetmek istediğinde hücrendeki yatağı kullan. Kayıt için yalnızca kendi yatağını kullanabilirsin. Oyundan çıkarken kaydedilmemiş veriler kaybolur.
+1286	Text.Saving.AutoTitle	d5565d2bf024	OTOMATİK KAYIT
+1287	Text.Saving.AutoBody	9c351b3b2226	Kayıt şu an OTOMATİK olarak ayarlı. \n\nOyun her program diliminin başında ve duraklatma menüsünden hapishaneden çıkarken otomatik olarak kaydedilir.
+1288	Text.UI.BedInteraction.Body	b09a678fb1ce	Mevcut ilerlemeni kaydetmek istiyor musun?
+1289	Text.UI.BedInteraction.Header	ed7bdb4d22b2	OYUNU KAYDET
+1290	Text.Menu.OkToExitNoSave	6b3ca8985502	Çıkmak istediğine emin misin? Kaydedilmemiş ilerleme kaybolacak
+1291	Text.UI.SaveExplanation.Header	8e942f071a3c	KAYIT AYARI
+1292	Text.Saving.OffBody	9234844558e4	Çevrim içi çok oyunculu oyunda misafir olarak kayıt ayarın varsayılan olarak KAPALI. \n\nKaydı açarsan bir kayıt yuvası seç; böylece daha sonra tek başına oynarken ya da yeni bir çok oyunculu oturum başlatırken ilerlemene devam edebilirsin.
+1293	Text.Saving.OffTitle	f9381321bb99	KAYIT KAPALI
+1296	Text.Menu.NewUnlockPopUp.Title	80f2518e537f	Tekrar Hoş Geldin, Kaçak!
+1297	Text.Menu.NewUnlockPopUp.Body	deb1fdcb86c9	Manuel kayıt özelliği eklendi! Ayarlar menüsünden açabilirsin. \n\nAna oyun hapishaneleri artık sabıka kaydındaki eski 'anahtar' sistemi yerine farklı kaçış sayısıyla açılıyor.
+1298	Text.Menu.NewUnlockPopUp.Important	055881ac6763	Önemli!
+1299	Text.Menu.NewUnlockPopUp.Features	103fbc14241c	Manuel Kayıt ve Kilit Açma Değişiklikleri
+1302	Text.Menu.RobinsonAvailable.Title	7d44e49909bb	Robinson'un Dönüşü
+1303	Text.Menu.RobinsonAvailable.Body	093b0f303c68	Eğitim hapishanesi Precinct 17'nin yıldızı Robinson artık Center Perks 2.0'da içeri tıkılmış durumda. Sınırdan kaçışlar hakkında her şeyi öğrenmek için ona bir uğra! Sana özgürlüğe kazarak, delerek ve keserek nasıl ulaşacağını öğretecek!
+1306	Text.Difficulty.Easy	27e88b861fa9	KOLAY
+1307	Text.Difficulty.Medium	7c48dd672a68	ORTA
+1308	Text.Difficulty.Hard	0e24076baf99	ZOR
+1309	Text.FE.KeysRemaining	1dd879714c2d	Bu hapishaneyi açmak için $keys farklı kaçış daha tamamla!
+1310	Text.FE.KeyRemaining	4fcc035ccde0	Bu hapishaneyi açmak için $keys farklı kaçış daha tamamla!
+1311	Text.Menu.Escapes	42547366a65c	KAÇIŞLAR
+1313	Text.Robinson.Favour.Digging	bf2bc5c90fac	Kazı
+1314	Text.Robinson.Favour.Chipping	429dd6aab35d	Duvar Delme
+1315	Text.Robinson.Favour.Cutting	420c56554c57	Çit Kesme
+1317	Text.Cutscene.Perks.Intro.L	86bfae8ff36c	Pssssst!
+1318	Text.Cutscene.Perks.Intro.M	2905ef472db5	Adım Robinson…
+1319	Text.Cutscene.Perks.Intro.N	44e64b97450e	Buradan kaçmak için birkaç fikrim var…
+1320	Text.Cutscene.Perks.Intro.O	68347b5dd9e5	Benim küçük planımda yer almak istersen gel beni bul
+1321	Text.Cutscene.Perks.Intro.P	e05eb30002e0	Karar senin
+1322	Text.Cutscene.Perks.Intro.Q	80998443fcce	Şimdi, gitsen iyi olur
+1324	Text.Robinson.Chipping.Title0	e52783ad64ed	Duvar Delme Rehberi
+1325	Text.Robinson.Chipping.Title1	4b885c9805d1	Duvar Delme Rehberi 1. Kısım
+1326	Text.Robinson.Chipping.Desc	4d664fe96d76	İlk iş. Talimatlara uyabildiğinden emin olmak istiyorum… Haritanda bir yeri işaretledim; okuman için duvara bir not bıraktım. Yeşil oku takip edip nota git, bir göz at, sonra bana geri dön.
+1327	Text.Robinson.Chipping.FirstObjective	251c04643ab8	Mor kapılardan geç ve Robinson'un notunu oku
+1328	Text.Robinson.Chipping.FirstObjectiveAlt	3d4ca3b68bdc	Robinson'un bıraktığı notu oku
+1329	Text.Robinson.Chipping.SecondObjective	10e60a696939	Robinson'a dön
+1330	Text.Robinson.Chipping.Title2	e8187fb2a917	Duvar Delme Rehberi 2. Kısım
+1331	Text.Robinson.Chipping.Part2.Desc	751bbdb3e58c	Alet Sapı olmazsa olmaz bir malzeme; Kürek ve Kazma üretmek için kullanılabilir.\n\nÜretim malzemeleri bulmak için masaları talan etmeye alışman lazım. Malzemeleri bul, bir Alet Sapı üret, sonra bana geri dön.
+1332	Text.Robinson.Chipping.ThirdObjective	3b4d05c881da	$QuestGiver için üret: $ItemToCraft
+1333	Text.Robinson.Chipping.FourthObjective	342c622fb59f	Üretim menüsünü açmak için [X] tuşuna bas ve $QuestGiver için üret: $ItemToCraft
+1334	Text.Robinson.Chipping.Title3	657ef27f8b4a	Duvar Delme Rehberi 3. Kısım
+1335	Text.Robinson.Chipping.Part3.Desc	bf4b9134bcfc	Bir Alet Sapı'nı Levye ve Koli Bandıyla birleştirip kazmanın en basit hali olan Çürük Kazma'yı yapabilirsin. Bir tane üretmen için toplayacağın birkaç malzeme daha sakladım…\n\nÇürük Kazma'yı aldığında, haritana duvar delmeye başlamak için en mükemmel yeri işaretleyeceğim!
+1336	Text.Robinson.Chipping.FifthObjective	62ed3a6f24f5	Üret: $ItemToCraft1
+1337	Text.Robinson.Chipping.SixthObjective	69e343382a97	Hedef duvarı del
+1338	Text.Robinson.Chipping.SeventhObjective	10e60a696939	Robinson'a dön
+1339	Text.Robinson.Chipping.Title4	61ab64ddd9e0	Duvar Delme Rehberi 4. Kısım
+1340	Text.Robinson.Chipping.Part4.Desc	ff67cc948bd4	Aletler ek parçalar eklenerek Çürük'ten Hafif'e, oradan da Sağlam'a yükseltilebilir. Bir aleti nasıl yükselteceğini görmek için üretim menüne bakmayı unutma! \n\nDuvar delmek için mütevazı Tornavida gibi başka eşyalar da kullanılabilir. Alman için masama bir tane koydum; onunla o duvarı nihayet delip geçebilmelisin. Dışarıda bol şans!
+1341	Text.Robinson.Chipping.EighthObjective	863ed86f21d5	Hedef duvarı Tornavidayla del
+1342	Text.Robinson.Chipping.NinthObjective	0f430cb7320c	Kaç!
+1343	Text.Robinson.Chipping.TenthObjective	5f74326afc4c	Robinson'un masasından al: $ItemToGet
+1346	Text.Robinson.Cutting.Title0	05e69acb1605	Çit Kesme Rehberi
+1347	Text.Robinson.Cutting.Title1	4389592bb744	Çit Kesme Rehberi 1. Kısım
+1348	Text.Robinson.Cutting.Desc	7a1ef32de422	Asıl işe girişmeden önce sana görev emanet edebileceğimden emin olmak istiyorum. Haritanda bir yeri işaretledim; okuman için bir not bıraktım. Yeşil oku takip edip nota git, bir göz at, sonra bana geri dön.
+1349	Text.Robinson.Cutting.FirstObjective	251c04643ab8	Mor kapılardan geç ve Robinson'un notunu oku
+1350	Text.Robinson.Cutting.FirstObjectiveAlt	3d4ca3b68bdc	Robinson'un bıraktığı notu oku
+1351	Text.Robinson.Cutting.SecondObjective	10e60a696939	Robinson'a dön
+1352	Text.Robinson.Cutting.Title2	39f70618e329	Çit Kesme Rehberi 2. Kısım
+1353	Text.Robinson.Cutting.Part2.Desc	3382679e2732	Çitler genelde gözetleme kulelerinden çok net görünür. Kesme işini gece karanlığın örtüsü altında yapmak avantajlıdır. Gardiyanlar hücrende olmadığını fark eder, o yüzden bir Yatak Mankeni üretmek iyi bir önlemdir. \n\nHaritana bak; Yatak Mankeni üretmen için bulacağın birkaç malzeme sakladım. Bir tane yaptığında yatağına yerleştir…
+1354	Text.Robinson.Cutting.ThirdObjective	342c622fb59f	Üretim menüsünü açmak için [X] tuşuna bas ve $QuestGiver için üret: $ItemToCraft
+1355	Text.Robinson.Cutting.FourthObjective	708c5a7c9cf0	Yatak Mankenini yatağına yerleştir
+1356	Text.Robinson.Cutting.Title3	8b3e2eabee9c	Çit Kesme Rehberi 3. Kısım
+1357	Text.Robinson.Cutting.Part3.Desc	e9468689ed1f	Bu gardiyanları kandırır! Şimdi Çürük Tel Makası üretme vakti. Aletler ek parçalar eklenerek Çürük'ten Hafif'e, oradan da Sağlam'a yükseltilip güçlendirilebilir. Her yükseltme aletin etkinliğini ve dayanıklılığını artırır. Bir aleti nasıl yükselteceğini görmek için üretim menüne bakmayı unutma!
+1358	Text.Robinson.Cutting.FifthObjective	62ed3a6f24f5	Üret: $ItemToCraft1
+1359	Text.Robinson.Cutting.SixthObjective	10e60a696939	Robinson'a dön
+1360	Text.Robinson.Cutting.Title4	0497f0dd2e7d	Çit Kesme Rehberi 4. Kısım
+1361	Text.Robinson.Cutting.Part4.Desc	7b581786cea2	Bu kaçış için ışıklar sönene kadar beklemen gerekecek ama önce Akşam Sayımı'na gitmeyi SAKIN unutma! Bu planı uygulama vakti geldiğinde haritanı ve günlüğünü güncelleyeceğim.\n\nSen sadece talimatlarıma uy, kısa sürede dışarıdasın!...
+1362	Text.Robinson.Cutting.SeventhObjective	c310132df1a1	Diğer talimatlar için Akşam Sayımı'nı bekle
+1363	Text.Robinson.Cutting.EighthObjective	1e7d65f7b263	Akşam Sayımı'na katıl
+1364	Text.Robinson.Cutting.NinthObjective	5f74326afc4c	Robinson'un masasından al: $ItemToGet
+1365	Text.Robinson.Cutting.TenthObjective	1885157c2fad	Sınır çitine git
+1366	Text.Robinson.Cutting.EleventhObjective	c788da31f2ca	Sayımın bitmesini bekle…
+1367	Text.Robinson.Cutting.TwelfthObjective	174d142e65d0	Hücreye Dönüş süresinin bitmesini bekle…
+1368	Text.Robinson.Cutting.ThirtheenthObjective	4266843c1503	Hedef çiti kes
+1369	Text.Robinson.Cutting.FourteenthObjective	0f430cb7320c	Kaç!
+1370	Text.Robinson.Cutting.FifthteenthObjective	311cf3d517de	$DeliverTo1 adlı kişiye teslim et: $ItemToCraft1
+1373	Text.Robinson.Digging.Title0	ffafc10129f7	Kazı Rehberi
+1374	Text.Robinson.Digging.Title1	4b31e4b0eed1	Kazı Rehberi 1. Kısım
+1375	Text.Robinson.Digging.Desc	1915a8638b98	Tırnaklarının arasına çamur kaçmaya başlamadan önce sana küçük bir görevim var… Haritanda bir yeri işaretledim; okuman için bir odaya not bıraktım. Yeşil oku takip edip nota git, bir göz at, sonra bana geri dön.
+1376	Text.Robinson.Digging.FirstObjective	251c04643ab8	Mor kapılardan geç ve Robinson'un notunu oku
+1377	Text.Robinson.Digging.FirstObjectiveAlt	3d4ca3b68bdc	Robinson'un bıraktığı notu oku
+1378	Text.Robinson.Digging.SecondObjective	10e60a696939	Robinson'a dön
+1379	Text.Robinson.Digging.Title2	a1dc50c20757	Kazı Rehberi 2. Kısım
+1380	Text.Robinson.Digging.Part2.Desc	621a1e4a9d04	Tünel kazmak bir sürü toprak demek… Ya da gardiyanların deyişiyle 'delil'. Tünel kazacaksan önce çıkan toprağı nasıl saklayacağını bilmen lazım!\n\nMasamda biraz Toprak var, lütfen ondan kurtul. Klozete atıp sifonu çekmek garanti yoldur.
+1381	Text.Robinson.Digging.ThirdObjective	4e57b01c0244	$QuestGiver adlı mahkûmun eşyasını yok et: $ItemToDestroy
+1382	Text.Robinson.Digging.Title3	206cfb3c27b3	Kazı Rehberi 3. Kısım
+1383	Text.Robinson.Digging.Part3.Desc	33c2b169ec76	Sırada olmazsa olmaz bir malzeme üretmek var… Alet Sapı. Kürek ve Kazma üretmek için kullanılabilir.\n\nÜretim malzemeleri bulmak için masaları talan etmeye alışman lazım. Malzemeleri bul, bir Alet Sapı üret, sonra bana geri dön.
+1384	Text.Robinson.Digging.FourthObjective	342c622fb59f	Üretim menüsünü açmak için [X] tuşuna bas ve $QuestGiver için üret: $ItemToCraft
+1385	Text.Robinson.Digging.Title4	95c422b73234	Kazı Rehberi 4. Kısım
+1386	Text.Robinson.Digging.Part4.Desc	126de66db8d3	Harika iş; şimdi bir alet sapını küreğin en basit hali olan Çürük Kürek'e dönüştüreceksin. Bir kez daha, bulman için masalara birkaç malzeme koydum! Çürük Kürek'i aldığında kazmaya başlama vakti gelmiş demektir!
+1387	Text.Robinson.Digging.FifthObjective	62ed3a6f24f5	Üret: $ItemToCraft1
+1388	Text.Robinson.Digging.SixthObjective	f5d1f55ba349	Hedef karede bir delik kaz
+1389	Text.Robinson.Digging.SeventhObjective	10e60a696939	Robinson'a dön
+1390	Text.Robinson.Digging.Title5	c67b58eb0b81	Kazı Rehberi 5. Kısım
+1391	Text.Robinson.Digging.Part5.Desc	c00bf2deab3b	Aletler ek parçalar eklenerek Çürük'ten Hafif'e, oradan da Sağlam'a yükseltilip güçlendirilebilir. Her yükseltme aletin etkinliğini ve dayanıklılığını artırır. Bir aleti nasıl yükselteceğini görmek için üretim menüne bakmayı unutma! \n\nMasamda bir Sağlam Kürek var; onu al ve o tüneli kazmaya devam et!
+1392	Text.Robinson.Digging.EighthObjective	f5d1f55ba349	Hedef karede bir delik kaz
+1393	Text.Robinson.Digging.NinthObjective	ce4291e463ff	Tüneli kazmaya devam et…
+1394	Text.Robinson.Digging.TenthObjective	10e60a696939	Robinson'a dön
+1395	Text.Robinson.Digging.Title6	8640d26c2f34	Kazı Rehberi 6. Kısım
+1396	Text.Robinson.Digging.Part6.Desc	2e8a85a04138	Görünüşe göre desteksiz bir tünelin sınırına ulaştın... Tüneli desteklemek ve daha fazla kazabilmek için bir Tahta Destek üretmen lazım. Tünel uzadıkça daha çok Tahta Destek gerekir!\n\nTahta Destek yapman için buralara biraz Tahta koydum. Ürettiğinde gidip tünele yerleştir!
+1397	Text.Robinson.Digging.EleventhObjective	e5c484591fbd	Üret: $ItemToCraft2
+1398	Text.Robinson.Digging.TwelfthObjective	c023ce87fed6	Tahta Desteği hedef kareye yerleştir
+1399	Text.Robinson.Digging.ThirteenthObjective	10e60a696939	Robinson'a dön
+1400	Text.Robinson.Digging.Title7	285e930fd952	Kazı Rehberi 7. Kısım
+1401	Text.Robinson.Digging.Part7.Desc	590b6221aaf9	Kazının temellerini kavramışa benziyorsun… sap'ını yakaladın diyelim… Masamda senin için son bir Sağlam Kürek ve bir Enerji İçeceği var. \n\nO Enerji İçeceği son hamleyi yapıp buradan kaçman için gereken Enerjiyi verir! Bol şans!
+1402	Text.Robinson.Digging.FourteenthObjective	ce4291e463ff	Tüneli kazmaya devam et…
+1403	Text.Robinson.Digging.FifteenthObjective	2827e74a2144	Hedef karede kaz
+1404	Text.Robinson.Digging.SixteenthObjective	0f430cb7320c	Kaç!
+1405	Text.Robinson.Digging.SeventeenthObjective	5f74326afc4c	Robinson'un masasından al: $ItemToGet
+1406	Text.Robinson.Digging.EighteenthObjective	b86c347741ed	Robinson'un masasından Sağlam Kürek'i ve Enerji İçeceği'ni al
+1409	Text.Robinson.Intro.Title1	4192cc701a85	Senin şerefine, Bay Robinson
+1410	Text.Robinson.Intro.Desc	347a7e5392da	Eh… Yine yakalandım… ama dert etme, böyle bir yerden kaçmak için kafamda her zaman bir sürü fikir vardır. \n\n Ankesörlü telefonlardan bir hapishanedeki özel kaçışlar için ipucu satın alabilirsin ama benim uzmanlık alanım sınırdan kaçışlar. Kaçmak hakkında biraz bir şeyler öğrenmeye ne dersin? Hangi kaçış yöntemiyle ilgilendiğini söylemen yeter…
+1411	Text.Robinson.TalkTo.Objective	6b802f3db6dd	Robinson'la konuş
+1414	Console.Menu.SplitScreenAvilable	97bcbc64ae2c	Katılmak isteyen diğer yerel oyuncular [IN=UI_Submit] tuşuna bassın…
+1415	Console.Menu.SplitScreenAvilablePauseScreen	62b6357012a7	Oyuna devam edin, ardından katılmak isteyen diğer yerel oyuncular [IN=UI_Submit] tuşuna bassın…
+1416	Text.Menu.SplitScreenAvilablePauseScreenAlt	171077b90b2f	Katılmak isteyen diğer yerel oyuncular oyun içinde [IN=UI_Submit] tuşuna bassın…
+1418	Text.Menu.ConsolodatedDLCDescription	78b4cc57b871	The Escapists 2'nin heyecan verici ek içerikleriyle kaçış becerilerini sına! Gezici bir sirkten bir diktatörlük rejimine, yepyeni kaçışlar, ek eşyalar ve yeni kişiselleştirmeler seni bekliyor!
+1421	Text.Menu.PasswordDialogTitle	8cfe20dcdbf5	Şifre Gerekli
+1422	Text.Menu.PasswordDialogBody	636b1eb3b629	Lütfen lobinin şifresini gir:
+1423	Text.Menu.PasswordDialogPlaceholder	e7cf3ef4f17c	Şifre
+1424	Text.Menu.PasswordPlaceholder	a4a3dc943aa0	Şifre (isteğe bağlı)
+1425	Text.Menu.GameTypeExplained.Public_PC	9cfa644f8556	Şifre koymazsan herkes oyununu görüp katılabilir; koyarsan katılmak için şifreye ihtiyaçları olur.
+1426	Text.Menu.WrongPasswordTitle	c5bbcc0e55be	Yanlış Şifre Girildi
+1427	Text.Menu.WrongPasswordBody	6b1cc85b9740	Şifre yanlıştı, lütfen tekrar dene.
+1428	Text.Menu.PasswordDialog	8cfe20dcdbf5	Şifre Gerekli

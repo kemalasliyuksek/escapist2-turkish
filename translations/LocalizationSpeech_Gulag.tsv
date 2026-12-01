@@ -1,0 +1,5 @@
+row	id	en_sha	tr
+2	&Text.Guards.RollCallStart	ac8c38018b0e	Herkese merhaba!
+3	Text.Escape.Trash.TooManyPlayers	e16771e78883	Bunu ancak tek başıma yapabilirim!
+4	Text.Escape.Jeep.TooFewPlayers	59b799cc6beb	Bunu tek başıma yapamam…
+5	Text.Escape.Jeep.ProximityDialogue	8372570dd0c4	Kaçmak için herkesin burada olması lazım!

@@ -1,0 +1,35 @@
+row	id	en_sha	tr
+3	&Text.Guards.RollCallStart	4bd4d2e8213c	Her şey yolunda mı, canlarım?
+4	Text.Escape.Motorbike.TooManyPlayers	61736ab714f4	Motosiklette sadece tek kişilik yer var!
+5	Text.Escape.Motorbike.Interact	b0784e5adee6	Motosikleti Tamir Et
+6	&Text.Guards.RollCallStart	f6d9599910a9	Eğlence başlasın!
+7	&Text.Guards.RollCallStart	757aabc37fdd	Günün en sevdiğim saati!
+8	&Text.Guards.RollCallStart	4934c3b65d80	Ne güzel bir topluluk!
+9	Text.Escape.Glider.Stage3.Succeed	fdfe97241e6d	Sonunda, süzülüp gitme vakti!
+10	&Text.Guards.RollCallStart	58c4b3abc5de	Merhaba canlarım!
+11	&Text.Guards.RollCallStart	ac8c38018b0e	Herkese merhaba!
+12	&Text.Guards.RollCallStart	4fb727b00bc8	Ooo, çok heyecanlıyım!
+13	Text.Escape.Glider.Stage1.Wrong	5c1adf72e6a7	Sanırım bir Yarım Planör İskeleti üretmem lazım
+14	Text.Escape.Glider.Stage2.Wrong	2a9fff342083	Sanırım bir Yarım Planör İskeleti daha üretmem lazım
+15	Text.Escape.Glider.TooFewPlayers	f8482235a4b2	Bu şeyi tek başıma uçuramam!
+16	Text.Escape.Glider.Stage1.Succeed	0ef21c49dd4d	Bir Yarım Planör İskeleti daha üretmem lazım
+17	&Text.Guards.RollCallMain	6307a2f8249c	Hava saldırısı sirenlerine aldırmayın, bozuklar
+18	&Text.Guards.RollCallMain	e28b0f031c3b	Devrimci tekniklerle sizi ıslah ediyoruz
+19	&Text.Guards.RollCallMain	ba6a6e7165ff	Lavabolar tuvalet değildir, her kimse o
+20	&Text.Guards.RollCallMain	ee42df3464bb	Potansiyelinizi kullanın
+21	&Text.Guards.RollCallMain	4220c1779e76	Müdür çok memnun
+22	&Text.Guards.RollCallMain	d4fce8873baf	Hepinizi takdir etmek istiyorum
+23	&Text.Guards.RollCallMain	2f84d98a32ca	Dış dünya acımasız bir yer
+24	&Text.Guards.RollCallMain	93ba5ea46fd3	Lütfen müdür hakkında artık şaka yapmayın
+25	&Text.Guards.RollCallStart	ec408d07ac5b	Bugün hepiniz HARİKA görünüyorsunuz!
+26	Text.Escape.Glider.Stage2.Succeed	cdefeff45585	Şimdi Planör Kaplaması'nı yapmalıyım
+27	&Text.Guards.RollCallStart	9767a8309a50	Ayyy, şu güzel küçük yüzlerinize bakın!
+28	Text.Escape.Glider.Stage3.Wrong	bb8ec73faa2d	Çıplak görünüyor, Planör Kaplaması'nı yapmalıyım
+29	Text.MotorbikeEscape.Stage01.Success	2dd32bb143bb	Harika! Artık buradan çıkabilirim…
+30	Text.Escape.Glider.ProximityDialogue	ec9e37530721	Gitmeden önce herkesin burada olması lazım!
+31	&Text.Guards.RollCallStart	57b771c5ebb4	Yine başlıyoruz millet!
+32	Text.MotorbikeEscape.Stage01.Wrong	af72912cba4e	Belki bu şeye güç vermek için bir Derme Çatma Roket İticisi üretebilirim?
+33	&Text.Guards.RollCallStart	1b4634c63a49	Ne güzel bir gün...
+34	&Text.Guards.RollCallStart	a8198bb42f9e	Bir dakikalığına dikkatinizi rica edebilirsek…
+35	Text.Escape.Glider.DestroyTiles	461eff18d370	Planörün çıkabilmesi için bu duvarları delmemiz lazım
+36	Text.Escape.Glider.Interact	04adda4ac0c7	Etkileşim

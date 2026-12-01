@@ -1,0 +1,256 @@
+row	id	en_sha	tr
+1	FE.ControllerText.01	be176b0015c4	Harita
+2	FE.ControllerText.02	d17ad9669326	Oyun Yönetimi
+3	FE.ControllerText.03	4cd548f3cc29	Saldır
+4	FE.ControllerText.04	4548f9248c22	Envanterde Gezin
+5	FE.ControllerText.05	758f487fe8e9	Envanter
+6	FE.ControllerText.06	c8af9ae37a48	Bırak
+7	FE.ControllerText.07	532fa4c184ff	Etkileşim/Kaldır (Basılı Tut)
+8	FE.ControllerText.08	c36d819e7bc6	Kullan
+9	FE.ControllerText.09	a00673166c01	Hedef Değiştir
+10	FE.ControllerText.10	ac59d88c386d	Hedefe Kilitlen
+11	FE.ControllerText.11	1503916a2ab2	İşaretle
+12	FE.ControllerText.12	6ecc3df6bffd	Hareket
+13	FE.ControllerText.13	25521701981e	İfadeler
+14	FE.ControllerText.14	4548f9248c22	Envanterde Gezin
+15	FE.ControllerText.15	211d0bb8cf4f	Blok
+16	Text.Dialog.AlreadyInThisGame	86f56fe8221f	UYARI
+17	Text.Dialog.AlreadyInThisGame.Body	765604b839c4	Zaten şu anki oyun oturumundasın.
+18	Text.Dialog.Gameplay.PlayersLeftDuringLoadBody	adfcd9878285	Sen yüklenirken herkesin bağlantısı koptu. Oynamaya devam etmek istiyor musun?
+19	Text.Dialog.Gameplay.PlayersLeftDuringLoadTitle	86f56fe8221f	UYARI
+20	Text.Dialog.Net.ConnectionLostNoPrompt	aeb6833883bb	Çevrim içi hizmetlerle bağlantın koptu.
+21	Text.Dialog.Net.ConnectionLostTitle	5541de951552	BAĞLANTI KOPTU
+22	Text.Dialog.Net.CreateRoom.CreateBody	91c9df8c7314	Oyun kuruluyor, lütfen bekle.
+23	Text.Dialog.Net.CreateRoom.CreateTitle	c4217843e63d	OYUN OLUŞTURULUYOR
+24	Text.Dialog.Net.CreateRoom.FailedBody	e7bc19f62cab	Bir ağ hatası oluştu. Lütfen internet bağlantını kontrol edip tekrar dene.
+25	Text.Dialog.Net.CreateRoom.FailedTitle	86f56fe8221f	UYARI
+26	Text.Dialog.Net.GoOnline.FailedBody	e7bc19f62cab	Bir ağ hatası oluştu. Lütfen internet bağlantını kontrol edip tekrar dene.
+27	Text.Dialog.Net.GoOnline.FailedTitle	86f56fe8221f	UYARI
+28	Text.Dialog.Net.GoOnline.StartBody	117d1b1c24f5	Sunuculara bağlanılıyor.
+29	Text.Dialog.Net.GoOnline.StartTitle	a0e1a519f04a	BAĞLANILIYOR
+30	Text.Dialog.Net.JoinRoom.FailedBody	8e46327ec4a4	Oyun oturumu dolu olduğu için katılamıyorsun.
+31	Text.Dialog.Net.JoinRoom.FailedTitle	86f56fe8221f	UYARI
+32	Text.Dialog.Net.JoinRoom.GameFull	8e46327ec4a4	Oyun oturumu dolu olduğu için katılamıyorsun.
+33	Text.Dialog.Net.JoinRoom.GameUnavailableBody	5d1652d735ca	Bu oturum artık mevcut değil.
+34	Text.Dialog.Net.JoinRoom.GettingInfoBody	3a51ae1f8b9d	Oyun bilgileri alınıyor, lütfen bekle.
+35	Text.Dialog.Net.JoinRoom.GettingInfoTitle	f3e47c7d4286	OYUN BİLGİLERİ ALINIYOR
+36	Text.Dialog.Net.JoinRoom.StartBody	b20fc31c20d0	Bağlanılıyor, lütfen bekle.
+37	Text.Dialog.Net.JoinRoom.StartTitle	a0e1a519f04a	BAĞLANILIYOR
+38	Text.Dialog.NetworkContinueOffline	6124ebad71bc	ÇEVRİM DIŞI DEVAM ET
+39	Text.Dialog.NetworkDisconnect	5541de951552	BAĞLANTI KOPTU
+40	Text.Dialog.NetworkDisconnect.Body	474e5c49183b	Çevrim içi hizmetlerle bağlantın koptu.
+41	Text.Dialog.NetworkDisconnect.PhotonGame.Body	474e5c49183b	Çevrim içi hizmetlerle bağlantın koptu.
+42	Text.Dialog.NetworkDisconnectDuringLoad	5d1652d735ca	Bu oturum artık mevcut değil.
+43	Text.Dialog.NetworkError	86f56fe8221f	UYARI
+44	Text.Dialog.NetworkError.Body	e7bc19f62cab	Bir ağ hatası oluştu. Lütfen internet bağlantını kontrol edip tekrar dene.
+45	Text.Dialog.NetworkFailedToConnect	e8580127d9e6	The Escapists 2 sunucusuna erişilemiyor, lütfen daha sonra tekrar dene https://www.team17.com/support/
+46	https://www.team17.com/support/"	4f1d95c01ac1	The Escapists 2 sunucusuna erişilemiyor. Biraz bekleyip tekrar dene. https://www.team17.com/support/
+47	Text.Dialog.NetworkKicked	bf2d9c68d989	Oyundan atıldın.
+48	Text.Dialog.NetworkQuit	cb2a495822a6	ANA MENÜ
+49	Text.Dialog.NetworkTimeOutDuringLoad	5d1652d735ca	Bu oturum artık mevcut değil.
+50	Text.Dialog.NoConnection	5541de951552	BAĞLANTI KOPTU
+51	Text.Dialog.NoConnection.Body	4f1d78a5b060	Lütfen çevrim içi hizmetlere bağlantını kontrol et.
+52	Text.Interaction.Add	676e21554952	[IN=UI_Submit] Ekle
+53	Text.Interaction.Buy	53f8255b029a	[IN=UI_Submit] Satın Al
+54	Text.Interaction.Drop	d1c2b9b21c08	[IN=UI_Drop] Basılı Tut: Bırak
+55	Text.Interaction.Equip	1eb0ad0558f8	[IN=UI_Submit] Kuşan
+56	Text.Interaction.Give	fbb155f9202a	[IN=UI_Submit] Ver
+57	Text.Interaction.Hide	8cad36dd49e4	[IN=UI_PutIntoHidden] Sakla
+58	Text.Interaction.Mould	86c2697dd14f	[IN=SecondaryInteraction] Kalıp Al
+59	Text.Interaction.Place	68232eb3e542	[IN=UI_Submit] Yerleştir
+60	Text.Interaction.Take	6e2185a3f4d6	[IN=UI_Submit] Al
+61	Text.Interaction.Use	73f914628c82	[IN=Use] Kullan
+62	Text.InviteNativeBody	c43066fa206d	Gel, The Escapists 2 oynayalım!
+63	Text.Leaderboards.FailedToRead	4b3330726ba2	LİDER TABLOSU HATASI
+64	Text.Leaderboards.FailedToRead.Body	50868b68865e	Lider Tablosu Verileri Alınamadı.
+65	Text.Leaderboards.Friends	bd104d1b98d0	Arkadaşlar
+66	Text.Leaderboards.MyScore	f145ddaa5f84	Skorum
+67	Text.Leaderboards.Overall	715b1458abbe	Genel
+68	Text.LeaderboardsGameType.Multiplayer	563370a7b0ef	Çok Oyunculu
+69	Text.LeaderboardsGameType.SinglePlayer	c2dd7913f0d5	Tek Oyunculu
+70	Text.LeaderboardsGameType.Versus	efd814c4b54d	Rekabet
+71	Text.Menu.Campaign.SetupOnlinePrisonFailed	beece284cb8a	Çevrim içi olunamadı. Bu kaydı çevrim dışı yüklemek ister misin?
+72	Text.Menu.Legend01	45ea95db6743	[IN=UI_Submit] SEÇ
+73	Text.Menu.Legend02	e77bf42bda5c	[IN=UI_Submit] SEÇ [IN=UI_Cancel] GERİ
+74	Text.Menu.Legend03	d450a751911a	[IN=UI_Submit] SEÇ [IN=UI_Cancel] GERİ [IN=UI_CycleLeft] [IN=UI_CycleRight] HAPİSHANE DEĞİŞTİR
+75	Text.Menu.Legend04	053b0f45a5fc	[IN=UI_Submit] SEÇ [IN=UI_Cancel] GERİ [IN=UI_PrevPage] [IN=UI_NextPage] SAYFA YUKARI/AŞAĞI
+76	Text.Menu.Legend05	ad82a7eede63	[IN=UI_Submit] SEÇ [IN=UI_Cancel] GERİ [IN=UI_CycleLeft] [IN=UI_CycleRight] SEKME DEĞİŞTİR
+77	Text.Menu.Legend02_PC	f5f56066bd5c	[IN=UI_Cancel] GERİ [IN=UI_Submit] SEÇ
+78	Text.Menu.Legend03_PC	3f72f26b4e6b	[IN=UI_Cancel] GERİ [IN=UI_Submit] SEÇ [IN=UI_CycleRight] HAPİSHANE DEĞİŞTİR
+79	Text.Menu.Legend04_PC	76302aaab21a	[IN=UI_Cancel] GERİ [IN=UI_Submit] SEÇ [IN=UI_PrevPage] [IN=UI_NextPage] SAYFA YUKARI/AŞAĞI
+80	Text.Menu.Legend05_PC	efdcded1e770	[IN=UI_Cancel] GERİ [IN=UI_Submit] SEÇ [IN=UI_CycleRight] SEKME DEĞİŞTİR
+81	Text.Menu.Legend06	806fda9d4685	[IN=Skip] GEÇ
+82	Text.Menu.Legend07	9a75faec8c92	[IN=UI_Submit] DEVAM ET
+83	Text.Menu.Legend08_PC	b6d06e5bbccf	[IN=UI_Cancel] GERİ [IN=UI_CycleLeft] [IN=UI_CycleRight] GÖSTERGEDE GEZİN [IN=UI_PrevPage] [IN=UI_NextPage] KAT YUKARI/AŞAĞI
+84	Text.Menu.Legend08	3b1824ea2499	[IN=UI_Cancel] GERİ [IN=UI_CycleLeft] [IN=UI_CycleRight] GÖSTERGEDE GEZİN [IN=UI_PrevPage] [IN=UI_NextPage] YAKINLAŞ/UZAKLAŞ
+85	Text.Menu.Legend09	e0e3fb1217e8	[IN=Pause] DEVAM ET
+86	Text.Menu.Legend10	45ea95db6743	[IN=UI_Submit] SEÇ
+87	Text.Menu.Legend11	753187355622	[IN=UI_Cancel] GERİ [IN=UI_Submit] SEÇ [IN=SecondaryInteraction] ONAYLA [IN=UI_CycleLeft] [IN=UI_CycleRight] SEKME DEĞİŞTİR
+88	Text.Menu.PressStart	b3e794a92efc	Başlamak için boşluk tuşuna bas.
+89	Text.UI.ShowCard	78bdcca4ea48	PROFİLİ GÖR
+90	Text.Menu.HoldToCraft	9cf7d0e2191e	[IN=UI_Submit] Basılı Tut
+91	Text.Interaction.Clone	09c8de02ae32	[IN=SecondaryInteraction] Kopyala
+92	Text.UI.Resolution	d4055fafa379	Çözünürlük
+93	Text.UI.ConfirmResolutionBody	d434d34ee705	Bu ayarları korumak istiyor musun? Geri alınıyor: %...
+94	Text.UI.ConfirmResolutionTitle	cf0c5b94a90d	GÖRÜNTÜ AYARLARI DEĞİŞTİ
+95	Text.UI.Shadows	2a19bdc09aa3	Gölgeler
+96	Text.UI.VSync	784de207526e	Dikey Senkronizasyon
+97	Text.UI.Windowed	3f26603a2748	Pencere Modu
+98	Text.UI.ShadowsOff	ca7981b46ecf	Kapalı
+99	Text.UI.ShadowsLow	f793de205ead	Düşük
+100	Text.UI.ShadowsMed	8e588cd18774	Orta
+101	Text.UI.ShadowsHigh	c4ebc6d4a583	Yüksek
+103	Text.Dialog.ControllerDisconnect	f29db3922c08	KUMANDA BAĞLANTISI KESİLDİ
+104	Text.Dialog.ControllerDisconnect.Body	09b5e91a54ac	Kumandanın bağlantısı kesildi. Lütfen kumandayı yeniden bağla ve devam etmek için [IN=UI_Submit] tuşuna bas.
+106	Text.RewiredInput.LeftMouseButton	a0b0cf417d0b	SOL TIK
+107	Text.RewiredInput.RightMouseButton	02cb6fa56275	SAĞ TIK
+108	Text.RewiredInput.MouseButton3	43607e6cd343	ORTA TIK
+109	Text.RewiredInput.Return	d50187dd170f	ENTER
+110	Text.RewiredInput.Backspace	6601c45c109e	BACKSPACE
+111	Text.RewiredInput.Space	7ed62da858e1	BOŞLUK
+112	Text.RewiredInput.Tab	125fd55e6b39	TAB
+113	Text.RewiredInput.ESC	42b4cd60e1d9	ESC
+114	Text.RewiredInput.LeftControl	df4936a75827	SOL CTRL
+115	Text.RewiredInput.RightControl	9236be9b1288	SAĞ CTRL
+116	Text.RewiredInput.LeftShift	005fd7e0d80b	SOL SHIFT
+117	Text.RewiredInput.RightShift	58fc11805c21	SAĞ SHIFT
+118	Text.RewiredInput.LeftAlt	5f3f52e00d8d	SOL ALT
+119	Text.RewiredInput.RightAlt	d2f746905412	SAĞ ALT
+120	Text.RewiredInput.LeftCommand	e193e8a1d975	SOL CMD
+121	Text.RewiredInput.RightCommand	df89176691c5	SAĞ CMD
+122	Text.RewiredInput.LeftWindows	0ab6d31a188c	SOL WIN
+123	Text.RewiredInput.RightWindows	d929d25c2d6a	SAĞ WIN
+124	Text.RewiredInput.AltGr	4ea58c95cd95	ALTGR
+125	Text.RewiredInput.Home	36e65c39f83b	HOME
+126	Text.RewiredInput.End	b891f9e2a696	END
+127	Text.RewiredInput.PageUp	e2cfd5e64984	PAGE UP
+128	Text.RewiredInput.PageDown	84a91b278a8e	PAGE DOWN
+129	Text.RewiredInput.Insert	014413c294c5	INSERT
+130	Text.RewiredInput.Delete	65daeb378bde	DELETE
+131	Text.RewiredInput.Print	2e2555ffe1dc	PRTSCN
+132	Text.RewiredInput.Break	b4534ebcc988	BREAK
+133	Text.RewiredInput.Pause	ca6456daeccf	PAUSE
+134	Text.RewiredInput.Clear	9cc3a043b6a9	CLEAR
+135	Text.RewiredInput.CapsLock	d2f9f713800f	CAPS LOCK
+136	Text.RewiredInput.ScrollLock	65c097ecb8e7	SCROLL LOCK
+137	Text.RewiredInput.NumLock	f50f2a71c476	NUM LOCK
+138	Text.RewiredInput.UpArrow	42cb4e6f8497	YUKARI OK
+139	Text.RewiredInput.DownArrow	d45b3383faf6	AŞAĞI OK
+140	Text.RewiredInput.LeftArrow	2cba9d25c1ea	SOL OK
+141	Text.RewiredInput.RightArrow	c4ce3c7ad82c	SAĞ OK
+142	Text.RewiredInput.Keypad0	81f6799a9bfb	NUM 0
+143	Text.RewiredInput.Keypad1	5f53edb2b0cf	NUM 1
+144	Text.RewiredInput.Keypad2	7fb048cd8cda	NUM 2
+145	Text.RewiredInput.Keypad3	45553d8e7fd3	NUM 3
+146	Text.RewiredInput.Keypad4	421aa105b13b	NUM 4
+147	Text.RewiredInput.Keypad5	f31dcc1647e3	NUM 5
+148	Text.RewiredInput.Keypad6	5d491cf47a88	NUM 6
+149	Text.RewiredInput.Keypad7	66cc300b2fa4	NUM 7
+150	Text.RewiredInput.Keypad8	d784c2057af5	NUM 8
+151	Text.RewiredInput.Keypad9	900821ff85ee	NUM 9
+152	Text.RewiredInput.Keypad.	cd20568d1663	NUM .
+153	Text.RewiredInput.Keypad/	5f4bf5611b04	NUM /
+154	Text.RewiredInput.Keypad*	eba7534b9bb2	NUM *
+155	Text.RewiredInput.Keypad-	063e7893e98b	NUM -
+156	Text.RewiredInput.Keypad+	497301386807	NUM +
+157	Text.RewiredInput.KeypadEnter	5e7d49633c9d	NUM ENTER
+158	Text.RewiredInput.Keypad=	c377b64219cc	NUM =
+159	Text.RewiredInput.F1	deae2d4d7585	F1
+160	Text.RewiredInput.F2	8e2de3335023	F2
+161	Text.RewiredInput.F3	7c96eb02cc97	F3
+162	Text.RewiredInput.F4	015b79134701	F4
+163	Text.RewiredInput.MouseWheel+	f17c5db16a18	Fare Tekerleği
+165	Text.Prison.Any	2b505597daa7	Herhangi
+166	Text.Prison.Custom	494ca78f7374	Özel
+168	Text.Tutorial.A_PC	d1ac5dc8bfb7	Bir sabah uyandım ve kendi kendime dedim ki: yeter artık. Çıkmak istiyordum. Buradan gitme vakti gelmişti. Yataktan kalktım ve [IN=Move_Vertical+], [IN=Move_Horizontal+], [IN=Move_Vertical-], [IN=Move_Horizontal-] tuşlarıyla masaya koştum.
+169	Text.Tutorial.G_PC	86d4df85e331	Kimse bakmıyorken [IN=UI_CycleLeft] ya da [IN=UI_CycleRight] ile Çoraplı Gürz'ü kuşandım. Buradan çıkma hırsıyla gözüm dönmüş halde [IN=CombatTargetting] ile hedefime kilitlendim, sonra onu bayıltmak için [IN=Attack] ile saldırdım!
+170	Text.Tutorial.K_PC	36ca10ccd511	Yaptıklarımı gizlemek için yanında durup [IN=PrimaryInteraction] tuşunu basılı tutarak Yatak Çarşafı'nı aldım. [IN=UI_CycleRight] ile kuşandım, sonra [IN=Use] tuşuna basıp hücre kapısının yanındaki parmaklıklara astım.
+171	Text.Tutorial.M_PC	2b6b9a04e43e	Enerjim tükenmek üzereydi ama neyse ki yemek vaktiydi. Yeşil Oku takip edip yemekhaneye gittim, [IN=Open] ile bir tepsi birinci sınıf lapa kaptım ve [IN=PrimaryInteraction] ile yerime oturdum.
+172	Text.Tutorial.S_PC	065f72a53ba9	[IN=PrimaryInteraction] tuşunu basılı tutarak masayı kaldırdım ve [IN=PrimaryInteraction] tuşuna basıp havalandırmanın altındaki işaretli yere koydum.
+173	Text.Tutorial.Y_PC	6035fdae5023	Yangın hortumuyla kapışmışım gibi ter içinde, [IN=UI_CycleRight] ile Kürek'imi kuşandım ve [IN=Use] ile deli gibi kazmaya başladım; hem de kapının tam önünde!
+175	Text.OnlineState.Ingame_Public	588da9a2f702	Herkese Açık Oyun
+176	Text.OnlineState.Ingame_Private	b84ee7f2e783	Özel Oyun
+177	Text.OnlineState.Ingame_Menus	12a75bdfb7bb	Menülerde
+179	Text.HowToPlay.Inventory_PC	4285b6c64717	Envanterinde gezinmek için [IN=HUD_CycleRight]. Kuşanmak istediğin eşyayı seç. Kuşanılan eşyalar kullanılabilir ya da atılabilir.
+180	Text.HowToPlay.Combat_PC	8d59a6acda3c	Saldırmak için [IN=Attack], blok için [IN=Block], hedef almak için [IN=CombatTargetting], hedefler arasında geçiş için [IN=CombatTarget_Next]
+182	Text.Menu.Legend12_PC	ba743f3300fe	[IN=UI_Cancel] ÇIK [IN=UI_Submit] SEÇ
+183	Text.Menu.Legend12	8c743282eb25	[IN=UI_Submit] SEÇ [IN=UI_Cancel] Çık
+184	Text.Menu.NoGamesAvailable	33842a466a3a	Şu an katılabileceğin oyun yok
+186	Text.UI.Keyboard	c2c4510ce47e	Fare ve Klavye
+187	Text.UI.KeyboardAndPad	4074d08a946c	Fare, Klavye ve Kumanda
+188	Text.UI.DefaultControls	76549ea1645f	Kontrol Girişi
+190	Text.UI.Blur	cd83e6731d2b	Bulanıklık
+192	Text.RewiredAction.OpenMainMap	be176b0015c4	Harita
+193	Text.RewiredAction.MoveMap_HorizontalRight	f1c2cea55f71	Haritayı Sağa Kaydır
+194	Text.RewiredAction.MoveMap_HorizontalLeft	aa19c0affa29	Haritayı Sola Kaydır
+195	Text.RewiredAction.MoveMap_VerticalDown	2b0ac712bcee	Haritayı Aşağı Kaydır
+196	Text.RewiredAction.MoveMap_VerticalUp	9821eac5a1c3	Haritayı Yukarı Kaydır
+197	Text.RewiredAction.ZoomIn	9c7234b7eb4e	Haritayı Yakınlaştır
+198	Text.RewiredAction.ZoomOut	0e8f2d831b78	Haritayı Uzaklaştır
+199	Text.RewiredAction.UpAFloor	6f54467ab392	Haritada Üst Kat
+200	Text.RewiredAction.DownAFloor	5004d985bd41	Haritada Alt Kat
+201	Text.RewiredAction.CycleFilter1	5d8d81efac21	Harita Göstergesini Aç/Kapat
+202	Text.RewiredAction.Alternate_Key1Alt_Up	3663abd576f2	Mini Oyun Sol
+203	Text.RewiredAction.Alternate_Key2Alt_Down	8467dd9e3167	Mini Oyun Sağ
+204	Text.RewiredAction.PrimaryKey	033866b8f5da	İş Eylemi
+205	Text.RewiredAction.Move_HorizontalRight	338f0879bcb2	Sağa Git
+206	Text.RewiredAction.Move_HorizontalLeft	4f165b969549	Sola Git
+207	Text.RewiredAction.Move_VerticalDown	b58330ac2505	Aşağı Git
+208	Text.RewiredAction.Move_VerticalUp	1359626e7b69	Yukarı Git
+209	Text.RewiredAction.Use	c36d819e7bc6	Kullan
+210	Text.RewiredAction.Pickup	987da7150a9d	Yerden Al
+211	Text.RewiredAction.Open	ed077f3d8125	Aç
+212	Text.RewiredAction.Close	7d9eb7acb13e	Kapat
+213	Text.RewiredAction.PrimaryInteraction	8e108b93eb88	Birincil Etkileşim
+214	Text.RewiredAction.SecondaryInteraction	33c8454bcb98	İkincil Etkileşim
+215	Text.RewiredAction.TertiaryInteraction	056795aaa414	Üçüncül Etkileşim
+216	Text.RewiredAction.StopInteraction	7a3248d0b779	Etkileşimi Durdur
+217	Text.RewiredAction.Tag	1503916a2ab2	İşaretle
+218	Text.RewiredAction.Attack	4cd548f3cc29	Saldır
+219	Text.RewiredAction.Block	211d0bb8cf4f	Blok
+220	Text.RewiredAction.CombatTargetting	978354db0c00	Hedef Al
+221	Text.RewiredAction.OpenIngameMenu	18565fdf76ea	Oyuncu Menüsü
+222	Text.RewiredAction.EmoteCategory1	7e3dab441566	İfade 1
+223	Text.RewiredAction.EmoteCategory2	f8f8491eff5a	İfade 2
+224	Text.RewiredAction.EmoteCategory3	7d06fcac94d4	İfade 3
+225	Text.RewiredAction.EmoteCategory4	aa42ff4cf99a	İfade 4
+226	Text.RewiredAction.Chat	460b3a7da007	Sohbet
+227	Text.RewiredAction.Walk	86bbd624e8c4	Yavaş Yürü
+228	Text.RewiredAction.HUD_CycleRight	758f487fe8e9	Envanter
+229	Text.RewiredAction.UI_Drop	c8af9ae37a48	Bırak
+230	Text.RewiredAction.HUD_HotKeySlot1	df27398427d3	Envanter 1
+231	Text.RewiredAction.HUD_HotKeySlot2	3b3743ec6c83	Envanter 2
+232	Text.RewiredAction.HUD_HotKeySlot3	17ecc6c15565	Envanter 3
+233	Text.RewiredAction.HUD_HotKeySlot4	97e55078f6b8	Envanter 4
+234	Text.RewiredAction.HUD_HotKeySlot5	84808dea47bd	Envanter 5
+235	Text.RewiredAction.HUD_InventoryToggle	b71636e9a283	Envanter 6
+236	Text.RewiredAction.Hotkey_Journal	43b7c75d56f0	Günlük
+237	Text.RewiredAction.Hotkey_CraftingMenu	000b821603b6	Üretim
+239	Text.ControlsRemapping.RemapDialogTitle	46fa1d4b046c	TUŞ ATAMA
+240	Text.ControlsRemapping.RemapDialogBodyLHS	69f6a3764344	Şu eylem için bir tuşa bas: [
+241	Text.ControlsRemapping.RemapDialogBodyRHS	cfae0d4248f7	]
+242	Text.ControlsRemapping.ApplyRemapErrorDialogTitle	9d2746bbe4bc	Uyarı: Eksik tuş atamaları!
+243	Text.ControlsRemapping.ApplyRemapErrorDialogBody	ee70cb4bb96a	Tüm eylemlere tuş atamadın. Lütfen tüm eylemlerin atandığından emin olup tekrar dene.
+245	Text.UI.BackgroundVideo	18353e4cec47	Ana Menü Arka Plan Videoları
+247	Text.HowToPlay.CraftMenu_PC	5067b27366b8	Aletler ve silahlar gibi eşyalar, hapishanede bulduğun eşyalardan üretilebilir. Üretim menünü [IN=Hotkey_CraftingMenu] ile aç.
+248	Text.Menu.Streamers	81c7e302c312	Yayıncılar (etkinleşmesi için RASTGELE'ye bas)
+249	Text.Menu.ProfanityFilter	82f69fca722b	Küfür Filtresi
+251	Text.Menu.ControlInputHelpTitle	2c8040f22cd5	1. OYUNCU KONTROL AYARLARI
+252	Text.Menu.ControlInputHelpBody	453fb3e90651	‘Fare, Klavye ve Kumanda’ etkinken 1. Oyuncu hem fare ve klavyeyi HEM DE bağlı bir kumandayı kullanarak oynayabilir.\n\n‘Yalnızca Fare ve Klavye’ etkinken 1. Oyuncu fare ve klavyeyle sınırlı kalır. Bağlı bir kumandadaki herhangi bir tuşa basmak oyuna, bu kumandayla oynayacak ikinci bir yerel oyuncu ekler.
+253	Text.UI.Keyboard	bc9e118e5155	Yalnızca Fare ve Klavye
+254	Text.UI.DefaultControls	fd8f5329f093	1. Oyuncu Kontrolleri
+256	Text.Menu.DLC	d3387a15055f	DLC
+257	Text.Menu.NewDLC	d69f545b6719	Yeni DLC Mevcut
+258	Text.Menu.DLCName01	d78e253693f0	The Glorious Regime
+259	Text.Menu.DLCDescription01	b33aed3f039a	Şanlı Önder'in kapsamlı propaganda kampanyası, bir zamanlar mutlu ve özgür olan bu yerin sakinlerinin beynini yıkayıp onları dünyanın en büyük, en müreffeh ulusunda yaşadıklarına inandırdı. Ama sen öyle olmadığını biliyorsun…
+260	Text.Menu.DLCName02	9ecc46e3d8eb	Wicked Ward
+261	Text.Menu.DLCDescription02	66258d5ffa33	Bir zamanlar dinlenme ve şifa yeri olan bu duvarlar artık laboratuvarlara ve korkunç yaratıklara ev sahipliği yapıyor. Mahkûmlar üzerinde deney yapmak için mükemmel bir yer! Uyarayım… huzuru ölümsüz personel koruyor, koridorlarda da hayaletler dolaşıyor…
+262	Text.Menu.GoToStore	ad16dd84b3a8	MAĞAZAYA GİT
+263	Text.Menu.PrisonDLC	8d775c1f64a9	HAPİSHANELER
+264	Text.Menu.SeasonPassName	e64e6a4fad61	Sezon Bileti
+265	Text.Menu.SeasonPassDescription	a12ce23299e2	Sezon bileti ile The Escapists 2'nin heyecan verici ek içeriklerine eriş. Ek eşyalar, kişiselleştirmeler ve heyecan verici yeni kaçış yollarıyla dolu üç yeni hapishaneden kaçarak kaçış ustalığını sına!
+267	Text.Prison.DLC02	9ecc46e3d8eb	Wicked Ward
+269	Text.Menu.Legend02A	e77bf42bda5c	[IN=UI_Submit] SEÇ [IN=UI_Cancel] GERİ
+271	Text.Menu.SplitScreenAvilable	5a4e46537a81	Katılmak isteyen diğer yerel oyuncular [TICON=A_Icon] tuşuna bassın…
+272	Text.Menu.SplitScreenAvilablePauseScreen	2f9331f01d46	Oyuna devam edin, ardından katılmak isteyen diğer yerel oyuncular [TICON=A_Icon] tuşuna bassın…
+273	Text.Menu.SplitScreenAvilablePauseScreenAlt	cae9e2cdeaac	Katılmak isteyen diğer yerel oyuncular oyun içinde [TICON=A_Icon] tuşuna bassın…

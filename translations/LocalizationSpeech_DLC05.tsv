@@ -1,0 +1,89 @@
+row	id	en_sha	tr
+5	&Text.Guards.RollCallStart	39d1d54bc3c8	Gözler ileri!
+6	&Text.Guards.RollCallStart	ce938303eb2f	Kıpırdamayın!
+7	&Text.Guards.RollCallStart	b077f927c716	Kim konuşuyor?!
+8	&Text.Guards.RollCallStart	7a7a8e48fef7	Sıraya girin!
+9	&Text.Guards.RollCallStart	51ff6929d498	Artık bir istatistiksiniz!
+12	&Text.Guards.RollCallMain	ce23fb962daf	O pis parmaklarınızı vazolardan uzak tutun!
+13	&Text.Guards.RollCallMain	d6f4047beb25	Bu kadar tarihi bir yerde olduğunuz için şanslısınız
+14	&Text.Guards.RollCallMain	eb4cd36a3a8a	Bu bina sizden çok daha sert düşmanlarla başa çıktı
+15	&Text.Guards.RollCallMain	e99fa3776c65	O duvarları kimse geçemez
+16	&Text.Guards.RollCallMain	73c0994a07bf	O hendeğe bakmak bile dizanteri bulaştırır
+17	&Text.Guards.RollCallMain	dc0bd048163b	Sakın bir numara yapmaya kalkmayın…
+18	&Text.Guards.RollCallMain	bf090c1504ae	Uzun süre buradasınız!
+19	&Text.Guards.RollCallMain	615a5f556368	Bu tabloların bazıları sizin canınızdan daha değerli
+22	&Text.Inmates.GuardBanter	75411f1d93ad	O hendek leş gibi kokuyor
+23	&Text.Inmates.GuardBanter	c19b8504be1a	Bunun için sıkı çalıştım
+24	&Text.Inmates.GuardBanter	170dc01ac82d	Benim nöbetimde kimse kaçamaz
+25	&Text.Inmates.GuardBanter	0fe7161fbcf6	Dayak atmaktan sertifikam var
+26	&Text.Inmates.GuardBanter	56f834234dc3	O tablonun gizli bir anlamı var
+27	&Text.Inmates.GuardBanter	053e16cf5f54	Ben ondan daha iyisini boyarım
+28	&Text.Inmates.GuardBanter	696f9a6f555b	O vazolardan birinde kurabiye buldum
+29	&Text.Inmates.GuardBanter	88370738dacc	*O* en sevdiğim heykel, klasik!
+30	&Text.Inmates.GuardBanter	90f13d33ded2	Burada telefon çekmiyor
+31	&Text.Inmates.GuardBanter	b0659a6f08ef	Müdür WiFi kurdurmayı reddediyor
+32	&Text.Inmates.GuardBanter	648389a50455	Umarım bunlar sigortalıdır…
+33	&Text.Inmates.GuardBanter	66ee2f297bcc	Çatıda ayak sesleri duydum…
+34	&Text.Inmates.GuardBanter	754aeffce391	Müdürün tuvaleti gördüğüm en süslü şey…
+35	&Text.Inmates.GuardBanter	fdf2775dc341	Onlar klasik diyor, ben cafcaflı diyorum…
+36	&Text.Inmates.GuardBanter	2b5be11c89a3	Zeminler her yerde çöküyor
+37	&Text.Inmates.GuardBanter	8c22da504e30	Yukarıda süslü bir zırh var
+38	&Text.Inmates.GuardBanter	0b80d0c30413	O hendekte iğrenç şeyler yüzüyor
+39	&Text.Inmates.GuardBanter	d75a071dbf34	Bu bina bundan daha iyisini hak ediyor
+40	&Text.Inmates.GuardBanter	579c4f3ff9e4	Burası hakkında harika bir belgesel var
+41	&Text.Inmates.GuardBanter	cd6ac3aec4f6	Keşke kalorifer olan bir yerde nöbet tutsam…
+44	&Text.NPC.Warden	ab1875e6c953	İskorbüt diye bir şeyin artık kalmadığını sanıyordum! Yanılmışım galiba…
+45	&Text.NPC.Warden	0b16d50ad06a	Burası harika bir turistik mekân olabilir
+46	&Text.NPC.Warden	0a62651f5f50	Yine de burada takım ruhu etkinlikleri yapılmasından iyidir
+47	&Text.NPC.Warden	d9f7b71d42b5	Bu mahkûmların hiç şansı yok
+48	&Text.NPC.Warden	7dfcff5fa5a7	Buranın ısınma faturası inanılmaz…
+49	&Text.NPC.Warden	681b1078e71c	Tablolardan bir ikisini satabiliriz herhalde
+50	&Text.NPC.Warden	1ac15d66ddfa	Ne kadar çok tarih
+51	&Text.NPC.Warden	d024f36545b3	Bu binanın tarihinin bir parçası olmak
+52	&Text.NPC.Warden	ffb49cc58bd0	Mancınık planlarını belediyeye götürmem lazım
+53	&Text.NPC.Warden	1590be021be1	Kaça mal olmuş?!
+54	&Text.NPC.Warden	ea90a89d83e3	Burası insanı sarıyor… sonunda
+55	&Text.NPC.Warden	87ca51f3bde7	O halıları sigortalatmak lazım
+56	&Text.NPC.Warden	6a54c9273d87	Biri yine antikaları çalıyor
+57	&Text.NPC.Warden	fc9d04420af9	Buradan kimse kaçamaz
+58	&Text.NPC.Warden	8da9c37c72a7	Ne derlerse desinler, hendek güvenli
+61	&Text.Inmates.Banter	f6565b876e7f	Yemin ederim orada yüzen bir şey gördüm…
+62	&Text.Inmates.Banter	bd5ff8f96efd	O zindanda iki hafta kilitli kaldım!
+63	&Text.Inmates.Banter	af300e71e63d	Hendeğin kokusu buradan bile geliyor…
+64	&Text.Inmates.Banter	7b7256d8bd4e	Geçen hafta tırmanıp müdürün odasına girdim
+65	&Text.Inmates.Banter	15918f9857fc	Tek ihtiyacım bir Kanca Başı, sonra keşfe çıkıyorum
+66	&Text.Inmates.Banter	59888d42e88c	Az önce zemindeki bir boşluktan yukarı tırmandım…
+67	&Text.Inmates.Banter	a04655d09bb3	Yemekhanenin yanında bir sürünme boşluğu buldum
+68	&Text.Inmates.Banter	967dd632a2ed	O duvarlar delip geçmek için fazla kalın…
+69	&Text.Inmates.Banter	065ee0b12adf	Gizli bir tünel olması lazım, biliyor musun
+70	&Text.Inmates.Banter	dfe94930a1d7	Kendime bir Kancalı Halat ayarladım ve müdürün odasına girdim
+71	&Text.Inmates.Banter	affa4d2739cb	Kontrol odasına kancayla tırmandığıma kimse inanmıyor
+72	&Text.Inmates.Banter	ee9c34a633c4	Müdür buraya bayılıyor
+73	&Text.Inmates.Banter	0ddf8647636e	Önceki hapishanede kalorifer vardı… ne lüks
+74	&Text.Inmates.Banter	683551638b63	Okulda Tarih'ten nefret ederdim
+75	&Text.Inmates.Banter	959bcfa353be	O zırh takımları göz kırpıyor
+76	&Text.Inmates.Banter	f13cb6886e47	Buradaki eşyaları satıp köşeyi dönebilirdim
+77	&Text.Inmates.Banter	98af9d239fc9	Başka yerlerden kaçtım daha önce… ama buradan?
+78	&Text.Inmates.Banter	f00db5534e5c	Buradan bir çıkış yolu düşünebilir miyim bilmiyorum
+79	&Text.Inmates.Banter	2258e5e9b311	Beni kimse zapt edemez sanıyordum…
+80	&Text.Inmates.Banter	969bfbe24995	Her seferinde yakalandım
+81	&Text.Inmates.Banter	9ef1dfebfeb4	Fikirlerim tükendi
+82	&Text.Inmates.Banter	9ddecee60c22	Kendime bir kılıç yaptım!
+83	&Text.Inmates.Banter	24520d3822fb	Biri neden burada yaşamak istesin ki?
+84	&Text.Inmates.Banter	7f9afeb6ac82	Eskiden insanları etkilemek kolaydı
+85	&Text.Inmates.Banter	2dce77eecdf5	O vazoyu kırmaya bayılırdım
+86	&Text.Inmates.Banter	0cd8eb2145c7	Buralarda eski kollar falan var galiba?
+87	&Text.Inmates.Banter	e9ccb337a51a	O duvarların üstünden geçmenin bir yolu olmalı…
+88	&Text.Inmates.Banter	70b10a7d5734	Acaba o hendeğin altından kazabilir miyim?
+89	&Text.Inmates.Banter	f47ad7008fe2	Gardiyanlar o kulelerden her şeyi görüyor
+90	&Text.Inmates.Banter	d4ffae3c7725	Koca ordular bile o duvarları geçemedi…
+91	&Text.Inmates.Banter	26abbaccf447	En azından hava çok kötü değil
+92	&Text.Inmates.Banter	942bf7b2900b	Buralarda bol bol ip var
+93	&Text.Inmates.Banter	9921ab4f5dfc	Asma köprü neredeyse hiç açık olmuyor….
+94	&Text.Inmates.Banter	196c966c9c6d	Birçok hapishaneden kaçtım…
+95	&Text.Inmates.Banter	0960973ed0b3	Umarım avukat bir şeyler ayarlar
+96	&Text.Inmates.Banter	de42957d40e0	Buranın gardiyanları sert
+97	&Text.Inmates.Banter	85d35ef1b28b	Bir duvar halısına daha bakmak zorunda kalırsam…
+98	&Text.Inmates.Banter	2e9a431985cc	O lavtacı sinirime dokunmaya başladı
+99	&Text.Inmates.Banter	53af93837783	Yeterince vaktim olsa o duvarın altından geçerdim
+100	&Text.Inmates.Banter	f3dbb754d144	Bu eşyalar karaborsada servet eder!

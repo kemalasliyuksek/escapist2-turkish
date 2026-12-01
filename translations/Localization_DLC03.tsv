@@ -1,0 +1,144 @@
+row	id	en_sha	tr
+2	Text.Item.ChristmasList	2bc92ce3903b	Yılbaşı Listesi
+3	Text.Item.PantomimeScript	5363843a07d7	Oyun Metni
+4	Text.Item.JarOfMince	9cfca5ee8af7	Kavanoz Meyve Harcı
+5	Text.Item.WoodenSoldier	a477cad3b9b6	Tahta Asker
+6	Text.Item.TreeDecorations	6b8dd509617a	Ağaç Süsleri
+7	Text.Item.Fabric	de7b2b8384b8	Kumaş
+8	Text.Item.Holly	f2a324d8799d	Çobanpüskülü Dalı
+9	Text.Item.WrappingPaper	a5e07d0ac242	Hediye Paketi Kâğıdı
+10	Text.Item.LetterToSanta	7cb16acacc4c	Noel Baba'ya Mektup
+11	Text.Item.PantoHorseFront	07e61076c097	Tiyatro Atı (Ön)
+12	Text.Item.PantoHorseRear	8f6a3a40d215	Tiyatro Atı (Arka)
+13	Text.Item.MincePie	8a00b6dc464b	Meyveli Turta
+14	Text.Item.PaintedWoodenSoldier	f80a0648cc42	Boyalı Tahta Asker
+15	Text.Item.Christmace	5015daf7b91f	Noel Gürzü
+17	Text.Auditions.Header	155ce2e7734c	Seçmeler!
+18	Text.Auditions.Body	3f880ecd3eed	GÜNCELLEME: Bu yılki Noel oyunumuzda rol alacak aday grupları HÂLÂ arıyoruz. (Yerel olarak) tanınmış bir tiyatro yapımcısını getirmemizin bütün amacı yılı harika bir şeyle bitirmekti, ama seçmelere katılım berbattı. Bütün yıl bütçeden kısmamızın amacı bu büyüklükte bir gösteri sahneleyebilmekti. Hepiniz nankör ve kültürsüzsünüz. \n\nHÂLÂ BOŞ OLAN ROLLER: \n\n- At (2 x Oyuncu) \n\n - Müzisyenler (Birden Çok Rol) \n\n Not: Oyun Metni'ni kim çaldıysa lütfen geri getirsin!
+20	Text.WardenNote.Header	2ec8f924479a	KENDİME NOT
+21	Text.JobName.ToyMaking	4334ac32d40a	Oyuncak Yapımı
+22	Text.JobDesc.ToyMaking	3025cb888696	Yılın bu zamanı para kazanılır.
+24	HUD.Tutorial.Job.ToyMakingBodyTextA	a489d4a70f4b	Malzeme kutusundan Kereste, Kutu Boya ve Boya Fırçası al
+25	HUD.Tutorial.Job.ToyMakingBodyTextB	ad50a14a5133	Keresteyi Cila Makinesi'ne koy
+26	HUD.Tutorial.Job.ToyMakingBodyTextC	8d1e0ade1a88	Boya Fırçası ve Kutu Boya'dan bir Hazır Boya Fırçası üret
+27	HUD.Tutorial.Job.ToyMakingBodyTextD	3d945c92a9d8	Tahta Asker'i Cila Makinesi'nden al
+28	HUD.Tutorial.Job.ToyMakingBodyTextE	7a428c7881f5	Tahta Asker ve Hazır Boya Fırçası'nı kullanarak bir Boyalı Tahta Asker üret
+30	HUD.Interact.Job.ToyMakingStepA	9359976bfd86	Tahta Asker Malzemeleri
+31	HUD.Interact.Job.ToyMakingStepC	405d952b2153	Boyalı Tahta Askerler
+33	Text.JobName.TreeDecorating	bd918e5a26c8	Ağaç Süsleme
+34	Text.JobDesc.TreeDecorating	9cd285402b94	Biri süsleri çalıp duruyor, yenilerini as.
+36	HUD.Tutorial.Job.TreeDecoratingBodyTextA	37dae53bd1eb	Kutudan Ağaç Süslerini al
+37	HUD.Tutorial.Job.TreeDecoratingBodyTextB	922a53a7b28b	Süssüz bir ağaç bul ve onunla etkileşime geç
+38	HUD.Tutorial.Job.TreeDecoratingBodyTextC	35893de6c3f0	Ağacı süslemek için mini oyunu tamamla
+40	HUD.Interact.Job.TreeDecoratingStepA	6b8dd509617a	Ağaç Süsleri
+41	HUD.Interact.Job.TreeDecoratingStepB	6f9031175439	Ağacı Süsle
+43	Text.TreeDecorations.EquipItem	c2174ee4d45d	Ağaç Süsleri lazım!
+45	Text.JobName.MailSorting	b5eefdd01fca	Yılbaşı Postası Ayıklama
+46	Text.JobDesc.MailSorting	c652a737f1ad	Bir postacı için yılın yoğun zamanı
+49	Text.Quest.BakeOff.Name	04f928aeccbf	Turta Yarışması
+50	Text.Quest.BakeOff.Desc	48c68c31912f	Meyveli Turta pişirme yarışması düzenleyeceğiz! Ne heyecan verici! Ama gereken bütün malzemeler bende yok; bir tanesin, bana biraz Un getirir misin?
+51	Text.Quest.BakeOff.FirstObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+52	Text.Quest.BakeOff.Pt2.Desc	f4a53b89c39c	Ah, çok teşekkür ederim! Bu dostane bir yarışma ama şu Ölü Fare… bir şekilde… $DeliverItemTo adlı kişinin masasına yolunu bulursa bana çok yardımı dokunur. Anlıyorsun değil mi, canım?
+53	Text.Quest.BakeOff.SecondObjective	9663dcbbc73a	$ItemToGet eşyasını $DeliverItemTo adlı kişinin masasına yerleştir.
+54	Text.Quest.BakeOff.Pt3.Desc	cfcc471be63c	Sen ne harika bir yardımcısın öyle! Şimdi dinle, biri hamur karışımıma akü asidi dökmüş, zavallı ben de gösterecek bir turtasız kaldım! Lütfen bana bir tane yapar mısın?
+55	Text.Quest.BakeOff.ThirdObjective	3b4d05c881da	$QuestGiver için üret: $ItemToCraft
+58	Text.Quest.SecretSanta.Name	8d5332cf9200	Gizli Noel Baba
+59	Text.Quest.SecretSanta.Desc	3e21d25136d3	Yılın bu zamanına BAYILIRIM! İnsanlara hediye vermeye BAYILIYORUM… Al, bunu $DeliverItemTo adlı kişinin masasına koy.
+60	Text.Quest.SecretSanta.FirstObjective	9663dcbbc73a	$ItemToGet eşyasını $DeliverItemTo adlı kişinin masasına yerleştir.
+61	Text.Quest.SecretSanta.Pt2.Desc	8bcb6b801bec	Ben öyle biriyim işte, sadece VERİRİM, VERİRİM, VERİRİM. İnanmıyor musun?! Bir $ItemToCraft üret ve $DeliverTo adlı kişiye ver.
+62	Text.Quest.SecretSanta.SecondObjective	3ab0daa51c71	Bir $ItemToCraft üret ve $DeliverTo adlı kişiye ver
+63	Text.Quest.SecretSanta.Pt3.Desc	a8af6eca5175	İnsanlar CÖMERTLİĞİMİN kıymetini bilmeyince üzülüyorum. Bir $ItemToCraft üret ve $CombatTarget denen herife ona yaptığım 'SONSUZA DEK DOST' tişörtünün neden KIYMETİNİ BİLMESİ GEREKTİĞİNİ öğret!
+64	Text.Quest.SecretSanta.ThirdObjective	8c5e42952d07	$ItemToCraft ile döv: $CombatTarget
+68	Text.PantoEscape.Interact	a5241ae4d52a	Gösteriye Hazırlık
+69	Text.PantoEscape.Stage01.Succeed	8b356d4784da	Bir Tiyatro Atı'nın ön kısmını üretmemiz lazım…
+70	Text.PantoEscape.Stage01.Fail	7eb42acf7b3c	Oyun Metni nerede olabilir?
+71	Text.PantoEscape.Stage02.Succeed	c0d4275711af	Harika, şimdi Tiyatro Atı'nın arka kısmını üretelim…
+72	Text.PantoEscape.Stage02.Fail	8b356d4784da	Bir Tiyatro Atı'nın ön kısmını üretmemiz lazım…
+73	Text.PantoEscape.Stage03.Succeed	65552018c225	Hayatımızın gösterisini sergileme vakti!
+74	Text.PantoEscape.Stage03.Fail	c0d4275711af	Harika, şimdi Tiyatro Atı'nın arka kısmını üretelim…
+75	Text.PantoEscape.PlayerProximity	d8653ad15e79	Diğerleri olmadan gidemem!
+77	Text.SantaEscape.Stage01.Succeed	e1f880bd9f62	Biraz Süt bulmam lazım
+78	Text.SantaEscape.Stage01.Fail	31a8b0d448dd	Bir Meyveli Turta üretmem lazım
+79	Text.SantaEscape.Stage02.Succeed	c28b972367be	Bir Sahte Havuç üretmeliyim… onu kandırır
+80	Text.SantaEscape.Stage02.Fail	e1f880bd9f62	Biraz Süt bulmam lazım
+81	Text.SantaEscape.Stage03.Succeed	3fbee55b0dff	Son olarak bir Noel Baba'ya Mektup üretip şömineye koymam lazım…
+82	Text.SantaEscape.Stage03.Fail	e2fdb82beca2	Bir Sahte Havuç üretmeliyim… onu kandırır.
+84	Text.SantaEscape.Stage01.FirePlace.Succeed	c5620a595728	Güzel, şimdi ona birkaç ikram bırakabilirim…
+85	Text.SantaEscape.Stage01.FirePlaceFail	9883d4e08c6c	Bir Noel Baba'ya Mektup üretip ateşe atmam lazım…
+87	Text.Fireplace.Interact	6c8625c5ade3	Noel Baba'ya Mektup Gönder
+88	Text.SantaEscape.Interact	2481b47571a5	Noel Baba'ya İkram Bırak
+90	Text.SantaEscape.TooManyPlayers	9a236fe763b3	Bunu ancak tek başıma yapabilirim…
+91	Text.MonsterEscape.TooFewPlayers	59b799cc6beb	Bunu tek başıma yapamam…
+95	Text.DLC03.SinglePlayerTip.Name	cec794afb8a2	Yaramazlar Listesinin Başında
+96	Text.DLC03.SinglePlayerTip.Desc	8d6915448bfc	Geçen hafta tayfadan biri müdürün yanına çağrılmış. Görmemiş gibi yapmış ama duvarda Noel Baba'nın ortaya çıkması için yapılacakların yazılı olduğu bir 'yapılacaklar' listesi varmış! Seni bilmem ama bence Noel Baba'nın buraya gelme ihtimali en hafif deyimiyle düşük… \n\n Fırsatın olursa git bir bak! Çok komik. \n\nAh! Bir de oradayken… Müdürün kendine yaptığı o rahat küçük salona bir göz at. Öbür yarısı nasıl yaşıyor bak, değil mi? O süslü şömine de herhalde Noel Baba'nın çıkmasını umduğu yer… ha!
+98	Text.DLC03.MultiPlayerTip.Name	b697adad28de	Arkanda! (Çok Oyunculu İpucu)
+99	Text.DLC03.MultiPlayerTip.Desc	ec0f684a546f	O müdür şu hüsrana uğramış yaratıcı tiplerden biri. Aylardır burada bir Noel oyunu planlıyor; süslü bir yapımcı tutmuş, bir sürü dekor yaptırmış. \n\n O yapımcı, sahnenin kurulacağı yerin altında bir bakım kanalı olduğunu duymuş ve oraya erişim için bir kapak yapılmasında ısrar etmiş… Duyduğuma göre oradan bir Cin fırlatacakmış. Neyse, o bakım kanalı dosdoğru hapishanenin dışına çıkıyor… O oyunda rol alan herkesin o kapağa erişimi var... \n\n Neyse ki yapımcı hâlâ at kılığına girmeye gönüllü mahkûmlar ve gösteri sırasında enstrüman çalacak başkalarını arıyor…
+101	Text.Menu.DLCName03	e3f62bd833dc	Santa's Shakedown
+102	Text.Menu.DLCDescription03	12cee1c79298	Bu modern, temiz hapishanede her şey var: son teknoloji ekipman, yüksek teknolojili güvenlik önlemleri… ve mahkûmlarının iyiliğinden çok gösterişli bir Noel oyunu sahnelemeyi dert edinen aşırı teatral bir müdür. Zevksiz süslerin ötesine bakarsan bir kaçış fırsatı çıkabilir!
+104	Text.Frontend.DLC03.Name	e3f62bd833dc	Santa's Shakedown
+105	Text.Frontend.DLC03.Description	e348d8d05649	?????
+107	Text.Frontend.DLC03.Upsell	f9d057227738	İyilik mevsimi geldi… bu ÜCRETSİZ bayram hapishanesinin tadını çıkar! Dışarıda hava berbat, gardiyanlar ise hiç de sevimli değil… Sıkı giyin ve uslu dur. Hamlelerini planla, gardiyanlara dikkat et ve bu neşeli kodestan kaçmak için hile kutunu aç!
+110	Text.Player.EmptyContainer	5f365f808ef6	Kutu boş!
+112	Text.Prison.DLC03	e3f62bd833dc	Santa's Shakedown
+114	EscapeMethods.DLC03_Single	cec794afb8a2	Yaramazlar Listesinin Başında
+115	EscapeMethods.DLC03_Multi	d1601ff5c63f	Arkanda!
+118	Text.IntroCutscene.A	bf029316f2c4	Bugün öğlen işimi bitirmiş olmam gerekiyordu…
+119	Text.IntroCutscene.B	cba98d84635a	SAĞ OL
+120	Text.IntroCutscene.C	d743085d13b9	Sayım burada yapılır
+121	Text.IntroCutscene.D	c040c3b69532	Şirin süslere aldanmayın…
+122	Text.IntroCutscene.E	f85958833305	Gelmezseniz sizi döve döve yere sereriz
+123	Text.IntroCutscene.F	e35bbb897127	Anlaşıldı mı?
+124	Text.IntroCutscene.G	7f188aedcfad	Spor aletlerinin dışarıda olduğunu fark edeceksiniz
+125	Text.IntroCutscene.H	27c9598218b0	Müdür spor salonumuzu 'başka amaçla kullanıma' soktu…
+126	Text.IntroCutscene.I	d3e6ae92799d	Burası son teknoloji spor salonumuz
+127	Text.IntroCutscene.J	1f7635c2090b	Müdürümüzün şu anki deyişiyle…
+128	Text.IntroCutscene.K	35fd3064b0ef	"Tiyatro"
+129	Text.IntroCutscene.L	bdc213a74653	Müdür yılın bu zamanı konusunda çok hevesli…
+130	Text.IntroCutscene.M	65f58a3d4854	İşi yürütmesi için bir tiyatro yapımcısı bile getirdik
+131	Text.IntroCutscene.N	508e70cfa7ac	Konuşan bir at hakkında saçma bir hikâye yazmış
+132	Text.IntroCutscene.O	98d6568a3ea7	DÜŞÜN! Seyirci gibi…
+133	Text.IntroCutscene.P	fadd446b8446	SEYİRCİ OL
+134	Text.IntroCutscene.Q	882b52b305ee	Burası Müdürün odası…
+135	Text.IntroCutscene.R	57ec54b79a07	Kendine gayet rahat, küçük bir salon yapmış
+136	Text.IntroCutscene.S	c38e49b662fc	Yılbaşı listem sonunda bitti!
+137	Text.IntroCutscene.T	6532e6bd3d49	Dışarıda biz…
+138	Text.IntroCutscene.U	89508d623c17	*BZZZZT*
+139	Text.IntroCutscene.V	de069c808487	Şuna bak, sonunda eve gidebiliyorum…
+140	Text.IntroCutscene.w	69d5ffdf6ac4	Eee… merhaba?
+142	Text.GenericCutscene.A	0f1a4cb53fef	Fazla uzağa gitmiş olamazlar!
+143	Text.GenericCutscene.B	8d95cb8f95cb	Hehehe…
+145	Text.MPCutscene.A	eda3acf227af	Bravo!
+146	Text.MPCutscene.B	88811e4e6e9d	Yaşasın!
+147	Text.MPCutscene.C	3d05c4ca1050	Tamamen berbat değildi!
+148	Text.MPCutscene.D	6f187a428732	Geri gelin!
+149	Text.MPCutscene.E	a751f416a153	Daha!
+150	Text.MPCutscene.F	d9e2b4a3e2ac	Bir daha!
+151	Text.MPCutscene.G	591fe5181113	Ne…
+152	Text.MPCutscene.H	9a1f9d517ac3	Bir dakika
+153	Text.MPCutscene.I	269614e480e1	Nereye gittiler?
+154	Text.MPCutscene.J	4fd25b4ef94d	Çabuk! Kapatın yolu!
+155	Text.MPCutscene.K	e1f811fb90a2	Sonra görüşürüz!
+156	Text.MPCutscene.L	b00f9b58222c	Kimse yok mu?!
+157	Text.MPCutscene.M	db391240443c	Derhal açın şunu!
+158	Text.MPCutscene.N	0da72197e898	Merhaba?
+160	Text.SPCutscene.A	3f8911f10816	Off!
+161	Text.SPCutscene.B	290818c26b5a	Hayır demem!
+162	Text.SPCutscene.C	d9fab4ef975b	Ay!
+163	Text.SPCutscene.D	e49b19cf636e	Seneye telafi ederim, söz…
+164	Text.SPCutscene.E	21cdcf1862e7	Pekâlâ, çıkalım buradan!
+165	Text.SPCutscene.F	a5233926631f	Vay!
+166	Text.SPCutscene.G	e25e40a4419e	Yavaş yavaş!
+167	Text.SPCutscene.H	42884f1b911c	Hey! Benim hediyem nerede?!
+169	Text.Presence.InGamePrison15	0b8a0c27c32e	Santa's Shakedown'da güzel hediyeler bekliyor! Gün %DAY%
+170	Text.Presence.EscapedPrison15	7880588b964e	Yılbaşı için eve gidiyor! Gün %DAY%
+172	Text.ActivityFeed.EscapedPrison15.Cap	567e50bb9266	$USER_NAME_OR_ID, Santa's Shakedown'dan yılbaşı için eve gidiyor!
+174	Text.Milestone.DLC03.Escape1	0ad448dd71f4	Sınır Dışı
+175	Text.Milestone.DLC03.Escape2	7c84bc305285	Yaramazlar Listesinin Başında
+176	Text.Milestone.DLC03.Escape3	d1601ff5c63f	Arkanda!
+177	Text.MPCutscene.O	1979783b8f20	Sahneye geri gelin!
+178	Text.MPCutscene.P	938ca5007f15	Daha fazla istiyoruz!
+179	Text.MPCutscene.Q	544d43a678b5	Sizi seviyoruz!
+180	Text.MPCutscene.R	11830c1e538a	O tuhaf dansı bir daha yapın!
+181	Text.MPCutscene.S	d25681c122b3	Cüzdanımı gören var mı?!
+182	Text.MPCutscene.T	ee2b0276631f	Vuhuuu!
+184	Text.WardenNote.Body	05dccb5760c5	\n - Noel Baba'ya Mektup'u bitirip ona ikramları bırakmayı unutma. \n\n - Bir Meyveli Turta ve biraz Süt lazım. \n\n - Ren geyiği için bir de Havuç lazım. \n\n - Yeğenime göre Yılbaşı listemin olduğu Mektup'u şömineye koyarsam içindekiler doğrudan Noel Baba'ya gidecekmiş? Bakım ekibi buna katılmıyor ve bunu iş güvenliği ihlali olarak işaretlemiş. Belki İK'ya taşırım.

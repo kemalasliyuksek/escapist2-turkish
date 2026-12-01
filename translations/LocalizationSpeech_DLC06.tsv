@@ -1,0 +1,90 @@
+row	id	en_sha	tr
+4	&Text.Guards.RollCallStart	63f1c978e840	Takım toplantısı!
+5	&Text.Guards.RollCallStart	431a1be299a8	Toplanın!
+6	&Text.Guards.RollCallStart	5355fc454f83	Vakit nakittir!
+7	&Text.Guards.RollCallStart	f6d9599910a9	Eğlence başlasın!
+8	&Text.Guards.RollCallStart	57b771c5ebb4	Yine başlıyoruz millet!
+10	&Text.Guards.RollCallMain	5c90ed80e03f	Bugün verimli bir vardiya geçireceğiz, değil mi?
+11	&Text.Guards.RollCallMain	a9987dbd0913	Tuvalet molasına gerçekten *ihtiyacınız* var mı, bir düşünün…
+12	&Text.Guards.RollCallMain	cad45651655b	Teknik olarak asgari ücretin üstündesiniz
+13	&Text.Guards.RollCallMain	60b5920ffcec	Noel Baba aramızda olduğunuz için minnettar
+14	&Text.Guards.RollCallMain	97b37d4fb382	Henüz *tam olarak* eskimiş değilsiniz
+15	&Text.Guards.RollCallMain	785b6c48723d	O yüzden arkanızı kollayın, duydunuz mu?
+16	&Text.Guards.RollCallMain	f1433d6da555	Sizi döversek bize teşekkür edin
+17	&Text.Guards.RollCallMain	91a2217e2cf0	Burada kimin patron olduğunu sakın unutmayın
+19	&Text.Guards.Shakedown	ccb42931f029	Bugünkü aramaların şanslı kurbanları…
+21	&Text.Inmates.GuardBanter	5ecb0e678773	Kızak 2.0 ne kadar erken çalışırsa ben de o kadar erken emekli olurum…
+22	&Text.Inmates.GuardBanter	cb3d9d7dc3c1	Açıkçası bu Noel Baba'yı daha çok seviyorum
+23	&Text.Inmates.GuardBanter	8942585af6b1	Robotlar ASLA hizadan çıkmaz
+24	&Text.Inmates.GuardBanter	91e884b76828	Yılın bu zamanı benim için hep neşelidir
+25	&Text.Inmates.GuardBanter	a8c8b082a946	Depodan hırsızlık yapmak yok!
+26	&Text.Inmates.GuardBanter	b18410730f47	Ellerini kendine sakla
+27	&Text.Inmates.GuardBanter	a24af2d6dd24	Kafasına düşünecek bir şeyler bıraktım
+28	&Text.Inmates.GuardBanter	9aa7f78300f0	İşin komiği kimse fark etmedi
+29	&Text.Inmates.GuardBanter	ca0beb10cac1	İşin zor kısmı copumu kılıfında tutmak...
+30	&Text.Inmates.GuardBanter	4360ba7bf64f	Ortalık karışıyordu, ben de sıvıştım
+31	&Text.Inmates.GuardBanter	be9742d6c03d	Hmmm...
+32	&Text.Inmates.GuardBanter	d99f6557c2a5	Az önce şurada kankalarından birini dağıttım
+33	&Text.Inmates.GuardBanter	5208f2613f56	Onun tavırlarından bıktım!
+34	&Text.Inmates.GuardBanter	dc0f6789718b	Bu mekândan çıkmak için sabırsızlanıyorum...
+35	&Text.Inmates.GuardBanter	ceacacfb915e	Birinin dişlerini kırmam gerekirse kırarım
+36	&Text.Inmates.GuardBanter	4cf4afd5d505	Burada 'iyi geçinmek' için bulunmuyoruz
+37	&Text.Inmates.GuardBanter	959fa4509ab2	Aklından bile geçirme!
+38	&Text.Inmates.GuardBanter	57c4ded32b6e	Sizi hizada tutmak için buradayız!
+39	&Text.Inmates.GuardBanter	da77520b949c	Ortalığı fena dağıttı ama!
+40	&Text.Inmates.GuardBanter	a28e4dbe9283	Bu… tuhaf kokuyor
+42	&Text.NPC.Warden	56a931decc8f	Bunu yüzyıllar önce yapmalıydım
+43	&Text.NPC.Warden	defdaae149af	Sırada film yayını yapmayı düşünüyorum!
+44	&Text.NPC.Warden	64c4dccd2478	Flaş indirim isteyen?! Bütün siparişlerde %15 indirim…
+45	&Text.NPC.Warden	7a0a4a7cea26	Sorun şu ki harcadığımdan daha hızlı kazanıyorum…
+46	&Text.NPC.Warden	fac193f1a2b8	Yaramazlar listesi mi? Uslular listesi mi?... Ben ZENGİNLER LİSTESİ'nin başındayım
+47	&Text.NPC.Warden	27496febc6c4	Ren geyiklerini emekliye ayırmamıza az kaldı
+48	&Text.NPC.Warden	8b1e5e388b7c	Şu son birkaç cüce tam bir kambur…
+49	&Text.NPC.Warden	ca6234171536	Vergi mi? Ne vergisi?!
+50	&Text.NPC.Warden	8b2c0cfc0ac0	Midemi bulandırıyorsunuz
+51	&Text.NPC.Warden	3733fde6d2dd	Arkamı kollamam lazım
+52	&Text.NPC.Warden	e5aae08c9867	Odamda olacağım
+53	&Text.NPC.Warden	206a0d6255f7	Burada birtakım iyileştirmeler yapılacak!
+54	&Text.NPC.Warden	61e35ad8ea3f	Her zaman bir şeyler çeviriyor
+55	&Text.NPC.Warden	9f17b2325f24	Daha fazla ödeneğe ihtiyacımız var
+56	&Text.NPC.Warden	60d60ad56aa8	Köpeklerimi üstüne salarım!
+57	&Text.NPC.Warden	7daf2c8fb871	Dik dik bakmak ayıptır
+59	&Text.Inmates.Banter	73166cb9145b	Siparişler. Bitmek. Bilmiyor.
+60	&Text.Inmates.Banter	2deeb4e01e59	Robotlar bizi gereksiz kılıyor
+61	&Text.Inmates.Banter	8703247e2e25	Burası eskisi gibi değil
+62	&Text.Inmates.Banter	cdf1014ff052	Robot harçlığımı çaldı
+63	&Text.Inmates.Banter	75d3a6699069	İşgücümüz azalıyor…
+64	&Text.Inmates.Banter	6ef3deb2fa6a	24 saatte teslimat…
+65	&Text.Inmates.Banter	e3c061bfe20c	Gün yetmiyor!
+66	&Text.Inmates.Banter	b8291223db23	O hedefler mantıksız!
+67	&Text.Inmates.Banter	11912fcd64d3	Bu koşullar berbat
+68	&Text.Inmates.Banter	6acb659e7858	Bizden çok fazla şey bekliyorlar
+69	&Text.Inmates.Banter	2d649d2dbcc6	Burası gerçekten değişti
+70	&Text.Inmates.Banter	100569dc071b	Çok yorgunum…
+71	&Text.Inmates.Banter	95831b367b13	Robotların sesi geceleri uyutmuyor
+72	&Text.Inmates.Banter	f351660a0bba	Günlerdir beni gözlüyorlar
+73	&Text.Inmates.Banter	42c40fcd8c42	Mesele ne kadar sert vurabildiğin değil
+74	&Text.Inmates.Banter	1d97ba4daf45	Az önce ballı bir dedikodu duydum
+75	&Text.Inmates.Banter	94cee96bfbdd	Onlara dans düellosuna meydan okudum
+76	&Text.Inmates.Banter	c95661ea1cec	Arama geçmişimi silmeyi unuttum!
+77	&Text.Inmates.Banter	9223c15a2593	Çıkarın beni buradan!
+78	&Text.Inmates.Banter	f53f8bfc3b37	Bana asılmayı kes
+79	&Text.Inmates.Banter	37ff08226bc6	Ne dediğini duydun mu?
+80	&Text.Inmates.Banter	e8435ece893c	Ne dediğini duydun mu?
+81	&Text.Inmates.Banter	b04c6c4a34a7	Bu işten hiç hoşlanmadım
+82	&Text.Inmates.Banter	53d6cb051760	Bütün hamlelerim yerinde
+83	&Text.Inmates.Banter	4bde29dc307d	Burası beni delirtiyor
+84	&Text.Inmates.Banter	9cf8d9152171	Bu gerçek hayat mı?
+85	&Text.Inmates.Banter	6bc3c14802f0	Evet evet şşş şşş şşş…
+86	&Text.Inmates.Banter	6e0861a78036	Gülüyor muyum sence?
+87	&Text.Inmates.Banter	3fb8d7cc1acf	Bu aralar ne kadar da kibirliler!
+88	&Text.Inmates.Banter	ae837a8c6009	Bil bakalım az önce ne duydum...
+89	&Text.Inmates.Banter	1156352ba897	Ne olduğunu anlamayacaklar bile
+90	&Text.Inmates.Banter	b9adab060b7c	Nasıl yani komik?
+91	&Text.Inmates.Banter	11ac7c1a9b5d	Özgürlüğümüzü asla elimizden alamayacaklar
+92	&Text.Inmates.Banter	7cb70dbc45ef	Artık yarım yamalak iş yok
+93	&Text.Inmates.Banter	8d65dc59b70e	Bana bakışı hoşuma gitmedi
+94	&Text.Inmates.Banter	eedb81f9d6a6	Hiç havamda değilim…
+95	&Text.Inmates.Banter	a68079b8a709	Bu konuda ne hissettiğimden emin değilim
+96	&Text.Inmates.Banter	b67a82ce18f4	Eh, bu beklenmedikti
+97	&Text.Inmates.Banter	11062457730a	Ayağını denk al

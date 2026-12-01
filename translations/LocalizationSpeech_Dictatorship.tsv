@@ -1,0 +1,36 @@
+row	id	en_sha	tr
+3	&Text.Guards.RollCallStart	47191e235f5b	Önderimize selam olsun!
+4	&Text.Guards.RollCallStart	9f2c85238432	Şanlı Önderimizi görün!
+5	&Text.Guards.RollCallStart	febe608ea385	Şanlı Önder'e övgüler olsun!
+6	&Text.Guards.RollCallMain	d1e045988cdb	Onun sayesinde kapitalist domuzlar bize hayranlıkla bakıyor
+7	&Text.Guards.RollCallMain	54a1c0047ca3	Hepimizi o kolluyor
+8	&Text.Guards.RollCallMain	db99096b250d	En derin saygımızı hak ediyor
+9	&Text.Guards.RollCallMain	b67eba76d705	Etrafınıza bakın, bize neler verdiğini görün!
+10	&Text.Guards.RollCallMain	6f74c560dc8f	Diz çökmek için pek çok sebebimiz var
+11	&Text.Guards.RollCallMain	be2ec1e20613	Şükretmeliyiz
+12	&Text.Guards.RollCallMain	11180f344950	Biz kutsanmışız
+13	&Text.Guards.RollCallMain	596c349d2196	İnsanlar bize imreniyor, hem de haklı olarak
+14	&Text.Guards.RollCallMain	d3890ec9acc2	Bütün gün onu övsek yine de yetmez
+15	&Text.Guards.RollCallMain	78e57963b89a	Onun uğruna dayak yemek ne büyük şeref
+16	&Text.Guards.RollCallMain	2cfa698401eb	Dudaklarından bilgelik akıyor
+17	&Text.Guards.RollCallMain	9bc41b14ea77	O olmasa ne yapardık?
+18	&Text.Guards.RollCallMain	37b1742c273c	Bir tanrı gibi vücudu var
+19	&Text.Guards.RollCallMain	ace4f0b55431	Saç modeli gerçekten muhteşem
+20	&Text.Guards.RollCallMain	0d58f2d1c9cb	Milli futbol takımımızı dünya şampiyonluğuna o taşıdı
+21	&Text.Guards.RollCallMain	e614123c7465	Bize hiçbir eksik bırakmadı!
+22	&Text.Guards.RollCallMain	9baa98914adb	Dünyanın en güçlü ordusu onda!
+23	&Text.Guards.RollCallMain	b1a4a75f218b	Bütün dünya onun avucunda
+24	&Text.Guards.RollCallMain	581d0519fe30	Bize alçakgönüllülükle dehasını hatırlatıyor
+25	&Text.Guards.RollCallMain	fbd1dc7860f0	Merhametini düşünün
+26	&Text.Guards.RollCallMain	7bd0e28b59a1	Onun sofrasının kırıntılarıyla doyuyoruz
+27	&Text.Guards.RollCallMain	0dfa8768fc8a	Onun himayesinde güvenle uyuyoruz
+28	&Text.Guards.RollCallMain	2761817a6937	Onu görmek büyük bir şeref
+29	&Text.Guards.RollCallMain	8b435541f495	Dünyaca yaşayan en seksi erkek olarak tanınıyor
+30	&Text.Guards.RollCallMain	83e17fa543e0	Gece gündüz ona tapın
+31	&Text.Guards.RollCallMain	f741c5c75fc5	Ah, ayakkabısını öpebilmek!
+32	&Text.Guards.RollCallMain	9cd659721600	Ona gururla hizmet ediyoruz
+33	Text.Escape.Helicopter.TooFewPlayers	1205f43530ce	Bunu tek başıma uçuramam!
+34	Text.Escape.Helicopter.MultiplayerProximity	d8653ad15e79	Diğerleri olmadan gidemem!
+35	Text.Escape.FeignDeath.Stage01.Wrong	943cdd620817	Bir Kalp Atışı Yavaşlatıcı üretirsem bunu kullanabilirim…
+36	Text.Escape.FeignDeath.TooManyPlayers	97f53e931482	Bunu kullanarak ancak tek başıma kaçabilirim!
+37	Text.Escape.Helicopter.Stage01.Wrong	1a37c3880c24	Bunun kontrolünü ele geçirmek için bir Sahte Silah üretmemiz gerekecek!

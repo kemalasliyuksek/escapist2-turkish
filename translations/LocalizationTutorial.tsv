@@ -1,0 +1,201 @@
+row	id	en_sha	tr
+2	HUD.Tutorial.Combat	c31041598baf	DÖVÜŞ
+3	HUD.Tutorial.Attack	4cd548f3cc29	Saldır
+4	HUD.Tutorial.Block	211d0bb8cf4f	Blok
+5	HUD.Tutorial.TargetLock	b67b122911a5	Hedef Kilidini Aç/Kapat
+6	HUD.Tutorial.CycleTarget	6c0bb73e3ba7	Kilitli Hedefler Arasında Geçiş
+8	HUD.Tutorial.Routine	a88e1b3398a1	GÜNLÜK PROGRAM
+9	HUD.Tutorial.RoutineInfo	0ebfeae7c00e	Bir sonraki program dilimine gitmek için sarı oku takip et. Gardiyanların dikkatini çekmemek için programa uy.
+11	HUD.Tutorial.Alertness	a772f349ca80	GÜVENLİK SEVİYESİ
+12	HUD.Tutorial.AlertnessInfo	ac53d8315017	Gardiyanlar hapishanede hasar bulduğunda, program dilimleri kaçırıldığında ya da kaçak eşya ele geçtiğinde Güvenlik Seviyesi artar. Yüksek Güvenlik Seviyesi daha fazla gardiyanın devriye gezmesi ve köpeklerin salınması demektir.
+14	HUD.Tutorial.Status	8c2e4a035f5f	DURUM
+15	HUD.Tutorial.StatusInfo	0de502eaaf85	Can, Enerji ve Şüphe karakterinin anlık durumunu oluşturur. Şüpheli hareketler gardiyanların sana karşı şüphesini artırır.
+17	HUD.Tutorial.UseItemHeader	7aa6bd1c3b7c	Eşya KULLAN
+18	HUD.Tutorial.UseItem	2aca6670b3f0	Eşya Kullan
+19	HUD.Tutorial.UseItemInfo	e1fd6fa11550	Bir eşyayı kullanmak için önce kuşanman gerekir. Her eşyanın kullanımı farklıdır.
+21	HUD.Tutorial.UseInventoryHeader	758f487fe8e9	Envanter
+22	HUD.Tutorial.UseInventory	33d3ddf2a70c	Envanteri Kullan
+23	HUD.Tutorial.UseInventoryInfo	f848b264cebf	Kuşanmak istediğin eşyayı seç. Kuşanılan eşyalar kullanılabilir ya da atılabilir.
+25	HUD.Tutorial.TakeItemHeader	3fa38266bd38	Eşya AL
+26	HUD.Tutorial.TakeItem	adace3e5f158	Eşya Al
+27	HUD.Tutorial.TakeItemInfo	1486b3dec9cb	Eşyaları ancak envanterinde yer varsa alabilirsin.
+29	HUD.Tutorial.DiscardItemHeader	ab463a512c49	Eşya AT
+30	HUD.Tutorial.DiscardItem	d40ae3095126	Eşya At
+31	HUD.Tutorial.DiscardItemInfo	a815e7ca5269	Envanterindeki eşyaları yere bırakabilirsin.
+34	HUD.Tutorial.TaggingHeader	b140fb07ae8f	İŞARETLEME
+35	HUD.Tutorial.Tagging	093744671e23	Konum İşaretle
+36	HUD.Tutorial.TaggingInfo	1ddec5ec1ce7	Hapishanedeki yerleri işaretleyebilirsin; işaretlediğin yer her oyuncunun haritasında görünür.
+38	HUD.Tutorial.PickUpLootHeader	8e7c87bc30ff	KALDIR/YAĞMALA
+39	HUD.Tutorial.Looting	fe6eb240027d	Üstünü Ara
+40	HUD.Tutorial.PickUp	0acd8c9ecbee	Bedeni Kaldır
+41	HUD.Tutorial.PickUpLootInfo	a55464f038e5	Baygın karakterlerin üstü aranabilir, kaldırılabilir ve bağlanabilir.
+43	HUD.Tutorial.DesksHeader	9d0ac706e15f	MASALAR
+44	HUD.Tutorial.DeskOpen	bbfc1888dfdb	Masayı Aç
+45	HUD.Tutorial.DeskPickUp	995684d42961	Masayı Kaldır
+46	HUD.Tutorial.DeskClimb	0dcc00c4099d	Masalara doğru yürümeye devam ederek üstlerine çıkabilirsin.
+48	HUD.Tutorial.PutDownHeader	f44f455b60db	YERE BIRAK
+49	HUD.Tutorial.PutDown	21a5c5b10a87	Yere Bırak
+50	HUD.Tutorial.PutDownInfo	372f57e10132	Kaldırılmış karakterler ve masalar yeniden yere bırakılabilir.
+52	HUD.Tutorial.EmoteHeader	7e7748e2279b	İFADE
+53	HUD.Tutorial.Emote	5027e850fe98	İfade
+54	HUD.Tutorial.EmoteInfo	4f5520c0d7a0	İfadeler, çevrim içi oynarken diğer oyuncularla iletişim kurmak için kullanılabilir.
+56	HUD.Tutorial.GymHeader	f848e86c8a8a	SPOR SALONU
+57	HUD.Tutorial.GymInfo	33679c4db61d	Farklı spor aletlerinde çalışmak, biraz Enerji karşılığında Güç ya da Kondisyon özelliğini artırır.
+59	HUD.Tutorial.NPCsHeader	1f94a4d0dc14	KARAKTERLER
+60	HUD.Tutorial.NPCInfo	d49cede58754	Başka bir karakterin menüsüne girerek profilini görebilir ve ona eşya hediye edebilirsin. Bazı mahkûmların senden isteyeceği iyilikler vardır ya da sana eşya satarlar.
+62	HUD.Tutorial.OutfitsHeader	981c1592821c	KIYAFETLER
+63	HUD.Tutorial.OutfitsInfo	63581365cfd1	Karakterin oyuna Mahkûm Kıyafeti ile başlar. Kaçmana yardımcı olması için Gardiyan ve Sağlıkçı kıyafetleri gibi başka kıyafetler çalınabilir ya da üretilebilir.
+65	HUD.Tutorial.QuestLogHeader	8c7d10352cda	İYİLİKLER
+66	HUD.Tutorial.QuestLogInfo	c68409088869	Hapishanelerdeki karakterlerin, para ve eşya ödülleri karşılığında senden isteyeceği iyilikler vardır.\n\nYolunu bulmak için mini haritadaki hedef işaretini kullan.
+68	HUD.Tutorial.CraftingHeader	d5d6798b98af	ÜRETİM
+69	HUD.Tutorial.CraftingInfo	2bd16a7121d7	Aletler ve silahlar gibi eşyalar, hapishanede bulduğun eşyalardan üretilebilir. Üretim, kullanabileceğin tarifleri belirleyen 5 Zekâ kademesine ayrılır.
+71	HUD.Tutorial.KeysHeader	488c5052a0b3	ANAHTARLAR/ANAHTAR KARTLAR
+72	HUD.Tutorial.KeysInfo	066767ec6700	Farklı kapıların kendi renginde anahtarları ya da anahtar kartları olabilir; bunlar çalınıp kopyalanabilir. Kopyalar kullandıkça yıpranır, çalınan orijinaller ise Güvenlik Seviyesini SIKIYÖNETİM'e çıkarır!
+74	HUD.Tutorial.DogsHeader	70930360b81e	KÖPEKLER
+75	HUD.Tutorial.DogsInfo	77be13faf091	Hapishanenin Güvenlik Seviyesi arttıkça köpekler salınır. Köpekler mahkûmların izini sürebilir ve durdurulamaz.
+77	HUD.Tutorial.VisitorsHeader	2fcdc0725a2b	ZİYARETÇİLER
+78	HUD.Tutorial.VisitorsInfo	2b9ad45e5b20	Serbest zamanlarda ziyaretçi odasında oturursan bir ziyaretçi seni görmeye gelebilir. Şanslıysan sana bir hediye bile getirebilir!
+80	HUD.Tutorial.StatsHeader	d05e492820f4	ÖZELLİKLER
+81	HUD.Tutorial.StatsInfo	a307679ede0c	Güç, Kondisyon ve Zekâ karakterinin özelliklerini oluşturur. Güç verdiğin hasarı, Kondisyon Enerji kaybını, Zekâ ise üretim yeteneğini belirler.
+83	HUD.Tutorial.SabotageHeader	6fa6fc3f1a1b	SABOTAJ
+84	HUD.Tutorial.SabotageInfo	52fe9fd4f680	Diğer mahkûmların işleri sabote edilip işlerini kaybetmeleri sağlanabilir. İşin sahibi olan mahkûmu dövmek bunun garanti yoludur.
+86	HUD.Tutorial.EscapingHeader	9ad978505a58	KAÇIŞ
+87	HUD.Tutorial.EscapingInfo	6e93edb96643	Hapishanelerin zayıf noktalarını bulmak için gardiyan devriyelerini gözle. Kaçmana yardımcı olacak yeni eşyalar yapmak için birleştirebileceğin eşyaları bul.
+89	HUD.Tutorial.InfirmaryHeader	d0bedcbfd5a0	Revir
+90	HUD.Tutorial.InfirmaryInfo	e97d1115bdc5	Bir karakterin Canı sıfıra indiğinde bir Sağlıkçı onu Revir'e götürür. Yatakta kalırsan Canın hızla tamamen dolar.
+92	HUD.Tutorial.StudyRoomsHeader	fab341f04768	ETÜT ODASI
+93	HUD.Tutorial.StudyRoomsInfo	76f5afa079a0	Etüt odalarında Zekânı artırmak için alıştırmalar yapabilirsin. Başlamak için ilgili odadaki Zekâ mini oyunuyla etkileşime geç.
+95	HUD.Tutorial.IntellectMinigameHeader	6b20440ff9a2	Zekâ ARTIRMA
+96	HUD.Tutorial.IntellectMinigameInfo	24e4087bc9be	Karakterinin Zekâsını artırmak için ekrandaki talimatları izle. Zekân ne kadar yüksekse yeni eşyalar üretmek için o kadar çok tarif kullanabilirsin.
+98	HUD.Tutorial.FoodHallHeader	6cb323454b1d	YEMEKHANE
+99	HUD.Tutorial.FoodHallInfo	153924e2fe4c	Yemek yemek Canı ve Enerjiyi yeniler. Yemek tezgâhına git, yemeğini al, sonra yemeye başlamak için otur.
+101	HUD.Tutorial.SecurityRoomHeader	c19a83035cd7	GÜVENLİK ODASI
+102	HUD.Tutorial.SecurityRoomInfo	4d7efb68728d	Hapishanenin gardiyanları şüpheli davranışları burada kayda geçirir, bu da Güvenlik Seviyesini artırır. Şüpheli bir davranışı bildirmek üzere olan bir gardiyanı bayıltırsan bunu yapmasını engellersin!
+104	HUD.Tutorial.TransportPrisonsHeader	d725c3f8517e	NAKİL HAPİSHANELERİ
+105	HUD.Tutorial.TransportPrisonsInfo	3ecc62e6a701	Araçların içinde geçen bu hapishanelerden kısa bir süre içinde kaçılmalıdır. Günlük program uygulanmaz, böylece gizlice ya da dövüşerek kaçmak için daha çok serbest zamanın olur.
+107	HUD.Tutorial.LockdownHeader	90f856c19355	SIKIYÖNETİM
+108	HUD.Tutorial.LockdownInfo	b8a8813e7936	Hapishanenin Güvenlik Seviyesi 5 yıldıza ulaştığında hapishanede SIKIYÖNETİM ilan edilir. Belirli bir süre boyunca hücresinin dışında bulunan her mahkûm yakalanıp cezalandırılır!
+110	HUD.Tutorial.GuardTowersHeader	c9b172bf0f6b	GÖZETLEME KULELERİ
+111	HUD.Tutorial.GuardTowersInfo	486c914a2a60	Gözetleme kuleleri hapishanelerin dış alanlarını gözler. Gündüzleri keskin nişancılar şüpheli hareketleri kollar, geceleri de projektörler etrafı tarar.
+113	HUD.Tutorial.SolitaryHeader	acb06b508ea8	TECRİT
+114	HUD.Tutorial.SolitaryInfo	55d2ef278a53	Kurallara aykırı bir şey yaparken yakalanan mahkûmlar Tecrite gönderilir. Oyuncular Tecritteki sürelerini bekleyerek geçirebilir ya da daha erken çıkmak için patates soyabilir!
+116	HUD.Tutorial.FreePeriodsHeader	eb1f6b369acf	SERBEST ZAMAN
+117	HUD.Tutorial.FreePeriodsInfo	676b38702c51	Serbest zaman, gardiyanların düzenini öğrenmek, malzeme toplamak, eşya üretmek ve hapishaneden nasıl kaçacağını planlamak için kullanılabilir.
+119	HUD.Tutorial.ShowersHeader	ce6fac8071bb	DUŞLAR
+120	HUD.Tutorial.ShowersInfo	af58659fbd93	Duş almak Canı ve Enerjiyi yeniler. Duşa başlamak için bir duş kabinine git ve etkileşime geç.
+122	HUD.Tutorial.LightsOutHeader	ab56dbbad0d3	IŞIKLAR SÖNDÜ
+123	HUD.Tutorial.LightsOutInfo	d2f8e85dad4e	Işıklar Söndü vaktinde oyuncuların hücrelerine dönüp uyuması beklenir. Tüm oyuncular gece uyumaya karar verirse zaman ertesi sabaha kadar hızlanır.
+125	HUD.Tutorial.CraftingTreeHeader	b4d6defb43c8	ÜRETİM AĞACI
+126	HUD.Tutorial.CraftingTreeInfo	cf8636589ad4	Üretebileceğin farklı eşyaları beş Zekâ seviyesi belirler. Zekân yüksekse daha karmaşık eşyalar üretebilirsin.
+128	HUD.Tutorial.StatDeteriorationHeader	3a275d49cd23	ÖZELLİK KAYBI
+129	HUD.Tutorial.StatDeteriorationInfo	24d643c595e4	Bayılıp Revir'e ya da Tecrite götürüldüğünde envanterindeki tüm kaçak eşyaları kaybedersin.
+131	HUD.Tutorial.BasicToolsHeader	46d40109db23	BASİT ALETLER
+132	HUD.Tutorial.BasicToolsInfo	0c439a0e315f	Plastik çatal bıçak takımı, basit kesme, delme ve kazma aletleri olarak kullanılabilir. Hapishanede çitler gibi zayıf noktaları ara.
+134	HUD.Tutorial.JobSabotagedHeader	960980cbdff0	NOT NEEDED - DO NOT TRANSLATE
+135	HUD.Tutorial.JobSabotagedInfo	960980cbdff0	NOT NEEDED - DO NOT TRANSLATE
+137	HUD.Tutorial.UndergroundDigHeader	14285454ffc8	KAZI
+138	HUD.Tutorial.UndergroundDigInfo	836d0b71b0f9	Kürek kuşanılıyken renkli nişangâhı referans al. Yeşil nişangâh, o eylemi yapabileceğin anlamına gelir. Yeraltındaki boş bir kareye doğru kazarsan yukarı doğru kazabilirsin.
+140	HUD.Tutorial.AccessCraft	f26e4606e12d	Üretim Menüsünü Aç
+141	HUD.Tutorial.Hold	001c524c7d4b	(Basılı Tut)
+143	HUD.Tutorial.JobOfficeHeader	569f6cd2bd25	İŞ OFİSİ
+144	HUD.Tutorial.JobOfficeInfo	44a8ad78877f	İşin yokken İş Ofisi'ne gitmen gerekir. İş Ofisi görevlileriyle konuşmak sana para kazandırır. İşlere İş Ofisi'nin dışındaki İş Panosu'ndan başvur.
+146	HUD.Tutorial.QuestArrowHeader	af17d3a3acba	HEDEF OKU
+147	HUD.Tutorial.QuestArrowInfo	02b0159b78de	Bazı iyilikler sırasında bir sonraki hedefine gitmek için ekrandaki yeşil okları takip et.
+150	HUD.Tutorial.Job.ShoemakerTitle	4631dcb5a827	AYAKKABICILIK İŞİ
+151	HUD.Tutorial.Job.ShoemakerBodyTextA	aa4a5d3f7cef	Malzeme kutusundan bir Ayakkabı Tabanı ve bir Ayakkabı Kalıbı al, sonra ikisini birleştirip üret.
+152	HUD.Tutorial.Job.ShoemakerBodyTextB	bda8b5fd8233	Makineye Hazır Ayakkabı'yı işleme makinesine koy. İşlem bitince Bitmiş Ayakkabı'yı al.
+153	HUD.Tutorial.Job.ShoemakerBodyTextC	23a17b7ec402	İki Bitmiş Ayakkabı'yı birleştirip bir Çift Ayakkabı yap. Bunu Bitmiş Ayakkabı Kutusu'na koy.
+155	HUD.Tutorial.Job.PaintingTitle	a8a75ccb7379	BOYACILIK İŞİ
+156	HUD.Tutorial.Job.PaintingBodyTextA	09fffc8675b3	Kutudan bir Boya Fırçası ve bir Kutu Boya al. İkisini birleştirip Hazır Boya Fırçası yap.
+157	HUD.Tutorial.Job.PaintingBodyTextB	390862e2702e	Boyanması gereken duvarları bul. Hazır Boya Fırçası'nı seçip duvara uygula.
+158	HUD.Tutorial.Job.PaintingBodyTextC	b49b5702b8c6	Fırçanın boyası bittiğinde Hazır Boya Fırçası'nı yeniden üretmen gerekir.
+160	HUD.Tutorial.Job.WasteDisposalTitle	01e3d56651da	ATIK İMHA İŞİ
+161	HUD.Tutorial.Job.WasteDisposalBodyTextA	58980fe93cbf	Kutudan Yüz Maskesi ve Lastik Eldiven'i al.
+162	HUD.Tutorial.Job.WasteDisposalBodyTextB	40e3dbc8913f	Atık Konteyneri'nden Atık Torbalarını topla.
+163	HUD.Tutorial.Job.WasteDisposalBodyTextC	89d062f9623c	Torbaları imha edilecekleri ilgili yakma fırınına koy.
+165	HUD.Tutorial.Job.PlumbingTitle	9b5415792f09	TESİSATÇILIK İŞİ
+166	HUD.Tutorial.Job.PlumbingBodyTextA	d081add6294b	Kutudan Lavabo Pompası'nı al.
+167	HUD.Tutorial.Job.PlumbingBodyTextB	16f53581fad8	Tıkanan tuvaletleri bul ve Lavabo Pompası'nı kullan.
+170	HUD.Tutorial.Job.FarmingTitle	6062c9fde9e1	ÇİFTÇİLİK İŞİ
+171	HUD.Tutorial.Job.FarmingBodyTextA	e6ec2b97c3c9	Kutulardan Mala ve Tohumlar'ı al.
+172	HUD.Tutorial.Job.FarmingBodyTextB	25aed0a6f348	Küçük bir çukur açmak için yakındaki hazırlanmış toprakta Mala'yı kullan.
+173	HUD.Tutorial.Job.FarmingBodyTextC	616dba77d29d	Çukur kazıldıktan sonra Tohumlar'ı seçip küçük çukura ek.
+174	HUD.Tutorial.Job.FarmingBodyTextD	5a94fb178535	Tohumlar yerleştirildikten sonra, yarı ekili tohumların üzerinde Mala'yı kullan.
+175	HUD.Tutorial.Job.FarmingBodyTextE	5f803c23857c	Kotayı doldurana kadar tekrarla.
+177	HUD.Tutorial.Job.MiningTitle	5eb932928693	MADENCİLİK İŞİ
+178	HUD.Tutorial.Job.MiningBodyTextA	fb34d0880764	Kutudan Ağır İş Koruyucusu'nu al.
+179	HUD.Tutorial.Job.MiningBodyTextB	d1a23ca68b65	Depodan Renkli Taşları al.
+180	HUD.Tutorial.Job.MiningBodyTextC	0a7b451179cb	Bunları ilgili konveyör bantlarına koy.
+182	HUD.Tutorial.Job.BlacksmithTitle	f4f221b08ace	DEMİRCİLİK İŞİ
+183	HUD.Tutorial.Job.BlacksmithBodyTextA	a564df2f7a3b	Kutudan Metal Levhaları al. Metal Levhaları tavlama makinesine koy.
+184	HUD.Tutorial.Job.BlacksmithBodyTextB	7209d03c9269	Hatıra Tabağı'nı tavlama makinesinden çıkar ve bitmiş ürün kutusuna koy.
+187	HUD.Tutorial.Job.EngineeringTitle	a3f9dad03211	MÜHENDİSLİK İŞİ
+188	HUD.Tutorial.Job.EngineeringBodyTextA	e98f84ae9b3b	Kutudan Havya'yı ve Koruyucu Gözlük'ü al.
+189	HUD.Tutorial.Job.EngineeringBodyTextB	58f65ca47849	Hedef oku takip ederek ilgili elektrik kutusuna git.
+190	HUD.Tutorial.Job.EngineeringBodyTextC	318e738366b1	Çubuğu belirtilen alana gelene kadar doldur ve işlem bitene kadar orada tut.
+192	HUD.Tutorial.Job.WoodworkTitle	8ac6aaac5597	MARANGOZLUK İŞİ
+193	HUD.Tutorial.Job.WoodworkBodyTextA	ea8ab78c2796	Kutudan 2 Kereste ve 1 Ahşap Tutkalı al.
+194	HUD.Tutorial.Job.WoodworkBodyTextB	f8810ff5ddbd	Yapıştırılmamış Mobilya elde etmek için 2 Kereste parçasını birleştirip üret.
+195	HUD.Tutorial.Job.WoodworkBodyTextC	4d9658a025b1	Tutkallanmaya Hazır Mobilya elde etmek için Yapıştırılmamış Mobilya'yı Ahşap Tutkalı ile birleştir.
+196	HUD.Tutorial.Job.WoodworkBodyTextD	30e32f7515a4	Bu eşyayı Cila Makinesi'nde kullan.
+197	HUD.Tutorial.Job.WoodworkBodyTextE	3fd2598d409f	Bitmiş Mobilya'yı Cila Makinesi'nden al ve kutuya koy.
+199	HUD.Tutorial.Job.KennelsTitle	1c609588b7fa	KÖPEK BAKIMI İŞİ
+200	HUD.Tutorial.Job.KennelsBodyTextA	2aaf2a419bdc	Mama kabı kutusundan kapları al. Kapları köpek kulübelerinin önüne koy.
+201	HUD.Tutorial.Job.KennelsBodyTextB	d9470c082bda	Köpek Yemi kutusundan Köpek Yemi'ni al. Her köpeği beslemek için kapların her birine Köpek Yemi koy.
+204	HUD.Tutorial.Job.KitchenTitle	2a5417ea2660	MUTFAK İŞİ
+205	HUD.Tutorial.Job.KitchenBodyTextA	247540dda821	Buzdolabından bir Turta Hamuru ve bir Turta İçi al. Turta Hamuru ve Turta İçi'nden bir Çiğ Turta üret.
+206	HUD.Tutorial.Job.KitchenBodyTextB	7206ccd0e081	Çiğ Turta'yı fırına koy. Tam kıvamında piştiğinde fırından çıkar.
+207	HUD.Tutorial.Job.KitchenBodyTextC	23ee442a6085	Pişmiş Turta'yı bir servis tepsisine koy.
+209	HUD.Tutorial.Job.MailSortingTitle	144fc4d9e3d2	POSTA AYIKLAMA İŞİ
+210	HUD.Tutorial.Job.MailSortingBodyTextA	5d69e77fc348	Teslimat bölümünden bir Çuval kaldır ve ayıklama makinesine koy.
+211	HUD.Tutorial.Job.MailSortingBodyTextB	75e99c43bc37	Makine işini bitirince içinden Renkli Mektupları al.
+212	HUD.Tutorial.Job.MailSortingBodyTextC	b1c13973de76	Renkli Mektuplar doğru renkteki kutulara konmalıdır.
+214	Text.JobName.Blacksmith	b919e17acb83	Demircilik
+215	Text.JobDesc.Blacksmith	c3fdbdac1f92	Şu Metal Levhaları döverek Hatıra Tabağı'na az çok benzeyen bir şeye dönüştür.
+216	Text.JobName.Kitchen	d98e82ae3ccb	Mutfak
+217	Text.JobDesc.Kitchen	54d4234416a7	Mutfak buzdolaplarında ne kaldıysa onunla yenebilir turtalar pişir.
+218	Text.JobName.Painting	3c080b85b195	Boyacılık
+219	Text.JobDesc.Painting	1f617c1a4ce7	Hapishanenin her yerinde zevksiz karalamalar türüyor. Üstlerinin boyanması lazım.
+220	Text.JobName.ShoeMaking	3607bae11ae0	Ayakkabıcılık
+221	Text.JobDesc.ShoeMaking	6f98be78f6ed	Elimizde mahkûmlar için Ayakkabıya dönüştürülebilecek birkaç eski hurda var.
+222	Text.JobName.WasteDisposal	0ca6f93c4b58	Atık İmha
+223	Text.JobDesc.WasteDisposal	12aaf8b9b84d	Çöpü çıkaracak birine ihtiyacımız var. Zehirli torbaları geri dönüşümle karıştırma!
+224	Text.JobName.MailSorting	4062e6367e66	Posta Ayıklama
+225	Text.JobDesc.MailSorting	508965d157cd	Mahkûmlara, gardiyanlara ve personele posta geldi. Ayıkla şunları.
+226	Text.JobName.Woodwork	8e4547650ccb	Marangozluk
+227	Text.JobDesc.Woodwork	9fdc9d614189	Kurum içi oduncumuzun tahtalarının düzene sokulması lazım.
+228	Text.JobName.Kennels	abff9cc76375	Köpek Bakımı
+229	Text.JobDesc.Kennels	a02af011afaa	Ölümcül, amansız ve şu an aç olan Bekçi Köpeklerimizin beslenmesi gerekiyor.
+230	Text.JobName.Mining	bf94ba9e2d86	Madencilik
+231	Text.JobDesc.Mining	8e90758dde59	Elimizde daha küçük, anlamsız taşlara ayrılması gereken bir sürü anlamsız taş var.
+232	Text.JobName.Plumbing	283bf30f8624	Tesisatçılık
+233	Text.JobDesc.Plumbing	1e49a90c4d65	Tuvaletler hızla doluyor. Birkaç alet kap ve şu pisliği temizle.
+234	Text.JobName.Farming	a61abd5d17a0	Çiftçilik
+235	Text.JobDesc.Farming	2afacb2ff717	Birkaç çukur aç ve içlerine tohum doldur. Sonra çiçek açmalarını bekle.
+236	Text.JobName.Engineer	729bb48d0f86	Mühendislik
+237	Text.JobDesc.Engineer	8b86b4497cc1	Bozuk sigorta kutularının güzelce lehimlenmesi lazım.
+239	Text.Interact.FarmingJobItems	75e5afe7d6f0	Çiftçilik Malzemeleri
+242	Text.Interact.Painting	30d8ed4ede53	Grafitiyi Temizle
+243	Text.Interact.FarmingA	58fbb55d4f18	Çukur Kaz
+244	Text.Interact.FarmingB	6d0f569d757b	Tohum Ek
+245	Text.Interact.FarmingC	5b5f81309971	Çukuru Doldur
+246	Text.Interact.FarmingD	a6c7ca43026e	Mahsulü Topla
+248	Text.Interact.Engineer	9b28b5c06d6c	Kabloları Lehimle
+249	Text.Interact.CanineA	125f53a9fd79	Kabı Koy
+250	Text.Interact.CanineB	a59be0ad3bbb	Kabı Doldur
+252	Text.HowToPlay.UseItem	18f72e773ba3	Kullanmak için [IN=Use] tuşuna bas. Bir eşyayı kullanmak için önce kuşanman gerekir, her eşyanın kullanımı farklıdır.
+253	Text.HowToPlay.DiscardItem	df6ab3422b47	Bırakmak için [IN=HUD_Drop] tuşunu basılı tut. Envanterindeki eşyaları yere bırakabilirsin.
+254	Text.HowToPlay.DiscardItem_PC	c5fc5d1e86c2	Bırakmak için [IN=SecondaryInteraction] tuşunu basılı tut. Envanterindeki eşyaları yere bırakabilirsin.
+255	Text.HowToPlay.TakeItem	92746f663d46	Bir eşyayı almak için [IN=Pickup] tuşuna bas. Eşyaları ancak envanterinde yer varsa alabilirsin.
+256	Text.HowToPlay.CraftMenu	7bcb70a8302f	Aletler ve silahlar gibi eşyalar, hapishanede bulduğun eşyalardan üretilebilir. Üretim menünü [IN=Open Ingame Menu] ile aç.
+257	Text.HowToPlay.Inventory	32bbd5bfd8e1	Envanterinde gezinmek için [IN=HUD_CycleLeft] ve [IN=HUD_CycleRight] tuşlarına bas. Kuşanmak istediğin eşyayı seç. Kuşanılan eşyalar kullanılabilir ya da atılabilir.
+258	Text.HowToPlay.Combat	acdd3178b1ce	Saldırmak için [IN=Attack], blok için [IN=Block], hedef almak için [IN=CombatTargetting], hedefler arasında geçiş için [IN=CombatTarget_Horizontal].
+259	Text.HowToPlay.Desk	7a94029386a5	Masayı açmak için [IN=Open]. Masayı kaldırmak için [IN=Pickup] tuşunu basılı tut. Masalara doğru yürümeye devam ederek üstlerine çıkabilirsin.
+260	Text.HowToPlay.Loot	b50c4c20532e	Bir bedenin üstünü aramak için [IN=Open]. Bedeni kaldırmak için [IN=Pickup] tuşunu basılı tut. Baygın karakterlerin üstü aranıp kaldırılabildiği gibi bağlanabilir de.
+261	Text.HowToPlay.Drop	57b94052b7d2	Envanterindeki eşyaları yere bırakabilirsin. [IN=HUD_drop] tuşuna bas.
+262	Text.HowToPlay.Tag	5fdd90413fb9	Hapishanedeki yerleri işaretleyebilirsin; işaretlediğin yer her oyuncunun haritasında görünür. Hapishanede bir yeri işaretlemek için [IN=Tag] tuşuna bas.
+263	Text.HowToPlay.Emote	297e8815fab1	İfadeler, çevrim içi oynarken diğer oyuncularla iletişim kurmak için kullanılabilir. Farklı ifade kategorilerini açmak için [IN=EmoteCategory1] [IN=EmoteCategory2] [IN=EmoteCategory3] [IN=EmoteCategory4] kullan.
+265	Text.Menu.SecurityBoardTitle	6b973baf32d0	Güvenlik Seviyesi
+266	Text.Menu.SecurityBoardBody1	238295a1a5d9	Güvenlik Seviyesi mini haritanın altında gösterilir. Bir mahkûm program dilimini kaçırırsa ya da bir gardiyan hapishanede hasar bulup Gardiyan Odası'na bildirirse yükselir. Güvenlik Seviyesi her günün başında düşer.
+267	Text.Menu.SecurityBoardBody2	d39d8fca95a0	Her yıldızla birlikte hapishanede daha fazla gardiyan ve köpek devriye gezer. Beş yıldızda hapishanede Sıkıyönetim ilan edilir ve Özel Harekât timi salınır. Bir mahkûm Sayımı kaçırırsa ya da hapishaneye zarar verirken yakalanırsa da anında Sıkıyönetim ilan edilir.
+269	&Text.Player.TunnelSupport	10b25fb2802a	Tünelin bir Tahta Desteğe ihtiyacı var!

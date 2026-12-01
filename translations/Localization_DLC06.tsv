@@ -1,0 +1,169 @@
+row	id	en_sha	tr
+2	Text.Item.Cardboard	4c5895c2638f	Karton
+3	Text.Item.BluePaint	9b6db3b33f86	Mavi Boya
+4	Text.Item.RedPaint	bc2e6466bcf8	Kırmızı Boya
+5	Text.Item.YellowPaint	fce6b7781dd4	Sarı Boya
+6	Text.Item.LaptopPassword	69080ce50176	Dizüstü Bilgisayar Şifresi
+7	Text.Item.SleighChipset	d9d7b1b58647	Kızak Yonga Seti
+8	Text.Item.ReindeerFood	2d2938a660f6	Ren Geyiği Yemi
+9	Text.Item.DicedVegetables	b1a59f54ba7e	Doğranmış Sebze
+10	Text.Item.OilCan	920f512fba5b	Yağdanlık
+11	Text.Item.USBStick	775a1171ab17	USB Bellek
+12	Text.Item.CandyCane	7ac027301046	Baston Şeker
+13	Text.Item.AIModule	e8119eda8100	Yapay Zekâ Modülü
+14	Text.Item.CardboardBox	0ab6b32d4030	Karton Kutu
+15	Text.Item.CandyPain	888a80f0f4fa	Baston Acı
+19	Text.Menu.DLCName06	2220a978bf74	Snow Way Out
+20	Text.Prison.DLC06	2220a978bf74	Snow Way Out
+21	Text.Menu.DLCDescription06	66232d57615b	Yaramazlar listesini bırakıp zenginler listesine geçen Noel Baba, ürünlerini dünyanın her yerine gönderen kendi patlama yapan çevrim içi mağazasını açtı! Yine de uslu dursan iyi olur; masanda bir kömür parçasıyla uyanmak dertlerinin en küçüğü!
+23	Text.Presence.InGamePrison18	21911d532207	Snow Way Out'ta uzun bir vardiyaya giriyor! Gün %DAY%
+24	Text.Presence.EscapedPrison18	d3306db64c6a	Snow Way Out'tan son kez mesaiyi bitirdi! Gün %DAY%
+26	Text.ActivityFeed.EscapedPrison18.Cap	1d0e8e1fbaec	$USER_NAME_OR_ID, Snow Way Out'ta mesaiyi bitirdi!
+28	Text.Milestone.DLC06.Escape1	0ad448dd71f4	Sınır Dışı
+29	Text.Milestone.DLC06.Escape2	ef7643801b5d	Oyuncak Değil, Koleksiyon Parçası
+30	Text.Milestone.DLC06.Escape3	f6ba720b8914	Pil Dahil Değildir
+32	EscapeMethods.DLC06_Single	ef7643801b5d	Oyuncak Değil, Koleksiyon Parçası
+33	EscapeMethods.DLC06_Multi	f6ba720b8914	Pil Dahil Değildir
+34	Text.Frontend.DLC06.Name	2220a978bf74	Snow Way Out
+38	Text.JobName.DLC06Engineering	729bb48d0f86	Mühendislik
+39	Text.JobDesc.DLC06Engineering	75263908a961	Teslimat hatlarımızı %100 çalışır tut
+41	HUD.Tutorial.Job.DLC06EngineeringBodyTextA	e98f84ae9b3b	Kutudan Havya'yı ve Koruyucu Gözlük'ü al.
+42	HUD.Tutorial.Job.DLC06EngineeringBodyTextB	58f65ca47849	Hedef oku takip ederek ilgili elektrik kutusuna git.
+43	HUD.Tutorial.Job.DLC06EngineeringBodyTextC	318e738366b1	Çubuğu belirtilen alana gelene kadar doldur ve işlem bitene kadar orada tut.
+45	HUD.Interact.Job.DLC06Engineering.Materials	7b7674613cf0	Havya ve Gözlük
+47	HUD.Interact.Job.DLC06Engineering.TorchJobA	9b28b5c06d6c	Kabloları Lehimle
+49	HUD.Interact.Job.DLC06Engineering.NeedFuel	1323ddb9234c	Koruyucu Gözlük lazım…
+50	HUD.Interact.Job.DLC06Engineering.NeedLighter	8301f0d8b55d	Havya lazım…
+54	Text.JobName.FeedReindeerName	fdb0ed2c4482	Ren Geyiği Besleme
+55	Text.JobName.FeedReindeerDesc	d39670077007	Uçmak acıktıran bir iştir.
+57	HUD.Tutorial.Job.FeedReindeerBodyTextA	41551f5bdae8	Kutudan Ren Geyiği Yemi'ni al.
+58	HUD.Tutorial.Job.FeedReindeerBodyTextB	0b02168b5bf8	Ren Geyiği Yemi'ni boş yalaklara koy.
+59	HUD.Tutorial.Job.FeedReindeerBodyTextC	3f51a3ed5cbf	Kutudan Doğranmış Sebze'yi al.
+60	HUD.Tutorial.Job.FeedReindeerBodyTextD	1d1ff0c90bec	Doğranmış Sebze'yi yalaklara koy.
+62	HUD.Tutorial.Job.FeedReindeer.NeedReindeerFood	ec5346e35720	Ren Geyiği Yemi Koy
+63	HUD.Tutorial.Job.FeedReindeer.NeedDicedVegetables	7bddf5b9b0fa	Doğranmış Sebze Koy
+65	HUD.Tutorial.Job.FeedReindeer.ReindeerFeed	372ee3e178c1	Ren Geyiği Yemi
+66	HUD.Tutorial.Job.FeedReindeer.DicedVegetables	cc3b04b76505	Doğranmış Sebze
+70	Text.JobName.DestroyLettersName	f544fecdedaf	Mektup İmhası
+71	Text.JobName.DestroyLettersDesc	f44efadf95b1	Odak noktamız teslimat işi.
+73	HUD.Tutorial.Job.DestroyLettersBodyTextA	e655a0c6819e	Kutudan bir çuval mektup al.
+74	HUD.Tutorial.Job.DestroyLettersBodyTextB	8424bc9a9d51	Onları ocağa at.
+76	Text.NamePlateDistance.BoxOfLetters	d11b740ac316	Mektup çuvalları
+80	Text.JobName.RobotService	0ea94544598e	Robot Bakımı
+81	Text.JobDesc.RobotService	0d288a14a14d	Değerli işçilerimizi en iyi durumda tut.
+83	HUD.Interact.Job.RobotServicetepA	898942ec734e	Kutudan Yağdanlık'ı al.
+84	HUD.Interact.Job.RobotServiceStepB	580b148e36f4	Robotlar odaya girip bakımı bekleyecek.
+85	HUD.Interact.Job.RobotServiceStepC	8727f5399dc4	Robotun önünde dur ve bakımı tamamla.
+87	Text.Interact.ServiceRobot	643acfa763b0	Robota Bakım Yap
+89	&Text.Customer.WaitingForServiceRobot	a72db990c12a	Yerimdeyim…
+92	&Text.Customer.RobotServiced	28e30c67ef9b	Bakım tamamlandı…
+95	&Text.Customer.RobotServiceInProgress	5a290d1e8958	Bu iş görür
+96	&Text.Customer.RobotServiceInProgress	ab46e78ce223	Yepyeni gibi oldu
+98	HUD.Interact.Job.RobotServicingOilCans	da6adf7baefe	Yağdanlıklar
+100	HUD.Interact.Job.NeedOilCan	6daa4c488c1b	Yağdanlık lazım…
+104	Text.Quest.Unionised.Name	226cae2e5143	Sendikalı
+105	Text.Quest.Unionised.Desc	689c244b3e47	Buradaki koşullar berbat… Biraz önce tuvalet molası istedim diye dayak yedim! Bana bir İlk Yardım Çantası getirebilir misin? Başım çatlıyor…
+106	Text.Quest.Unionised.FirstObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+107	Text.Quest.Unionised.Pt2.Desc	efebe67bd4d3	Çalışma koşullarımızdan şikâyet eden mektuplar gönderdik ama kaybolup duruyorlar. Söylentiye göre gardiyanlar mektupları 'Neden daha çok robota ihtiyacımız var' etiketli bir kutuda saklıyormuş. O kutuyu bana getir…
+108	Text.Quest.Unionised.SecondObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+109	Text.Quest.Unionised.Pt3.Desc	dc4b4cbf9512	İş çığırından çıktı, bir mesaj vermemiz lazım! Grev vakti! Yani bir gardiyana cücelerin cephaneliğindeki en korkunç silahla grev yapmaktan bahsediyorum… Baston Acı!
+110	Text.Quest.Unionised.ThirdObjective	8c5e42952d07	$ItemToCraft ile döv: $CombatTarget
+114	Text.Quest.ChristmasPast.Name	dd00e3b40d83	Geçmiş Noellerin Hayaleti
+115	Text.Quest.ChristmasPast.Desc	2fcd4ff5d572	Bütün bu otomasyon ve 24 saat teslimattan önce buraların nasıl olduğunu Noel Baba'ya hatırlatmamız lazım… Buralarda bir yerde bir Boyalı Tahta Asker olmalı, onu masasına koy…
+116	Text.Quest.ChristmasPast.FirstObjective	3bd06dc40693	$ItemToGet eşyasını Noel Baba'nın masasına koy
+117	Text.Quest.ChristmasPast.Pt2.Desc	829135001bdf	Keyfi hâlâ yerine gelmedi… geçen Noel döndüğünden beri eskisi gibi değil. Acaba bir Meyveli Turta onu neşelendirir mi? Sen bir tane üret, ben ona veririm!
+118	Text.Quest.ChristmasPast.SecondObjective	3b4d05c881da	$QuestGiver için üret: $ItemToCraft
+119	Text.Quest.ChristmasPast.Pt3.Desc	580fc81eb3a4	O meyveli turta ona dayak yediği ve kıyafetinin çalındığı günleri hatırlattı! Bu çevrim içi imparatorluk başlamadan önceki hepimizin bir fotoğrafını ona göndermeliyiz… Tek sorun, o fotoğraflara gardiyanların el koymuş olması…
+120	Text.Quest.ChristmasPast.ThirdObjective	3bd06dc40693	$ItemToGet eşyasını Noel Baba'nın masasına koy
+124	Text.DLC06.SinglePlayerTip.Name	ef7643801b5d	Oyuncak Değil, Koleksiyon Parçası
+125	Text.DLC06.SinglePlayerTip.Desc	a2f69694e509	Noel Baba yeni bir aksiyon figürü için toplu sipariş verdi. \n\nGerçeğe benzeyen bir Aksiyon Figürü kutusu üretebilirsen o robotlar onu hiç sorun çıkarmadan alıp anında kargoya verir. \n\nMağazadaki ilanları kontrol eden dizüstü bilgisayara eriştiğinden emin ol. O olmadan insanlar sipariş veremez. Noel Baba onun şifresini ofisinde güvenle saklıyor…
+127	Text.DLC06.MultiPlayerTip.Name	f6ba720b8914	Pil Dahil Değildir
+128	Text.DLC06.MultiPlayerTip.Desc	3ec76ada6eb5	Koca adam otonom kızak programına para gömüyor! Prototiplerden birinde yerde kalmasını sağlayacak bazı kilit parçalar eksik. \n\n Önce güç lazım, sonra çevrim içi işi ayakta tutan sunucuların yanında kilit altında tutulan Yapay Zekâ Modülü gerekecek. Son olarak kızağın izleyeceği teslimat koordinatları lazım… onlar da depoda bir yerde duruyor…
+130	Text.DLC06.SinglePlayerEscapeNote.Title	e6691c9333fd	Depo dronlarına…
+131	Text.DLC06.SinglePlayerEscapeNote.Body	54ef901e5d73	Yeni aksiyon figürü sevkiyatı gecikti. Geldiklerinde mağazaya ilan eklemeyi unutmayın. Bu ucuz zırıltılar bu yılın en gözde ürünü olacak; ilana koyar koymaz raflardan uçup gitmeleri lazım!
+133	Text.DLC06.MultiPlayerEscapeNote.Title	1f375fb68b23	LÜTFEN OKUYUN.
+134	Text.DLC06.MultiPlayerEscapeNote.Body	3f4563a88e6b	Kızak 2.0 neredeyse bitti. Bu prototip, Noel Baba yeni teknolojiyi iş başında gösterebilsin diye olası yatırımcılar gelene kadar bekletilecek. Kilit parçalar o zamana kadar kızağın DIŞINDA kalacak; ihtiyacımız olan son şey onun teslimat simülasyonu yapıp vınlayarak uçup gitmesi.
+138	Text.Name.RobotWorker.Prefix	a677c9aeff92	İşçi Robot
+142	Text.ActionFigureEscape.Stage01.Succeed	96f5b731c44a	Şimdi biraz Mavi Boya!
+143	Text.ActionFigureEscape.Stage01.Fail	52b0f4df1204	Buraya bir Karton Kutu koymam lazım…
+144	Text.ActionFigureEscape.Stage02.Succeed	4d5b35d2a97c	Sırada biraz Sarı Boya var…
+145	Text.ActionFigureEscape.Stage02.Fail	817bca819d0a	Biraz Mavi Boya ile başlayacağım…
+146	Text.ActionFigureEscape.Stage03.Succeed	f9eb7a90c022	Şimdi Kırmızı Boya…
+147	Text.ActionFigureEscape.Stage03.Fail	3802c84a1675	Sarı Boya bulmam lazım…
+148	Text.ActionFigureEscape.Stage04.Succeed	3f7ccb287dfe	Kusursuz! Şimdi mağazaya ilan verelim…
+149	Text.ActionFigureEscape.Stage04.Fail	27919cd79cd1	Kırmızı Boya bulmam lazım…
+151	Text.ActionFigureEscape.Stage05.Fail	a2abf7e6b052	Şimdi siparişleri kontrol eden dizüstü bilgisayarı bulalım...
+155	Text.ActionFigureEscape.Laptop.Interact	8eb69bf9e530	Dizüstü Bilgisayarı Kullan
+156	Text.ActionFigureEscape.Laptop.Stage01.Succeed	59e9d451f72d	Pekâlâ, mağazaya yeni bir ilan ekledim…
+157	Text.ActionFigureEscape.Laptop.Stage01.Fail	999f036f3c3b	Kilitli! Şifre nerede?!
+158	Text.ActionFigureEscape.Laptop.NoMore	9824ca05ccea	Depoya inmem lazım…
+160	Text.ActionFigureEscape.TooManyPlayers	6650babfa7b0	Bu şekilde ancak tek başıma kaçabilirim…
+161	Text.ActionFigureEscape.Interact	19453190532d	Aksiyon Figürü Kutusu Yap
+165	Text.Sleigh2.Stage01.Succeed	a2c9217774bc	Elektrik geldi!
+166	Text.Sleigh2.Stage01.Fail	64f955f6ff1c	Bu şeyi açmak için bir Enerji Modülü lazım…
+167	Text.Sleigh2.Stage02.Succeed	5911bbf92468	Çalışıyor, şimdi ona nereye gideceğini söyleyelim!
+168	Text.Sleigh2.Stage02.Fail	061c683cf758	Görünüşe göre Kızak 2.0 Yonga Seti lazım…
+169	Text.Sleigh2.Stage03.Succeed	53a198db9e6e	Artık her şey hazır!
+170	Text.Sleigh2.Stage03.Fail	465eb727155e	Noel Baba'nın teslimat adreslerinin olduğu USB belleği lazım…
+172	Text.Sleigh2.Interact	986786bf13c0	Kızak 2.0'ı Hazırla
+173	Text.Sleigh2.TooFewPlayers	59b799cc6beb	Bunu tek başıma yapamam…
+174	Text.Sleigh2.PlayerProximity	d8653ad15e79	Diğerleri olmadan gidemem!
+178	Text.DLC06.Intro.A	03ae47794994	Tamam, kayıttayız…
+179	Text.DLC06.Intro.B	5f1eda4f55ac	Bu son iş güncellemesine hoş geldiniz
+180	Text.DLC06.Intro.C	702bacf1585d	Size buralardaki son değişiklikleri göstereceğim
+181	Text.DLC06.Intro.D	0316c6c215f7	büyümemizin bir parçası olarak…
+182	Text.DLC06.Intro.E	f50cbfb7500b	pazar lideri olma yolunda!
+184	Text.DLC06.Intro.F	ae842b355f08	Depomuz hiç olmadığı kadar verimli!
+185	Text.DLC06.Intro.G	3d4c0c57d3f9	Şunu izleyin…
+186	Text.DLC06.Intro.H	673c5354cba2	ROBOT
+187	Text.DLC06.Intro.I	b24c8e11e2ad	SİPARİŞ SİMÜLE ET. ŞU CÜCEYİ KULLAN
+188	Text.DLC06.Intro.L	34046264f940	AAARRRGGHHH!
+189	Text.DLC06.Intro.M	f9121ee34a4c	Gördünüz mü! Saniyeler… kelimenin tam anlamıyla saniyeler!
+191	Text.DLC06.Intro.N	8d73385496c0	Aklınıza gelen her şeyi satıyoruz!
+192	Text.DLC06.Intro.O	416444c4d641	Bir şey söyleyin….
+193	Text.DLC06.Intro.P	3b789220842b	Iıı… yenebilir bahçe mobilyası…
+194	Text.DLC06.Intro.Q	c8280c7522e6	VAR! Hem de yarın sabah 9'a kadar teslim edilebilir
+195	Text.DLC06.Intro.R	c71befd014bb	Stokta olmayan her şey anında eklenebilir
+196	Text.DLC06.Intro.S	09b8c63330b3	Tam burada, izleyin…
+197	Text.DLC06.Intro.T	0596866f53ea	Şuradaki bitkiyi az önce mağazaya koydum
+198	Text.DLC06.Intro.U	a59f3e6a0cd0	SATILDI!
+199	Text.DLC06.Intro.V	083056ef3ac7	Bir mutlu müşteri daha!
+201	Text.DLC06.Intro.W	f8491d360641	Otonom kızak projesi tamamlanmak üzere
+202	Text.DLC06.Intro.X	e18da63d42c0	Bu kızakların beslenmeye ya da dinlenmeye ihtiyacı olmayacak…
+203	Text.DLC06.Intro.Y	035b22471243	Büyümemizi hiçbir şey durduramayacak!
+205	Text.DLC06.Intro.Z	2a767e0deb28	Cüceler hâlâ bir kambur…
+206	Text.DLC06.Intro.AB	78a8aba56b8e	Yani… kayda değer bir masraf
+207	Text.DLC06.Intro.AC	5b181fcd94b9	Kârı daha da artırmak için yaşam koşullarını
+208	Text.DLC06.Intro.AD	09f88cf05dfe	'optimize etmeye' devam ettik
+210	Text.DLC06.Intro.AE	9ccc9e5c6d41	Güncellememiz burada sona eriyor, unutmayın…
+211	Text.DLC06.Intro.AF	9c4ac098067a	Ho Ho Hoo, ne kadar para kazanıyoruz?!
+212	Text.DLC06.Intro.AG	5105730eeaa2	Yeterince değil!
+213	Text.DLC06.Intro.AH	bca3aa345b9b	Hoşça kalın millet…
+215	Text.DLC06.Intro.AI	ec99f7c2bab6	İŞ BAŞINA
+220	Text.DLC06.Generic.A	2c1402349022	KIZAK BULUNDU!
+221	Text.DLC06.Generic.B	16f48b3370c5	KURTARMA BAŞLATILIYOR
+222	Text.DLC06.Generic.C	d2e2a785a7cc	KURTARMA BAŞARISIZ
+223	Text.DLC06.Generic.D	ec58b63501b8	**HATA**
+224	Text.DLC06.Generic.E	846894ea6ba1	**YENİDEN BAŞLATILIYOR**
+225	Text.DLC06.Generic.F	f9b2ddcde211	Bunlar mı bizim yerimizi alacak?
+226	Text.DLC06.Generic.G	be88cb8c21a5	Hay aksi…
+227	Text.DLC06.Generic.H	08272b053e9a	KAÇAK!
+228	Text.DLC06.Generic.I	0cada19171dc	YOK ET! YOK ET! YOK ET!
+232	Text.DLC06.SP.A	2dd8a32a61fe	Şimdi bir sipariş verilmesini bekleyelim…
+233	Text.DLC06.SP.B	226af054aee2	ÜRÜN BULUNDU
+234	Text.DLC06.SP.C	f289a66cebf3	PAKETLEME BAŞLIYOR
+235	Text.DLC06.SP.D	2bbf1231f160	Hav! Hav!
+236	Text.DLC06.SP.E	efb4e361d7b5	ÜRÜNÜNÜZÜN TADINI ÇIKARIN
+237	Text.DLC06.SP.F	e81b3cab5032	BUGÜNKÜ HİZMETİMİZDEN…
+238	Text.DLC06.SP.G	b02a0adc4b73	MEMNUN KALDINIZ MI?
+239	Text.DLC06.SP.H	10684ad23a54	1 HİÇ MEMNUN DEĞİLİM
+240	Text.DLC06.SP.I	e16ebf35b49a	10 ÇOK MEMNUNUM
+241	Text.DLC06.SP.J	a31d738a5091	GRRRRRRR
+242	Text.DLC06.SP.K	304bc9496ce6	TEŞEKKÜR EDERİZ
+246	Text.DLC06.MP.A	67d1be3a5acb	Koordinatlar girildi!
+247	Text.DLC06.MP.B	d55561c3716c	Hadi yapalım şunu
+248	Text.DLC06.MP.C	6a479724d1ce	DEMEK BÖYLE HİSSETTİRİYOR…
+249	Text.DLC06.MP.D	73640d5f6ce5	ESKİMİŞ OLMAK?
+250	Text.DLC06.MP.E	adc5f48112a1	OFF!
+251	Text.DLC06.MP.F	50d2d9b9a1d3	IYY!
+252	Text.DLC06.MP.G	7cf6a54193df	Eh, hiç de fena değil, değil mi?

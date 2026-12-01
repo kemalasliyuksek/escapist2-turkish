@@ -1,0 +1,232 @@
+row	id	en_sha	tr
+2	Text.Item.Gemstone	bc0525f024a4	Değerli Taş
+3	Text.Item.MoltenMetal	27a63b11cc0f	Erimiş Metal
+4	Text.Item.ReplicaLute	5f0e75940c34	Replika Lavta
+5	Text.Item.TorchFuel	de276e4ee6c5	Meşale Yakıtı
+6	Text.Item.MetalIngot	db7ddb7a5d8d	Metal Külçe
+7	Text.Item.Horseshoe	4e46d8b1843c	Nal
+8	Text.Item.Rivets	4aae449975a4	Perçinler
+9	Text.Item.WoodenPeg	62b5b800572b	Tahta Çivi
+10	Text.Item.LeatherStrap	ebe0bfec677f	Deri Kayış
+11	Text.Item.StoneTablet	1510eb771902	Taş Tablet
+12	Text.Item.PlasticChalice	22ef3d403e03	Ucuz Plastik Kadeh
+13	Text.Item.MedievalHalbard	0690045631fe	Derme Çatma Teber
+14	Text.Item.MedievalStaff	03cb73ee9206	Derme Çatma Asa
+15	Text.Item.MedievalSword	62c90a7d6ec9	Derme Çatma Kılıç
+16	Text.Item.MedievalHelmet	53291eb99e38	Derme Çatma Şövalye Miğferi
+17	Text.Item.MedievalChestPlate	472089ede2a7	Derme Çatma Göğüs Zırhı
+18	Text.Item.MedievalGreaves	1a1dea76c64a	Derme Çatma Bacak Zırhı
+19	Text.Item.MedievalGauntlets	c70310ed5c4c	Derme Çatma Zırh Eldiveni
+20	Text.Item.MedievalHalfCatapultFrame	7afd1ed09420	Yarım Mancınık İskeleti
+21	Text.Item.MedievalCatapultBeam	faad441017f0	Mancınık Kolu
+22	Text.Item.MedievalCatapultBucket	07f5ed6bfcae	Mancınık Kepçesi
+23	Text.Item.MedievalWoodenOar	5727918e96f0	Tahta Kayık Küreği
+24	Text.Item.MedievalCatapultCounterWeight	2086be2ab6a8	Mancınık Karşı Ağırlığı
+26	Text.CaidensDesk.Title	04a2f3ccab01	Caiden'ın Masası
+30	Text.ConstructCatapult.Interact	bfb5b1977c88	Mancınığı Kur
+32	Text.CatapultEscape.Stage01.Fail	38727c88aa7a	Bir Yarım Mancınık İskeleti üretmemiz lazım…
+33	Text.CatapultEscape.Stage01.Succeed	4abc52007829	Harika, şimdi öbür yarısı!
+34	Text.CatapultEscape.Stage02.Fail	8bbefaed9775	Bir Yarım Mancınık İskeleti daha üretmemiz lazım…
+35	Text.CatapultEscape.Stage02.Succeed	aaa582db383c	Sırada Mancınık Kolu'nu üretmek var…
+36	Text.CatapultEscape.Stage03.Fail	adfcfd67e1e3	Bir Mancınık Kolu üretmemiz lazım
+37	Text.CatapultEscape.Stage03.Succeed	70d89db51e67	Şimdi Mancınık Karşı Ağırlığı'nı bulmamız lazım
+38	Text.CatapultEscape.Stage04.Fail	6585fcf8a59b	O Mancınık Karşı Ağırlığı buralarda bir yerde olmalı?
+39	Text.CatapultEscape.Stage04.Succeed	4c9e9d7c67b9	Son olarak Mancınık Kepçesi'ni üretmemiz lazım!
+40	Text.CatapultEscape.Stage05.Fail	580955ef9be3	Mancınık Kepçesi'ni üretmemiz lazım…
+41	Text.CatapultEscape.Stage05.Succeed	bf707f257bfe	Bu… çok güzel, artık buradan çıkabiliriz!
+43	Text.CatapultEscape.TooFewPlayers	59b799cc6beb	Bunu tek başıma yapamam…
+44	Text.CatapultEscape.PlayerProximity	d8653ad15e79	Diğerleri olmadan gidemem!
+48	Text.LeverInteraction.Interact	fd0b473c9cb3	Kolu Çek
+50	Text.MPLeverInteraction.Succeed	60479718d809	O kapılar açıldı!
+52	Text.DynamicLeverInteraction.Fail	5d8006504235	Kol kırık, yerine bir Süpürge Sapı geçer mi acaba?
+53	Text.DynamicLeverInteraction.Succeed	674478db49cc	Kapı açıldı!
+57	Text.ConstructArmour.Interact	a8a03837676a	Zırh Takımını Birleştir
+59	Text.ArmourEscape.Stage01.Fail	aef4e7439457	Bir Derme Çatma Bacak Zırhı üretmem lazım…
+60	Text.ArmourEscape.Stage01.Succeed	888c9cfbbe2e	Şimdi bir Derme Çatma Göğüs Zırhı!
+61	Text.ArmourEscape.Stage02.Fail	e07676c8d84f	Bir Derme Çatma Göğüs Zırhı üretmem lazım…
+62	Text.ArmourEscape.Stage02.Succeed	d72c0fe8d4d8	Sırada bir Derme Çatma Zırh Eldiveni üretmek var.
+63	Text.ArmourEscape.Stage03.Fail	28bdd77d4eb7	Bir Derme Çatma Zırh Eldiveni üretmem lazım.
+64	Text.ArmourEscape.Stage03.Succeed	b5df4dd7e96e	İyi görünüyor! Şimdi Miğfer!
+65	Text.ArmourEscape.Stage04.Fail	baa8ffa66c7e	Bir Derme Çatma Şövalye Miğferi üretmem lazım.
+66	Text.ArmourEscape.Stage04.Succeed	676623b40227	Şimdi bir silah lazım, bir Kılıç…
+67	Text.ArmourEscape.Stage05.Fail	90040b3d376e	Bir Derme Çatma Kılıç üretmem lazım.
+68	Text.ArmourEscape.Stage05.Succeed	728f67903d4f	Vakit neredeyse geldi!
+70	Text.ArmourEscape.NotEnoughStrengthOLD	b7ea2073e668	Önce Gücümü artırmam lazım!
+72	Text.ArmourEscape.TooManyPlayers	6650babfa7b0	Bu şekilde ancak tek başıma kaçabilirim…
+76	Text.FixBoat.Interact	604aff525ac6	Tekneyi Tamir Et
+78	Text.FixBoat.Stage01.Fail	2a6993cfad86	Biraz Kereste bu şeyi yeniden denize açılır hale getirir…
+79	Text.FixBoat.Stage01.Succeed	3c08165cffe1	Sırada bir Tahta Kayık Küreği üretmek var.
+80	Text.FixBoat.Stage02.Fail	c7a166536419	Bir Tahta Kayık Küreği üretmem lazım…
+81	Text.FixBoat.Stage02.Succeed	6b0dd18d9608	Tek Kürekle pek uzağa gidilmez!
+82	Text.FixBoat.Stage03.Fail	dfafc70bfd58	Bir Tahta Kayık Küreği daha üretmem gerekecek…
+83	Text.FixBoat.Stage03.Succeed	941494426eb4	Her şey tıkırında, yelken açmaya hazır!
+85	Text.FixBoat.PlayerProximity	d8653ad15e79	Diğerleri olmadan gidemem!
+89	Text.UndergroundEscapeHintTitle	26e809faf8ac	Vikont J. Locke II'den bir mesaj
+90	Text.UndergroundEscapeHintBody	e0ccce7d6e05	Sadık hizmetkârıma, yardımcıma ve ara sıra dostuma; şayet bu mektubu okuyabilecek kadar yaşarsan.\nÇok müteessirim, saldırganlarımızın surlara bu denli hevesle tırmanacağını hiç beklememiştim.\nAynı acele ve şevkle gizli kaçış tüneline yöneldim. Öldüğünü varsayarak takipçilerimin yolunu kesmek için tüneli çökertmeyi seçtim. Ek tedbir olarak kapı mekanizması kilitlenecek ve bana zarar vermek isteyenlerin işini daha da zorlaştırmak için kolu kırılacak.\n\nHendeği aşıp kaçacak, sonra bir sığınak arayacağım. Uzun yıllar süren hizmetin için minnettarlığımı ancak dile getirebilirim; ama çok iyi bildiğin üzere benim hayatım seninkinden kayda değer ölçüde daha kıymetlidir.\n\nVikont J. Locke II
+91	Text.MPPuzzleHintTitle	7fec51af2777	Lütfen Okuyun!
+92	Text.MPPuzzleHintBody	026221b18f8e	Burada çalışacak bir sonraki kişiye:\n\nŞu anki 'öngörülemeyen nakit akışı sorunu' yüzünden işi bıraktık; üst katlara çıkmak için iplerini kullanman gerekecek, adımına dikkat et.
+93	Text.MPEscapeHintTitle	f3d4d8643e03	Personel Duyurusu
+94	Text.MPEscapeHintBody	c3875d190e33	Önümüzdeki aylarda kale arazisinde bir mancınık belirirse telaşlanmayın. Gerekli fonu bulur bulmaz, güzel bir turistik cazibe merkezi ve çok ihtiyaç duyulan ek bir gelir kaynağı olacak replikayı inşa etmesi için müteahhit getirmeyi planlıyoruz. Buralı insanlar, karpuzların birkaç yüz metre öteye fırlatılmasını izlemek için iyi para verecek tiplere benziyor.
+95	Text.SPEscapeHintTitle	573a0575861f	Yapılacaklar:
+96	Text.SPEscapeHintBody	9d57f0c9a7c5	\n - Zırh takımını sat - Yapıldı\n\n - Alıcıya yorum bırak - Yapıldı (Ne kadar hoş bir genç kadın)\n\n(YENİ) Personel toplantısına kadar satılan zırh takımının yerine diğer dört takımla uyumlu bir replika koy; belki yerel bir okula ne kadar inandırıcı bir replika yapabileceklerini sorarım?
+98	Text.DLC05.SinglePlayerTip.Name	38c99513add5	Sadece Bir Sıyrık
+99	Text.DLC05.SinglePlayerTip.Desc	6f82dd2d59b7	Müdür, Beşinci kattaki galeride duran orijinal zırh takımlarından birini satmak zorunda kaldı; ama şimdi zavallı herif, yakında tam da o odada bir etkinlik düzenlemesi gerektiğini hatırlayınca boşluğu dolduracak bir replika bulmaya çalışıyor…\nBu etkinliğin amacı bütün gardiyanları mali sıkıntıların ve kaygıların abartıldığına (abartılmıyor) ikna etmek ve hepsinin işi bırakmasını engellemek (engellemeyecek).\nAma bir fırsat sunuyor… Bütün gardiyanlar orada olacak. O sırada odada biri olursa ve belli ölçüde 'korunuyorsa'… gardiyanları kolayca alt edip Müdürü pazarlık yapmaktan başka çaresi kalmayacak duruma düşürebilir…
+101	Text.DLC05.MultiPlayerTip.Name	de85e4a0dffd	Günü Kuşat (Çok Oyunculu İpucu)
+102	Text.DLC05.MultiPlayerTip.Desc	6f3ba9b7ebf7	Rivayete göre eskiden burada koca bir mancınık varmış; zamanın vikontu kirli çamaşırlarını yıkatmak için onunla yakındaki kasabaya fırlatırmış. Buraların efsanesidir; şimdiki müdürün de bundan haberi var ve bundan nemalanmayı umuyor.\nZiyaretçi çekmek için yanlış bir hamleyle burada bir mancınık inşa edilmesi bekleniyor; ama şunu söylemek lazım… o alet birini o koca duvarların üstünden fırlatacak kadar güçlü olur.\nDuyduğuma göre balkonlardan biri onu oraya kurmak için şimdiden boşaltılmış…
+106	Text.Menu.DLCName05	0778cb210905	Dungeons And Duct Tape
+107	Text.Prison.DLC05	0778cb210905	Dungeons And Duct Tape
+109	Text.Presence.InGamePrison17	48a500f2a86e	Dungeons And Duct Tape'te gardiyanlardan veba gibi kaçıyor! Gün %DAY%
+110	Text.Presence.EscapedPrison17	328f132518d9	Dungeons And Duct Tape'in surlarına meydan okudu! Gün %DAY%
+112	Text.ActivityFeed.EscapedPrison17.Cap	c8df4be892de	$USER_NAME_OR_ID, Dungeons And Duct Tape'in surlarına meydan okudu!
+114	Text.Milestone.DLC05.Escape1	0ad448dd71f4	Sınır Dışı
+115	Text.Milestone.DLC05.Escape2	38c99513add5	Sadece Bir Sıyrık
+116	Text.Milestone.DLC05.Escape3	41d9c4a4f8eb	Günü Kuşat
+118	EscapeMethods.DLC05_Single	38c99513add5	Sadece Bir Sıyrık
+119	EscapeMethods.DLC05_Multi	41d9c4a4f8eb	Günü Kuşat
+120	Text.Frontend.DLC05.Name	0778cb210905	Dungeons And Duct Tape
+124	Text.JobName.RelightTorches	2aada69f6b53	Meşale Yakma
+125	Text.JobDesc.RelightTorches	11a63b8c4466	Mekânı biraz daha 'otantik' gösteriyor. Ampulden de ucuz.
+127	HUD.Tutorial.Job.RelightTorchesBodyTextA	c05b22141086	Kutudan bir Çakmak ve Meşale Yakıtı al.
+128	HUD.Tutorial.Job.RelightTorchesBodyTextB	f0fd6a7e0c37	Bir meşale bul, önce sönmüş meşaleye Meşale Yakıtı'nı kullan.
+129	HUD.Tutorial.Job.RelightTorchesBodyTextC	a238b0978c7e	Sonra meşaleyi yeniden yakmak için Çakmak'ı kullan.
+131	HUD.Interact.Job.RelightTorches.Materials	f919f7f9aa29	Meşale Yakma Malzemeleri
+133	HUD.Interact.Job.RelightTorches.TorchJobA	6d4dae2fa5a4	Meşaleye Yakıt Doldur
+134	HUD.Interact.Job.RelightTorches.TorchJobB	241d57ff017d	Meşaleyi Yak
+136	HUD.Interact.Job.RelightTorches.NeedFuel	ee7acea465c2	Meşale Yakıtı lazım…
+137	HUD.Interact.Job.RelightTorches.NeedLighter	68f407b77b0b	Çakmak lazım…
+141	Text.JobName.HorseshoeName	962821a941a2	Nal Yapımı
+142	Text.JobName.HorseshoeDesc	dd3288689552	Kimine şans getirir
+144	HUD.Tutorial.Job.HorseshoeBodyTextA	2f44a95071ae	Kutudan bir Metal Külçe al.
+145	HUD.Tutorial.Job.HorseshoeBodyTextB	376d5762a6f9	Metal Külçe'yi ocağa koy ve erimesini bekle.
+146	HUD.Tutorial.Job.HorseshoeBodyTextC	971a93162bb5	Erimiş Metal'i ocaktan al ve örse götür.
+147	HUD.Tutorial.Job.HorseshoeBodyTextD	fe736c95edc2	Örste bir Nal yap, sonra kutuya koy.
+149	HUD.Tutorial.Job.HorseshoeB.AnvilNoItem	a3439772538b	Erimiş Metal lazım…
+151	HUD.Interact.Job.Horseshoe.StepA	ce5862644812	Metal Külçeler
+152	HUD.Interact.Job.Horseshoe.StepD	e0ef43b9847c	Nallar
+156	Text.JobName.Stonemason	e91c30245bbc	Taş Ustası
+157	Text.JobDesc.Stonemason	3fb15590e913	Çünkü sen bir profesyonelden daha ucuzsun.
+159	HUD.Tutorial.Job.StonemasonBodyTextA	83bc18c67444	Kutudan bir taş blok al ve masaya taşı.
+160	HUD.Tutorial.Job.StonemasonBodyTextB	ffc867bb24fe	Taşı yont.
+161	HUD.Tutorial.Job.StonemasonBodyTextC	65712f0266e5	Yontulmuş taşı bitmiş ürün kutusuna götür.
+163	HUD.Tutorial.Job.Stonemason.StoneBlocks	e742ee620483	Taşlar
+164	HUD.Tutorial.Job.Stonemason.Carved	e104caa3dd97	Yontulmuş Bloklar
+165	HUD.Tutorial.Job.Stonemason.CarveStone	cbba30359fa0	Taşı Yont
+167	HUD.Interact.Job.Stonemason.NeedStone	491d99714eb7	Bir Taş lazım!
+173	Text.JobName.Minstrel	af721e55b0f2	Gezgin Ozan
+174	Text.JobDesc.Minstrel	1860f3824dbf	'Artık kimse lavta çalmıyor' da ne demek?
+176	HUD.Tutorial.Job.MinstrelBodyTextA	28af27daa36d	Kutudan bir Replika Lavta al.
+177	HUD.Tutorial.Job.MinstrelBodyTextB	2c7f0fdfcf95	Senin için ayarladığımız gösteri yerlerinden birini bul.
+178	HUD.Tutorial.Job.MinstrelBodyTextC	0900571f607e	Personeli ve diğer mahkûmları eğlendir!
+180	HUD.Interact.Job.Minstrel.StepA	06d2c2e5101e	Replika Lavtalar
+181	HUD.Interact.Job.Minstrel.StepB	6adb770a21ae	Çal
+183	HUD.Interact.Job.Minstrel.Equip	0c5a48aa111d	Replika Lavta lazım…
+185	&HUD.Interact.Job.Minstrel.Reaction	41f99882a72c	Kulaklarım!
+186	&HUD.Interact.Job.Minstrel.Reaction	56442a911acf	İstek parça alıyor musun?
+187	&HUD.Interact.Job.Minstrel.Reaction	c264d04b81f6	Bir zamanlar kullandığım bir zil sesine benziyor…
+188	&HUD.Interact.Job.Minstrel.Reaction	e49f1b51b94c	Demek eğlence sensin?
+189	&HUD.Interact.Job.Minstrel.Reaction	e5f67cc5ec39	Biraz kısar mısın, lütfen?!
+190	&HUD.Interact.Job.Minstrel.Reaction	e902bd29d025	Harika, yine *o* şarkı…
+191	&HUD.Interact.Job.Minstrel.Reaction	2c978a847f38	Lütfen başka bir şey öğren…
+192	&HUD.Interact.Job.Minstrel.Reaction	24d0792a9bf5	Keşke kulak tıkacı getirseydim…
+197	Text.Quest.EternallyGrateful.Name	4c48dccae26d	Sonsuza Dek Minnettar
+198	Text.Quest.EternallyGrateful.Desc	338fdb80c609	Pişt! Biraz yardım lazım ama aramızda kalsın. Yüzlerce yıl önce burada yaşamış bir Şövalyenin ebedi gençliğin sırrını bulduğunu keşfettim! Bir günlük tutuyormuş, o da bir süre önce kütüphaneden kayboldu… bulabilir misin? Ölümsüzlüğün yolu o kitapta olmalı.
+199	Text.Quest.EternallyGrateful.FirstObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+200	Text.Quest.EternallyGrateful.Pt2.Desc	9848a93b2548	İlginç… ah… demek… evet. Anlıyorum. Demek Şövalyenin ele geçirdiği bir taş tablet var; sonsuz gençliğin anahtarı onda olmalı. O çapta bir eser Müdürün odasında olmalı. Lütfen, benim için getir.
+201	Text.Quest.EternallyGrateful.SecondObjective	2582f35d1d10	$ItemToGet eşyasını al ve $QuestGiver adlı kişiye dön
+202	Text.Quest.EternallyGrateful.Pt3.Desc	b585e8970a2c	Pekâlâ… ah, tamam… ne kadar ilginç… Bu tabletin aslında… anlayamadığım eski bir dilde yazıldığı sonucuna varıyorum. Ama önemli değil, çünkü korkarım bu arayışta yalnız değiliz! Biraz önce birini tuhaf bir şeyden içerken gördüm; ebedi gençliğin sırrı *o* olmalı. Derhal getir onu!
+203	Text.Quest.EternallyGrateful.ThirdObjectiveOLD	8f1d2c95d5ee	$CombatTarget denen kişiyi döv ve Ebedi Gençlik, Servet, Yakışıklılık vs. Kadehi'ni al.
+206	Text.Quest.ItBelongsInAMuseum.Name	020aa7e02745	Bunun Yeri Müze!
+207	Text.Quest.ItBelongsInAMuseum.Desc	a6ae60611d82	Burası tarih kokuyor, gerçekten inanılmaz! Ama beni asıl ne çileden çıkarıyor biliyor musun? Bu binaya ve içindeki eşyalara karşı gösterilen bu tam saygısızlık. Binanın sürekli bakımı için bu öneri mektubunu yazdım. Lütfen, Müdüre iletilmesi için bir personele teslim et.
+208	Text.Quest.ItBelongsInAMuseum.FirstObjective	bdcf804b079b	$DeliverItemTo adlı kişiye teslim et: $ItemToGet
+209	Text.Quest.ItBelongsInAMuseum.Pt2.Desc	19ee731ec9b8	Pek çok meslektaşım gibi ben de buradaki eserleri nazikçe temizlemek için bir diş fırçası kullanırdım. 'Kullanırdım' kelimesine dikkat… geçmiş zaman. İşimle ilgilendiğini sandığım, ne yazık ki yanıldığım biri o diş fırçasını alıp şişe çevirdi. Lütfen. O…. 'şiş'i bul ve yok et, artık düşünmeye bile dayanamıyorum.
+210	Text.Quest.ItBelongsInAMuseum.SecondObjective	1d2ab9fc27fb	Bul ve yok et: $ItemToDestroy1
+211	Text.Quest.ItBelongsInAMuseum.Pt3.Desc	05692795f3cd	$CombatTarget gerçek bir hançeri… ayak tırnaklarını kesmek için kullanıyor. İğrenç. Bak sana söylüyorum, eski zamanlar olsa böyle bir davranışa göz yumulmazdı… Bir $ItemToCraft üret ve ona güzel bir dayak at! Bu teçhizatın nasıl kullanılması gerektiğini göster ona!
+212	Text.Quest.ItBelongsInAMuseum.ThirdObjective	8c5e42952d07	$ItemToCraft ile döv: $CombatTarget
+217	Text.DLC05.Cutscene.Intro.A	f9d13a13c3b7	Günaydın
+218	Text.DLC05.Cutscene.Intro.B	3d9dd70507d5	Umarım tarihi dramaları seversin…
+219	Text.DLC05.Cutscene.Intro.C	2d912f1159fc	Çünkü birinin içine düşmek üzeresin.
+220	Text.DLC05.Cutscene.Intro.D	3487742e6fce	Locke Kalesi'ne hoş geldin!
+221	Text.DLC05.Cutscene.Intro.E	4e011f437ee1	Durgun bir hendekle çevrili,
+222	Text.DLC05.Cutscene.Intro.F	6fdbd23a2758	Kalın taş duvarlarla,
+223	Text.DLC05.Cutscene.Intro.G	18aed6b1861a	Buradan çıkamazsın…
+225	Text.DLC05.Cutscene.Intro.H	6f4b0e8720ee	Bina ve içindekiler çok eski.
+226	Text.DLC05.Cutscene.Intro.I	eb5c9b52a603	Onlara saygı göster!
+227	Text.DLC05.Cutscene.Intro.J	4930bf84281c	Daha önce parmaklıklar ardında kaldın…
+228	Text.DLC05.Cutscene.Intro.K	7426ee78e064	O yüzden Sayıma gelmen gerektiğini bilirsin…
+229	Text.DLC05.Cutscene.Intro.L	657be872ae17	Yoksa dayak yersin
+231	Text.DLC05.Cutscene.Intro.M	2c6b93538630	Yemekler büyük salonda yenir.
+232	Text.DLC05.Cutscene.Intro.N	b00cf0371b23	Ama müdürün emriyle…
+233	Text.DLC05.Cutscene.Intro.O	f326395dceab	'Kibar tabakları' kilit altına aldık.
+235	Text.DLC05.Cutscene.Intro.P	550c4f7e5da3	Buradaki spor salonu seni oyalar:
+236	Text.DLC05.Cutscene.Intro.Q	4297b547e3cf	Sağlam kafa sağlam vücutta…
+237	Text.DLC05.Cutscene.Intro.R	52ba30411d37	Öyle şeylere meraklıysan tabii.
+239	Text.DLC05.Cutscene.Intro.S	66da158f9a86	Kalenin bazı kısımları biraz…
+240	Text.DLC05.Cutscene.Intro.T	5041ffa2ff64	yıpranmış durumda.
+241	Text.DLC05.Cutscene.Intro.U	091770cbb0ea	O yüzden dikkatli ol.
+243	Text.DLC05.Cutscene.Intro.V	bd0d65dfd999	Pekâlâ, tur bitti.
+244	Text.DLC05.Cutscene.Intro.W	eb2bbd6140df	Doğru hücrene
+245	Text.DLC05.Cutscene.Intro.X	d20935da7427	Asma köprüyü kaldırın!
+250	Text.DLC05.Cutscene.SPEscape.A	c968084d5f1f	Bayanlar ve Baylar!
+251	Text.DLC05.Cutscene.SPEscape.B	de4f4fedb358	Bu toplantıya katıldığınız için teşekkürler.
+252	Text.DLC05.Cutscene.SPEscape.C	6cf8d6f73173	Bir şekilde içine düştüğümüz mali kara deliğe gelince…
+253	Text.DLC05.Cutscene.SPEscape.D	fa56c9bf075d	Ah… o kısmı okumamalıydım.
+254	Text.DLC05.Cutscene.SPEscape.E	d723c1d848f6	Her şey yolunda, gerçekten…
+255	Text.DLC05.Cutscene.SPEscape.F	58159cc0012e	Başlayalım!
+256	Text.DLC05.Cutscene.SPEscape.G	423d91904241	Pazartesiden itibaren bedava öğle yemeği verilmeyecek.
+257	Text.DLC05.Cutscene.SPEscape.H	ea62a915ed94	Hadi ama…
+258	Text.DLC05.Cutscene.SPEscape.I	591fe5181113	Ne…
+259	Text.DLC05.Cutscene.SPEscape.J	76d829f91a9f	*iç çeker*
+260	Text.DLC05.Cutscene.SPEscape.K	79d4c2843cf7	Ha?...
+261	Text.DLC05.Cutscene.SPEscape.L	027c20352c69	Pek çok adamın gücüyle dövüşüyorsun, şövalye.
+262	Text.DLC05.Cutscene.SPEscape.M	30ae30dcd80d	Eminim bir anlaşmaya varabiliriz…
+263	Text.DLC05.Cutscene.SPEscape.N	e1ad589214e8	Iıı… görüşmek üzere, cesur şövalye!
+264	Text.DLC05.Cutscene.SPEscape.O	fb9305a0832c	Aman tanrım…
+265	Text.DLC05.Cutscene.SPEscape.P	7b579073f148	Kim yenerse… onu.
+266	Text.DLC05.Cutscene.SPEscape.Q	88146daa6d1a	Bedava öğle yemeği kartını korur.
+268	Text.DLC05.Cutscene.SPEscape.R	f78c14394825	Biri sorarsa…
+269	Text.DLC05.Cutscene.SPEscape.S	eb48947c2a16	Daha çok direndim, tamam mı?
+273	Achievement Name	ac4c81674d23	Şövalyece Bir Gece!
+274	Achievement Description	43c84f15e1af	Dungeons and Duct Tape'ten herhangi bir yolla kaç.
+275	Achievement Name	8b72b4a3d654	Sadece Bir Sıyrık
+276	Achievement Description	69d7583d331b	Tek oyunculu özel kaçışı tamamla.
+277	Achievement Name	41d9c4a4f8eb	Günü Kuşat
+278	Achievement Description	d3b9abaa87e0	Çok oyunculu özel kaçışı tamamla.
+279	Achievement Name	41230262e80c	Kanka, Sergi Sevdiğini Duydum
+280	Achievement Description	d299783d493c	'Bunun Yeri Müze!' görevini tamamla.
+281	Achievement Name	fa41f936e747	Antik Çağa ve Ötesine
+282	Achievement Description	a811eb77db16	'Sonsuza Dek Minnettar' görevini tamamla.
+283	Achievement Name	dcb15ac766d1	Kraliyet Sifonu
+284	Achievement Description	98bb89e0340b	Kraliyet tahtını kullan
+288	Text.DLC05.Cutscene.DYNEscape.A	aa2ba0040a64	Eh, ne hoş…
+289	Text.DLC05.Cutscene.DYNEscape.B	b50c62f1ff59	Başardık!
+290	Text.DLC05.Cutscene.DYNEscape.C	db011365bb75	Nasıl ama, ha?!
+291	Text.DLC05.Cutscene.DYNEscape.D	1992cbf6c40b	KOŞ!
+293	Text.DLC05.Cutscene.GENEscape.A	32fbf0c7e2b5	Tamam, bunun için rolümüzden çıkmıyoruz, tamam mı?
+294	Text.DLC05.Cutscene.GENEscape.B	d0a9c1d6c764	Kesinlikle döneme uygun dil ve eşyalar.
+295	Text.DLC05.Cutscene.GENEscape.C	d3a0a0170a5a	Bir kez daha birbirimize yoldaş oluyoruz.
+296	Text.DLC05.Cutscene.GENEscape.D	0d5fbdee0290	Seni düelloya davet ediyorum!
+297	Text.DLC05.Cutscene.GENEscape.E	f31672cbc408	Ah, sen ne zayıf bir hasımsın!
+298	Text.DLC05.Cutscene.GENEscape.F	7467a7e04e80	Ha?..
+299	Text.DLC05.Cutscene.GENEscape.G	6c0aad0bb76f	Aaaarghhh!
+300	Text.DLC05.Cutscene.GENEscape.H	355b81276a9e	Bu da ne?!
+301	Text.DLC05.Cutscene.GENEscape.I	ca151e603b2b	Şu ağaçların ardından demir bir at mı çıkıyor?!
+302	Text.DLC05.Cutscene.GENEscape.J	84a7aef86265	Ah, kes artık…
+304	Text.DLC05.Cutscene.MPEscape.A	d4315d7de35e	Herkes hazır mı?
+305	Text.DLC05.Cutscene.MPEscape.B	f629b6030f8b	Bunu kendimiz yaptığımızı unutmayın…
+306	Text.DLC05.Cutscene.MPEscape.C	ded38849c644	O yüzden muhtemelen çok güçlü olmayacak…
+307	Text.DLC05.Cutscene.MPEscape.D	c7bf6f7066eb	Bu da ne…
+308	Text.DLC05.Cutscene.MPEscape.E	f084ceb9fa25	Nasıl çıktınız?!
+309	Text.DLC05.Cutscene.MPEscape.F	3f8911f10816	Off!
+310	Text.DLC05.Cutscene.MPEscape.G	d298961191f7	Yoldan çekilsen iyi olur…
+311	Text.DLC05.Cutscene.MPEscape.H	bb0cb9fccf80	AARGHH!
+312	Text.DLC05.Cutscene.MPEscape.I	a5bac78a46a1	Boş ver…
+313	Text.DLC05.Cutscene.MPEscape.J	428b92100781	Biliyor musun, al senin olsun….
+315	Text.ArmourEscape.NotEnoughStrength	2f521221af50	En az 90 güç lazım…
+317	Text.Menu.DLCDescription05	d97b8dc1b2e9	Yüzyıllarca orduları dışarıda tutan bu kale, şimdi de günümüzün azılı kaçaklarını içeride tutuyor! Şövalyelik öldü diyen her kimse… haklı. Ağır zırhlı gardiyanlardan veba gibi kaç ve sana ortaçağ usulü dalmak için bahane kollayan mahkûmlara dikkat et!
+318	Text.Frontend.DLC05.Upsell	9f5f3f338364	Al koli bandını ey yolcu, geldiğin yere firar etmenin vakti geldi! Şimdiki sahibi tarafından maksimum güvenlikli bir hapishaneye dönüştürülen Locke Kalesi, her kaçak adayı için nihai sınav!
+320	Text.Quest.EternallyGrateful.ThirdObjective	5bfa23078bd0	Ebedi Gençlik, Servet, Yakışıklılık vs. Kadehi'ni al.
+322	Text.GrappleHint.Interaction	1d8f713ece6a	El Yazısı Mesaj
+323	Text.GrappleHint.Title	f10b97a3ba1d	Pişt…
+324	Text.GrappleHint.Body	a484fb0ca785	Meğer burada dolaşmak çok kolaymış; doğru aletlerin varsa tabii! Kendine bir kancalı halat üret, gardiyanların burnunun dibinde her yere tırmanabilirsin… Tırmanmak için iyi yerlerin olduğu yerlere grafiti bile bıraktım!
+326	Text.NamePlateDistance.Stone	e742ee620483	Taşlar
+327	Text.NamePlateDistance.MinstrelJobSupplies	06d2c2e5101e	Replika Lavtalar

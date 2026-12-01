@@ -1,0 +1,103 @@
+row	id	en_sha	tr
+3	&Text.Inmates.Banter	b139a0338f50	…ben de ona kaktüsle giriştim
+4	&Text.Inmates.Banter	9a384bbb6564	Hak etmeyen kimseyi vurmadım
+5	&Text.Inmates.Banter	389d4249a807	Tek yaptığım posta arabasını soymaktı
+6	&Text.Inmates.Banter	482b02b4e118	Suyu her zaman sürünün yukarısından iç
+7	&Text.Inmates.Banter	46d10941f943	Tavşanlara da ben bakacağım
+8	&Text.Guards.RollCallMain	31a435f0b10a	Sorusu olan?
+9	&Text.Guards.RollCallMain	20ee1275ed3e	Babamın çiftlikte dediği gibi…
+10	&Text.Inmates.Banter	3ecb1c8ef52a	Beni sor - herkes tanır
+11	&Text.Inmates.Banter	52471154a21a	Bir zamanlar çetemizin adı 'Sleazy Riders'tı…
+12	&Text.Inmates.Banter	407f22323ddc	Vay be, buralar amma kurak…
+13	&Text.Inmates.Banter	96f689208887	Beni paramla birlikte gömün
+14	&Text.Guards.RollCallMain	3e53bd7dba81	Ama burası rodeo değil!
+15	&Text.Inmates.Banter	0636396a26f8	Batının en hızlı silahşoru olduğunu iddia ediyordu
+16	Text.Escape.Crate.Interact	420a3668eef1	Sandık Yap
+17	&Text.Inmates.Banter	96f57d8b56d5	İlçe hapishanesi çok daha rahattı
+18	&Text.Guards.RollCallMain	5dd8df916407	Suçu sıcağa atma
+19	&Text.Inmates.Banter	fe100642d1aa	Mahmuzlarınla çömelme
+20	&Text.Inmates.Banter	87904058fcae	Her köpeğin bir günü gelir
+21	&Text.Inmates.Banter	d4257853bc2a	Her silahın kendi şarkısı vardır
+22	Text.Escape.Trash.MultiplayerProximity	3185714c0568	Gitmek için herkesin burada olması lazım!
+23	&Text.Inmates.Banter	ce83665cd327	Elle bak, gerçek yılan derisi
+24	&Text.Inmates.Banter	118323f2efda	Buradakiler bir daha asla dönmeyeceğini söylüyor…
+25	&Text.Inmates.Banter	4e6c7dbc2018	Tek bacaklı bir çiftçiye göre amma da sağlamdı
+26	&Text.Inmates.Banter	16f7c79208c1	Defol git
+27	&Text.Inmates.Banter	3bb07ef1a018	Üç tabut hazırlayın
+28	&Text.Inmates.Banter	b78775c1efe1	Git kafanı at yalağına sok
+29	Text.Escape.Crate.Stage1.Succeed	448247549c1e	Güzel! Şimdi bir Sandık Kapağı üretip ekleme vakti!
+30	&Text.Inmates.Banter	fa8adf85f95d	Bu sıcak beni bitirdi
+31	Text.Escape.Crate.TooFewPlayers	99b5833d033f	Bu kaçışı tek başıma yapamam…
+32	Text.Escape.Trash.TooFewPlayers	5b8907273a4a	Bu şekilde tek başıma kaçamam!
+33	&Text.Inmates.Banter	f187b0045110	Celladı astım
+34	&Text.Inmates.Banter	8ed0887c4dd7	Kuraklıktan çok adam öldürdüm
+35	Text.Escape.Crate.Stage1.Wrong	7b6375553861	Bir Sandık Gövdesi yapmam lazım…
+36	Text.Escape.Crate.Stage2.Wrong	0b0459775a2d	Sırada bir Sandık Kapağı yapmam lazım…
+37	Text.Escape.Trash.MoreRepetition	6accebecacf3	Bir Nefes Alabilen Çöp Torbası daha üretip eklemem lazım…
+38	&Text.Guards.RollCallMain	86d4f9381a41	Seni bisküvi gibi ikiye bölerim!
+39	&Text.Inmates.Banter	cac517525712	Keşke biraz daha dinamit kullansaydık
+40	&Text.Inmates.Banter	46bf19ff526d	Hayvan hırsızlığından içerideyim
+41	&Text.Inmates.Banter	e00a95d8855c	Deli değilim, sadece renkliyim
+42	&Text.Guards.RollCallMain	52d407e0325f	Senin gibi soysuzlarla uğraşmaya alışkınım
+43	&Text.Inmates.Banter	a94925aaacb1	Sonunda cellat onu da yakaladı
+44	&Text.Guards.RollCallMain	bbcdae5b7f3e	Ölmek istediğin kıyafet bu mu?
+45	&Text.Inmates.Banter	ff8c324a2605	Bu bir soygun mu?
+46	&Text.Inmates.Banter	3cacba2c8c47	Şafakta düello vardı
+47	&Text.Guards.RollCallMain	94b69a93884d	Sana bağırırken yüzüme bak!
+48	&Text.Guards.RollCallMain	5b2b8f27a360	Görünüşe göre bugün sağlık ekibinin işi başından aşkın olacak
+49	&Text.Inmates.Banter	4365cf947819	Ovaların efendisi... ben işte
+50	&Text.Inmates.Banter	150006518845	Çölde bir sürü çukur var…
+51	&Text.Guards.RollCallMain	09a82b5afc75	Yumruğum her sorunuzu cevaplar
+52	&Text.Inmates.Banter	bfd2f088d35d	Çetem ovalarda dolaşıyor
+53	&Text.Inmates.Banter	5eb7d59c3824	Asla bırakma Jack!
+54	&Text.Inmates.Banter	0232bd278a36	Binilemeyen at yoktur
+55	&Text.Guards.RollCallMain	3a2d4c90ded5	Sonraki köy eğlencesini yapabilir miyiz emin değilim…
+56	&Text.Inmates.Banter	e1863a0e0d23	Adi bir hayvan hırsızından başka bir şey değil
+57	Text.Escape.Crate.Stage3.Succeed	586026936513	Artık kaçabiliriz!
+58	Text.Escape.Crate.Stage2.Succeed	e895af234d5e	Şimdi sadece bir Posta Adresi bulmamız lazım…
+59	&Text.Guards.RollCallMain	48a3b3b2a45e	Şimdi kim bizi övmek ister?
+60	&Text.Guards.RollCallMain	00617948a2fa	Ah, kalbini mi kırdım?
+61	&Text.Inmates.Banter	8302b87aabb6	Bana buradaki meyhaneyi göster
+62	&Text.Guards.RollCallMain	808ee201e997	Kendinize gelin millet!
+63	&Text.Inmates.Banter	8ae9bf33d917	Bana bu kasabada asla poker oynamamamı hatırlat
+64	&Text.Guards.RollCallMain	52b8faac8e95	Söylentiye göre yakında defterden silineceksiniz
+65	&Text.Guards.RollCallMain	432816d63303	Bakalım bu ilmik boynuna uyuyor mu….
+66	&Text.Guards.RollCallMain	21adaff4e495	Tepedeki akbabaları görüyor musunuz?
+67	&Text.Inmates.Banter	9d9f85f78da9	Öğle vakti görüşürüz
+68	&Text.Inmates.Banter	396e23af3115	Yapamayacağını söyledi
+69	&Text.Inmates.Banter	fcc9f8c308a6	Seni de şerif mi topladı ha?
+70	&Text.Inmates.Banter	9a9678d8003a	Şerif tam bir itti
+71	Text.Escape.Crate.Stage3.Wrong	cb8d78a1a8a7	Birinin masasında bir Posta Adresi olmalı…
+72	&Text.Guards.RollCallMain	b928acf95d71	Ağlamayı kes!
+73	&Text.Inmates.Banter	d4278172576a	Çiftlik hayatını özlüyorum be!
+74	&Text.Inmates.Banter	f97e09a20d0a	Pek de alımlıydı
+75	&Text.Guards.RollCallMain	76be59b751ae	Sabrımı zorla da gör bak ne oluyor
+76	&Text.Guards.RollCallMain	5de5f643b552	Cellat sonra uğrayacak
+77	&Text.Guards.RollCallMain	65bffd123d2c	Dünkü olay tekrarlanmayacak!
+78	&Text.Guards.RollCallMain	3f8900fa37d7	Şerif sizden elini eteğini çekti
+79	&Text.Guards.RollCallMain	f0e663b94238	Cenazeci yolda
+80	&Text.Guards.RollCallMain	61f493ab9d6d	Firar etmeyi düşünüyorsunuz, değil mi?
+81	&Text.Inmates.Banter	521b1f43e5aa	Bu benim ilk rodeom değil, bilesin
+82	&Text.Inmates.Banter	8a1f4bd9eb5d	Eskiden en iyilerle at sürerdim
+83	&Text.Inmates.Banter	b399cb6a0059	Dokuz eyalette aranıyordum
+84	Text.Escape.Crate.ProximityDialogue	b8d7c2654fcb	Herkes burada olmadan gidemeyiz!
+85	&Text.Inmates.Banter	c15b3a55142e	Açgözlülük ettik, o yüzden yakalandık
+86	&Text.Guards.RollCallMain	50e6ba2a50c5	Sonra tabut ölçülerinizi güncellememiz lazım
+87	&Text.Inmates.Banter	323f2c5dd403	O bankayı amma da soyup soğana çevirdik
+88	&Text.Inmates.Banter	2f617a52c197	Eh, bu ne âlâ
+89	&Text.Guards.RollCallMain	2d1006b5d1da	Ortamı ısıtıyoruz
+90	Text.Escape.Trash.RepetitionsDone	df45162b6aac	Yeterince topladık!
+91	&Text.Guards.RollCallMain	cecf4a7ae7d4	Ne acınası bir kanun kaçakları sürüsü!
+92	&Text.Inmates.Banter	61c730b901fd	Bu da ne böyle, hay kör şeytan?!
+93	&Text.Guards.RollCallMain	4a32fa647871	Ağzına saçma yemek isteyen var mı?
+94	&Text.Guards.RollCallMain	79faeeb87709	Dayak isteyen kimdi?
+95	&Text.Inmates.Banter	6440fdf751f0	Söylentiye göre çetem beni çok yakında buradan kaçıracakmış
+96	&Text.Guards.RollCallMain	16b0487915f1	Arkadakiler, beni duyuyor musunuz?
+97	&Text.Guards.RollCallMain	f2bbb4aed103	Kanunla kapıştın, kanun kazandı
+98	&Text.Inmates.Banter	715bed05d6bc	Bir kelime daha edersen…
+99	&Text.Inmates.Banter	c9fb04e27a0c	Şuradaki duman işaretlerini görüyor musun?
+100	&Text.Inmates.Banter	46183e766b5b	Başladığım işi bitiririm, göreceksin
+101	&Text.Guards.RollCallMain	1ebd80c8f7ac	Performansınız yetersiz
+102	Text.Escape.Zipline.Stage2.Wrong	9286ec5fedbe	Bir Hazır Arbalet üretmem lazım
+103	Text.Escape.Zipline.TooManyPlayers	e16771e78883	Bunu ancak tek başıma yapabilirim!
+104	Text.Escape.Trash.Succeed	facb2053ab60	Hallettim!

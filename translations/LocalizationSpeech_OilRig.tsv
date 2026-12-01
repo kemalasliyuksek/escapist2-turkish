@@ -1,0 +1,45 @@
+row	id	en_sha	tr
+3	&Text.Guards.RollCallMain	7bcafb8ad10d	'Güzel günler' diye bir şey yoktur
+4	&Text.Guards.RollCallMain	2d661b304cdb	Dün gece etrafta gizlice dolaşan her kimse, peşindeyiz
+5	&Text.Guards.RollCallMain	b5da6603c4a5	Müdür hepinizi kırıp geçirmemizi istedi
+6	&Text.Guards.RollCallMain	0f7793b5eb73	Aşağıdaki köpekbalıkları beslenmeyi bekliyor
+7	&Text.Guards.RollCallMain	78ab7729969e	Haddinizi hatırlatayım mı?
+8	&Text.Guards.RollCallMain	4625cb874030	Bize itaat etmezseniz kendinizi denizde bulursunuz
+9	&Text.Guards.RollCallMain	5ee6580b6142	Dün ikinizi denize yolladık
+10	&Text.Guards.RollCallMain	a7d7e422f7e1	Ettiğim tek bir tehdidi bile duymadınız mı?
+11	&Text.Guards.RollCallMain	d9947eeaa9f0	Arkadakiler, nefes almayı kesin!
+12	&Text.Guards.RollCallMain	ba33c25b3d33	Acaba suya düşünce ne kadar büyük bir şıpırtı çıkarırsın
+13	&Text.Guards.RollCallMain	1112b7ce0480	Bir daha esnersen seni sifonla gönderirim
+14	&Text.Guards.RollCallMain	1de7adab46fd	Kendimi tekrarlamayı sevmem ama…
+15	&Text.Guards.RollCallMain	5975bbe1edc7	Canınızı yakmak için bir kural çiğnemenizi beklememize gerek yok
+16	&Text.Guards.RollCallMain	4396cacacc22	İçinizden biri bizi atlayıp üste gitmeye cüret etti…
+17	&Text.Guards.RollCallMain	4e17ba1519c7	Deniz tutmasının en iyi ilacı benim botumdur
+18	&Text.Guards.RollCallMain	a64420bfcbf5	Dikkatinizi veriyor musunuz, vermiyor musunuz?
+19	&Text.Guards.RollCallMain	4ad2effbda6c	Kural kuraldır
+20	&Text.Guards.RollCallMain	7b43b57c7f35	Şu temiz deniz havasını koklayın!
+21	&Text.Guards.RollCallMain	92f944c6fbe0	Seni azarlarken yüzüme bak!
+22	&Text.Guards.RollCallMain	7767b5310bb6	Aptal mısın? Yoksa öyle mi görünüyorsun?
+23	&Text.Guards.RollCallMain	42a2cba9ae7f	Kambur durmayı kes
+24	&Text.Guards.RollCallMain	8e137242d9e7	Sizi kırıp geçirmek bizim işimiz
+25	&Text.Guards.RollCallMain	867fd277c7c8	Denizden neden bu kadar korkuyorsunuz?
+26	&Text.Guards.RollCallMain	43e45119b093	Hanginiz sulu göz beni müdüre şikâyet etti?
+27	&Text.Guards.RollCallMain	2f68fe42b47c	Yumruğumun tadına bakmak isteyen?
+28	&Text.Guards.RollCallMain	3ef80444c146	Arkadan hepinize gülüyorduk
+29	&Text.Guards.RollCallMain	c626d0028b47	Deniz manzarası sözü vermiştik ya…
+30	&Text.Guards.RollCallMain	3cd93cd025ab	Biz de buraya en az sizin kadar gelmek istemedik
+31	&Text.Guards.RollCallMain	cf3815d715f5	Müdür saygısızlıklarını iletiyor
+32	&Text.Guards.RollCallMain	3146776dae8c	Beni kızdırmaya mı çalışıyorsun?
+33	&Text.Guards.RollCallStart	693e714f9e85	Ahoy!
+34	Text.Escape.Submarine.Interact	15d7781c1cfe	Vinç Kontrollerini Tamir Et
+35	Text.Escape.Submarine.ProximityDialogue	17f903daf500	Tek başıma gidemem!
+36	Text.Escape.Submarine.Stage1.Succeed	c796b1ac70bd	Pekâlâ, şimdi bir Demir Çubuk lazım…
+37	Text.Escape.Submarine.Stage1.Wrong	006715464e7b	Bir parça Hortum bunu tamir etmeye yardımcı olur…
+38	Text.Escape.Submarine.Stage2.Succeed	c60063079601	Son olarak bir Enerji Modülü üretmeliyiz…
+39	Text.Escape.Submarine.Stage2.Wrong	e6d5c0e96820	Bir Demir Çubuk işi görecek kadar sağlam olur…
+40	Text.Escape.Submarine.Stage3.Succeed	d332af3ff71b	Artık denizaltı suyun dibinde olmalı!
+41	Text.Escape.Submarine.Stage3.Wrong	01a50703b9e0	Bir Enerji Modülü üretmeliyiz…
+44	Text.Escape.Submarine.TooFewPlayers	fa609e09824c	Bu şeyi tek başıma süremem!
+46	Text.Escape.Trash.Interact	9dcff91a204a	Nefes Alabilen Çöp Torbası'nı Yerleştir
+48	Text.Escape.Trash.Stage1.Succeed	4be1b5bff264	Artık bu platformdan kurtulabilirim!
+49	Text.Escape.Trash.Stage1.Wrong	a07a35f5c698	Buraya bir Nefes Alabilen Çöp Torbası koymam lazım…
+50	Text.Escape.Trash.TooManyPlayers	780804c9faa4	Bu şekilde ancak tek başıma kaçabilirim!

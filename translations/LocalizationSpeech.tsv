@@ -1,0 +1,1449 @@
+row	id	en_sha	tr
+2	&Text.Guards.RollCallStart	fe72097bde3f	Pekâlâ millet, kulağınızı açın!
+3	&Text.Guards.ShakedownNames	801c76c71553	$name ve $inmate!
+4	&Text.Guard.CharacterTardy	18f43875cce2	$name! Kımılda!
+5	&Text.Guard.CharacterTardy	8d79d17c6b27	$name! Geç kaldın!
+6	&Text.Guard.Naked	878e1db0b42d	$name! Çıplak koşmak yasak!
+7	&Text.Guard.CharacterTardy	16a98b660dd3	$name! Olman gereken yere git!
+8	&Text.Guard.Heat	a7d9ec0d3ae8	$name! Dur!
+9	&Text.Guard.Naked	822b2adb9896	$name! Çırılçıplak dolaşmak yok!
+10	&Text.Guard.Naked	494155b325ea	$name! Kıyafetler! Hemen!
+11	&Text.Guards.GetDownFromThere	4e27b807348e	$name! Ya inersin ya indiririz
+12	&Text.GuardAlert.Fighting	a377a00ebcad	$name! Kes şunu!
+13	&Text.Guard.NaughtyLocation	4f29a5f3d0a3	$name! Çık oradan!
+14	&Text.Guard.NaughtyLocation	8160109a774e	$name! Ne işin var orada?!
+15	&Text.Guard.Work	a8661cbe4a48	$name, işinin başına!
+16	&Text.Guard.Naked	f0c8ee923525	$name, kimse onu görmek istemiyor!
+17	&Text.Guards.GetDownFromThere	2902a58c8d23	$name, in oradan!
+18	&Text.Guard.CharacterTardy	314ec856ba59	$name, adımlarını hızlandır!
+19	&Text.Guard.Naked	de5603815575	$name, nerede bu senin haysiyetin?
+20	&Text.Guard.Naked	f76a5e3d153b	$name, giyin!
+21	&Text.Lockdown	f19aa0594a17	*Esner*
+22	&Text.Inmates.JobChat	54afd92caa19	*Islık çalar*
+23	&Text.NPC.Maintenance.Idle	fb19ddca2d1d	*hıçkırır*
+24	&Text.Inmates.Showers	c9b981de4160	*Göz kırpar*
+25	&Text.Visitor.Leave	545cd37c5ce7	…haberin olsun dedim!
+26	&Text.Visitor.Leave	99e75cafa157	...hepsi bu kadar işte
+27	&Text.Visitor.Leave	e2c42b1bfde2	…o kadar
+28	&Text.Guards.GoReport	ff84e73eae57	...Burası dökülüyor!
+29	&Text.Inmates.Banter	d77c9075c6d6	…ve beni alkışlarla karşıladılar
+30	&Text.Guards.Gym	453a979b4bd2	…Ve hiç utanmayın!
+31	&Text.Inmates.DetachedFromEquipment	5c669d77d334	... ?
+32	&Text.Inmates.Gym	d7904d1fb8f7	1...2...3...10.. Bitti!
+33	&Text.Guards.Lockdown	ddb14c9de57a	1, 3, 8, 4… Ya, bu mahkûmları sayamıyorum ki?!
+34	&Text.Inmates.JobChat	2e6e2b1a997f	25 Yıl...
+35	&Text.NPC.MedicSolitary	1b97a82a55d4	Tecritte güzelce dinlen!
+36	&Text.Guards.RollCallMain	ae5c929dafa3	Rüzgâr yön değiştiriyor…
+37	&Text.Inmates.Banter	11ac7c1a9b5d	Özgürlüğümüzü asla elimizden alamayacaklar
+38	&Text.GuardAlert.Flood	c2ed8008e56f	Hay aksi şeytan!
+39	&Text.Guards.RollCallStart	16754953ea11	Hazır ol!
+40	&Text.Inmates.PlayerRep2	6d9d01100362	Dikkat et
+41	&Text.Guard.SentToContrabandDesk	9f9164ee590d	Hah!
+42	&Text.Guards.EscapeAttempt	80e55c86fd79	Hah! Tahmin ettiğim gibi!
+43	&Text.Guards.Showers	f4e2cf4491c7	Her köşeyi ovalayın, sizi gidi düzenbazlar!
+44	&Text.Guards.FoodHall	ebe701f76955	Bir mahkûmun ihtiyaç duyacağı bütün besinler burada!
+45	&Text.NPC.Warden	b17b23ca9c52	Burası tam bir rezalet…
+46	&Text.NPC.Maintenance	fa513619abbe	Hepsi yamandı
+47	&Text.Inmates.PlayerRep3	4c781a073f18	Her şey yolunda
+48	&Text.Inmate.Disguise	0e2aecfb7f76	Burada her şey yolunda patron
+49	&Text.Inmates.JobChat	6f0c0f4a961b	Cezamı kısaltacak her şeye varım...
+50	&Text.Inmates.Attacked	d9632c7504a8	Pekâlâ o zaman!
+51	&Text.Guard.InterjectFight	d9632c7504a8	Pekâlâ o zaman!
+52	&Text.Guards.RollCallMain	785b6c48723d	O yüzden arkanızı kollayın, duydunuz mu?
+53	&Text.Inmates.Showers	fb03108ce27b	Demek söylentiler doğruymuş...
+54	&Text.Inmates.Showers	0ae695a1a0c6	Eee... buraya sık gelir misin?
+55	&Text.NPC.MedicDismissFromInfirmary	e274d3b88703	Peki, ne öğrendin?
+56	&Text.Guard.InterjectFight	3c682f50c0de	Dişlerini kırık bir kolla toplarsın sonra!
+57	&Text.Guard.Work	6428c888b570	İşinin başına $name!
+58	&Text.Guard.Work	2006500ca1c5	İşinin başına $name, seni tembel!
+59	&Text.NPC.DiscoverEscapeAttemptIgnore	4031dce907ee	Roma'dayken Romalı gibi..
+60	&Text.Inmates.Banter	2198c6be5fff	Avukat beni fena oyuna getirdi
+61	&Text.Inmates.Banter	b44564878fbc	Avukat paramı alıp kaçtı
+62	&Text.Guards.RollCallMain	ba27873160d1	Sorun çıkarmak, revire giden kestirme yoldur
+63	&Text.Inmates.Banter	1b007755dba7	Bu seni rahatsız etmiyor mu?
+64	&Text.Inmates.Showers	f8980366952f	Ah, gözüme kaçtı
+65	&Text.NPC.MedicCarrying	898ac7df65bb	Bu nefes alıyor mu?
+66	&Text.Inmates.Gym	a4705ef08eaa	Ay, belim
+67	&Text.Guard.Heat	0a58750011ce	Yere yat!
+68	&Text.NPC.MedicDismissFromInfirmary	a711a2606bcd	Ayağa kalk asker
+69	&Text.Inmates.GuardBanter	80765cc61ba7	Diz çök
+70	&Text.Guard.Stealing	07cabbd8b5ee	Suçüstü yakalandın!
+71	&Text.Guard.CharacterStoodOnDesk	2e1c3812a7e7	Mobilyaların üstüne çıkmak yasak!
+72	&Text.NPC.Gardener	49d0c97200f6	Umarım listeye girerim
+73	&Text.Inmates.Banter	d86d1d14ae72	Hangi gerçeklik düzleminde yaşıyor olmamız gerekiyor?!
+74	&Text.GuardAlert.DisguiseCaught	262318277ce8	Yakalandın!
+75	&Text.GuardAlert.Fighting	0a23669f660d	Kes şunu $name!
+76	&Text.Inmates.Banter	0c7537eed2a3	Çekil yolumdan!
+77	&Text.Inmates.PlayerRep1	445fd48a99b8	Çekil yolumdan
+78	&Text.Guard.InterjectFight	5b44db101ad9	Dağılın!
+79	&Text.Inmates.Showers	2ee20e65456e	Kucak kucağa!
+80	&Text.Guard.CharacterTardy	12d7402ef59e	Acele et $name!
+81	&Text.Inmates.FoodHall	3087ae33f112	Biraz terbiye...
+82	&Text.Inmates.FoodHall	87053a8a47f3	Sofra adabını bir geliştir
+83	&Text.NPC.Medic	c407734fb51e	Ameliyata hazırlanın beyler!
+84	&Text.Guards.LockdownStart	7fe3c712ea31	HAZIRLANIN ÇOCUKLAR - BU. BİR. SIKIYÖNETİM!
+85	&Text.Inmates.PlayerRep2	9d012d29c128	Sakin ol
+86	&Text.Inmates.JobChat	4150b238f960	Hiç yoktan iyidir
+87	&Text.ChatToGuard	08737a75b816	Sakın bir halt karıştırıyor olma!
+88	Text.CutleryTray	cc30cecd254a	Çatal Bıçak Tepsisi
+89	&Text.Guard.CharacterTardy	063c16eaf55a	Kımılda $name!
+90	&Text.Guard.Chat	d25070d50ff0	Yürü $name
+91	&Text.Guards.Gym	49c431e27d3e	HAREKET!
+92	&Text.Guard.Chat	37ce661b9101	Devam et $name
+93	&Text.ChatToGuard	dc4e1d671501	Yürü git
+94	&Text.NPC.MedicCarrying	7891703c73e8	Seni tuttum…
+95	&Text.Inmates.PlayerRep3	6165775d1cb9	İhtiyacın olunca buradayım
+96	&Text.Inmates.PlayerRep3	7b36b28fbb35	Arkandayım
+97	&Text.NPC.Counselor	efb2fa0012ad	Senin için buradayım.. ufak bir aylık ücret karşılığında
+98	&Text.Inmates.Gym	a1e919968a15	Formuma bir bak
+99	&Text.Guards.Reported	75c6b690e1f9	Burada işim bitti
+100	&Text.Inmates.Banter	2e36c2a2bcb3	Seni eğlendirmek için mi buradayım?
+101	&Text.NPC.Janitor	8bbd354699cd	Ben mahkûm muyum?
+102	&Text.ChatToGuard	98852f929702	Ben senin kankan değilim
+103	&Text.ChatToGuard	cebfc2ec53d5	Seninle muhabbet etmeye gelmedim
+104	&Text.Inmates.Banter	73ea57342e49	Randevuya geç kaldım!
+105	&Text.Inmates.Banter	10acb40abafa	Her yerim sarmış…
+106	&Text.Guards.CombatEnded	cbc73efcca13	Üstüme kan bulaştı!
+107	&Text.Player.NoStamina	69b798d02898	Buna devam edemeyecek kadar yorgunum…
+108	&Text.Inmates.Gym	cbb2f170bfcb	Sınırlarını zorla
+109	&Text.Visitor.Leave	c330978d1165	Hoşça kal!
+110	&Text.Visitor.Leave	a7e87ceb5b38	Bir dahaki sefere
+111	&Text.Inmates.PlayerRep2	5859063934af	Biraz kaba...
+112	&Text.NPC.Warden	afa479f24221	Kaçmaya çalışan sen misin?
+113	&Text.Guards.Showers	bad260e65fd3	Bununla gurur mu duyuyorsun?
+114	&Text.NPC.Warden	639fe91372da	İmza yok, lütfen
+115	&Text.GuardAlert.Disguise	cf9068186e8d	Biraz dur bakalım, seni bir kontrol edeyim!
+116	&Text.NPC.MedicDismissFromInfirmary	d56671870027	Biraz kal
+117	&Text.NPC.MedicDismissFromInfirmary	0cbd52d80568	Burada fazla oyalanma
+118	&Text.Inmates.CombatEnded	ce58b06c2b62	Yerde kal
+119	&Text.Guards.CombatEnded	ce58b06c2b62	Yerde kal
+120	&Text.GuardAlert.Item	175145214672	Vay yaramaz vay…
+121	&Text.Guards.InmatesBeingNaughtyDEMO	9dd11c1ad7a5	Yaramaz, yaramaz!
+122	&Text.Inmates.JobChat	4fc2a8ae50c2	Oyalanacak bir şey lazım
+123	&Text.ChatToGuard	966e96073cf4	Bir şey mi lazım?
+124	&Text.Inmates.Ignore	8edc31707e77	Kaçıyor musun?
+125	&Text.Inmates.Gym	8b09e6de5b53	ROAAR
+126	&Text.Guards.LockdownStart	43a3d24df7c0	BUM! BU BİR SIKIYÖNETİM!
+127	&Text.NPC.Maintenance	80d0dd3bc534	Usta gurur duyardı
+128	&Text.GuardAlert.DisguiseCaught	aaaae140365b	İŞTE buradasın!
+129	&Text.GuardAlert.Disguise	52305bff23a9	Fırtına yaklaşıyor
+130	&Text.NPC.Warden	eca40642d239	Fırtına yaklaşıyor
+131	Text.Player.BedMissingPillow	642ea92f6638	Önce yastık koymam lazım!
+132	&Text.Guard.Heat	f48fc9d113ea	İşte burada!
+133	&Text.Inmates.FoodHall	ce68a657c200	Ayak tırnağını buldum!
+134	&Text.Guards.RollCallMain	49cf72efba2f	Müdür hakkında çirkin bir söylenti dolaşıyor
+135	&Text.Guards.RollCallMain	4488030b9c0a	Gardiyanlarımızdan biri hakkında çirkin bir söylenti dolaşıyor
+136	&Text.NPC.Janitor	4bf727a3ce11	İçinde ayak izi var…
+137	&Text.Player.DropNotClear	a3936c3bc314	Buradan aşağı inemem
+138	&Text.NPC.Chef	f939c09ab9ca	Bunun içinde bir şey yüzüyor…
+139	&Text.NPC.Counselor	bda55b3e8300	Yine karşılaştık!
+140	&Text.NPC.JobstaffLeaving	d4a33e330769	Bu işi beceremeyeceğini düşünmüştüm. Haklıymışım
+141	&Text.Guard.CharacterDamagingTiles	e5c743ab9035	Bir ses duyduğumu sandım!
+142	&Text.NPC.Warden	ab0e79983b0d	Sakın bana teşekkür etmeye kalkma!
+143	&Text.Player.ThanksForThat	17b59cb48955	Eyvallah!
+144	&Text.Player.ThanksForThat	1aa7b1c1d5fb	Sağ ol!
+145	&Text.Guards.RollCallMain	f1433d6da555	Sizi döversek bize teşekkür edin
+146	&Text.Guards.GoReport	223aa5acec32	Bunu hemen bildirsem iyi olur, DERHAL!
+147	&Text.Inmates.JobChat	4e9f754cc68f	Beni beladan uzak tutuyor
+148	&Text.Guard.SentToContrabandDesk	7b5f05ca3a12	BU iş de tamam!
+149	&Text.Guard.InterjectFight	cd36cade530b	Lafınızı bölmeme izin verin!
+150	&Text.Inmates.GuardBanter	a24af2d6dd24	Kafasına düşünecek bir şeyler bıraktım
+151	&Text.NPC.Chef	c9761fea016a	Bunu servis etmek suç
+152	&Text.Visitor.Banter	de3d64201b66	Banyoyu hallettim
+153	&Text.Inmate.Snitch.Prison	674b985493fe	Biri şunu tamir etsin
+154	&Text.Inmates.Showers	bcb9afd59290	Doğuştan böyle
+155	&Text.Inmates.PlayerRep2	f34aecc0e7e4	Kız da öyle demişti!
+156	&Text.Inmates.Banter	111c681c291e	Kız da öyle demişti
+157	&Text.Visitor.Banter	b1456296c8d1	Ev alev alev yandı
+158	&Text.Guards.FoodHall	21652264281a	Gördüğüm en iğrenç şeylerden biri bu!
+159	&Text.NPC.Janitor	ab36523b6b9b	Bu acil bir durum!
+160	&Text.Guard.DamagedTile	372a552d0569	Göz zevkimi bozdu ya…
+161	&Text.Lockdown	8c2e820b9c19	Bu rezalet!
+162	&Text.NPC.Medic	2ed75e37d6c0	Bunun sonu gelmiyor…
+163	&Text.Inmates.Showers	5d6299b0e7c9	Eh, bu biraz garip oldu
+164	&Text.Guard.CharacterStoodOnDesk	715fc8ae8f3d	Burası kreş değil, in oradan!
+165	&Text.Inmates.Showers	cd93d7e61ecd	O bir oyuncak değil… Kesinlikle değil…
+166	&Text.Guards.Gym	cd7294673ef3	O bir oyuncak değil!
+167	&Text.Inmates.Showers	e870896aa889	Siğil değil o!
+168	&Text.Guards.MaxPrisonAlertness	171f3b4ba79a	Bu kötü…
+169	&Text.Guards.Inactive	f0a0e50d3dfe	Bu ne biçim iş…
+170	&Text.Guards.GetDownFromThere	5596eabdb87f	Orası tırmanmak için değil $name!
+171	&Text.Guard.Naked	01627e13c997	Bunda gurur duyulacak bir şey yok $name!
+172	&Text.Inmates.FoodHall	0f96c2a406e2	Bu iğrenç...
+173	&Text.Player.DropTooHigh	a3f15454f3bd	Bu çok yüksek!
+174	&Text.Guards.FoodHall	8311529700e3	Bu yemek son yemeğin olabilir!
+175	&Text.Guards.FoodHall	220cc1997151	Bu yemek son yemeğin olabilir!
+176	&Text.Inmates.GuardBanter	9aa7f78300f0	İşin komiği kimse fark etmedi
+177	&Text.Guards.GoReport	bf32be6dece6	Unutmadan bildirsem iyi olur
+178	&Text.Inmates.DetachedFromEquipment	bcb1d7505a7c	Bunu unutmayacağım...
+179	&Text.Inmates.AttackedRunsAway	963161a8bfe6	Bunu unutmayacağım!
+180	&Text.Inmate.Snitch.Character.Dislike	181b92bab9a8	Bunun bildirilmesi lazım!
+181	&Text.Guards.GoReport	d0144c53a348	Bunun bildirilmesi lazım…
+182	&Text.Guards.Gym	0a7ea35c36fe	Sen bunlara kas mı diyorsun?!
+183	&Text.Guard.MissingTile	7b7a7c794857	Bu hiç iyi görünmüyor
+184	&Text.Inmates.JobChat	c9a6ef0c3bd8	Kota beni terletiyor
+185	&Text.Inmates.Banter	f0555e34b356	Tahta kuruldu, taşlar hareket ediyor
+186	&Text.Guards.FoodHall	6694aefccce7	O yüksek kaliteli yemeği israf etmeyin!
+187	&Text.Inmates.PlayerRep2	9a48f3f88b2d	Acıttı
+188	Text.JobQuota.A	f2893018ca2b	Bu ilk ihtarım; $ATTEMPTS_LEFT kota daha kaçırırsam kovulacağım!
+189	&Text.Guards.Showers	913cc5317b63	Bütün sıcak suyu biz kullandık
+190	&Text.Guards.Showers	f9797152d15f	Su çok mu soğuk? Sıcaklığı daha da düşürebiliriz...
+191	&Text.Guards.EscapeAttemptDEMO	8017f8bc280c	BUNU onarmak epey uğraştıracak!
+192	&Text.NPC.Maintenance	679b6e4821c1	Bu onları durdurur
+193	&Text.Inmates.CombatEnded	75e7a5460810	Bu onlara ders olsun!
+194	&Text.Inmates.Attacked	83d76e1bdea7	Buna pişman olacaksın
+195	&Text.ChatToGuard	03562584075c	Ağzın leş gibi kokuyor dostum
+196	&Text.NPC.MedicCarrying	5ddceb55d9ca	Kaderin artık bizim ellerimizde
+197	&Text.Inmates.Banter	5903d3d7255e	Kıyafetlerin. Bana ver
+198	&Text.NPC.MedicCarrying	7fce7d39916d	Bunu çöp bacasından aşağı mı atsak?
+199	&Text.Guards.Showers	6cb273249340	Bütün pisliği asla temizleyemezsiniz... nankör bir iş bu!
+200	&Text.Guards.Showers	9d7df7df73f2	Suçluluğun lekesini yıkayıp çıkaramazsın, değil mi?
+201	&Text.NPC.MedicCarrying	53632ee8ab4f	Bunun işi bitmiş
+202	&Text.Guard.CharacterKnockedOut	59e186383fd6	Gitti bela!
+203	&Text.NPC.MedicDismissFromSolitary	3f74a7c19e5e	Bir düşün bakalım
+204	&Text.Inmates.GuardBanter	959fa4509ab2	Aklından bile geçirme!
+205	&Text.Guards.FoodHall	e85298507947	Onu bırakıp gitmeyi aklından bile geçirme!
+206	&Text.Guards.RollCallMain	91a2217e2cf0	Burada kimin patron olduğunu sakın unutmayın
+207	&Text.Inmates.Banter	139565d43aff	Avukat benim parayla tatile çıktı
+208	&Text.Visitor.Banter	ff6e97056266	Kombi yine bozuldu
+209	&Text.Inmates.GuardBanter	e5404c40829b	Bu tayfa akbabalara yem edilemeyecek kadar zehirli!
+210	&Text.Visitor.Banter	bc83ba6577c8	Köpek öldü
+211	&Text.Visitor.Banter	8b1f80d16f52	Tesisatçı sonunda banyodaki tuvaletin tıkanıklığını açtı
+212	&Text.Guards.FoodHall	f36563580f2d	Aşçıyı suçlayın
+213	&Text.NPC.MedicCarrying	78b5f29ae966	Bu başımıza dert olabilir
+214	&Text.Guards.FoodHall	d811a2ffcc80	Yemeğini en son bitiren ortalığı temizler
+215	&Text.Visitor.Banter	feb9f8dd3e43	Komşunun köpekleri yine bizim çimlere yapıyor
+216	&Text.NPC.MedicCarrying	c051303109b4	Yine mi bu?
+217	&Text.Guards.Gym	c76c5187d41f	Terin döküldüğünü görmek istiyorum
+218	&Text.Inmates.GuardBanter	ca0beb10cac1	İşin zor kısmı copumu kılıfında tutmak...
+219	&Text.Visitor.Banter	5f68a3b9c41d	Muhabbet kuşu öldü
+220	&Text.Player.TunnelSupport	10b25fb2802a	Tünelin bir Tahta Desteğe ihtiyacı var!
+221	&Text.Guards.EscapeAttempt	c6bad763cefe	Müdürün bundan haberi olacak
+222	&Text.Guards.MaxPrisonAlertness	14c788444ac7	Müdür buna hiç SEVİNMEYECEK
+223	&Text.NPC.MedicCarrying	918eabe20e76	Şunun haline bak…
+224	&Text.Visitor.BanterJoin	c2ce19c6f71a	Bunun sonucunda…
+225	&Text.NPC.Medic	3178ab0e778e	Burayı derhal dezenfekte edin!
+226	&Text.Visitor.Banter	5ca63907ad1c	Banka hesapları boşaltılmış
+227	&Text.NPC.MedicCarrying	110137f945c5	Fena bir morluk bu
+228	&Text.Inmate.Snitch.Prison	5251c732e24a	Mekân dökülüyor!
+229	&Text.NPC.Warden	d1e0b53e2b78	Kurtuluş içeride
+230	&Text.Guards.Shakedown	06f411acaa74	Şu gerizekalılar hücre araması kazandı…
+231	&Text.Inmates.FoodHall	3e438178ea7c	Hepsi koruyucu madde, bilirsin!
+232	&Text.NPC.JobstaffBanter	f07343c6bd10	Hapishane sanayisinin SANA ihtiyacı var
+233	&Text.Inmates.Banter	f351660a0bba	Günlerdir beni gözlüyorlar
+234	&Text.Guards.Shakedown	ccb42931f029	Bugünkü aramaların şanslı kurbanları…
+235	&Text.Guards.Shakedown	58620c653144	Hücreleri aranmak üzere olan dangalaklar…
+236	&Text.NPC.Maintenance.Idle	2213b6a465e2	Çocuklar dün gece dışarı çıkmış, ama beni çağırmadılar!
+237	&Text.NPC.Medic	3b26121e7121	Cesedi ayağa takılıyordu
+238	&Text.Guards.MaxPrisonAlertness	f0cbb6473bb4	En ufak dokunuş seni dizlerinin üstüne çöktürür.
+239	&Text.Guards.RollCallMain	15d24e225c53	Hizadan çıkan son kişi yerle bir edildi!
+240	&Text.Visitor.Banter	fb02ab51bd47	Komşu wifi'larını kullandığımı öğrendi
+241	&Text.Inmates.Banter	403abbacce62	Ona Peynirli Royal diyorlar
+242	&Text.NPC.Warden	61e35ad8ea3f	Her zaman bir şeyler çeviriyor
+243	&Text.GuardAlert.Disguise	c6004d3d3407	Bir şeyler çeviriyorlar
+244	&Text.Inmates.Banter	acceb20f8d23	Günlerdir bir şeyler çeviriyorlar
+245	&Text.Guards.RollCallMain	f3b0dd1c0d21	Burada gardiyanlar sözü geçer, siz mahkûmlar değil
+246	&Text.Inmates.MaxPrisonAlertness	10860f86dda1	Gardiyanlar kafayı yedi!
+247	&Text.Guards.Shakedown	b84884a0aaac	Şu pisliklerin hücresi didik didik aranacak…
+248	&Text.Guards.EscapeAttemptDEMO	bd1c8f66dca2	Buradaki koşullar düpedüz iğrenç!
+249	&Text.NPC.Receptionist	be74238c71b4	Bu formların sonu gelmiyor
+250	&Text.NPC.Medic	7db2cab734c1	Bu mahkûmlar ne kadar da saldırgan!
+251	&Text.Guard.DamagedTile	7afcc88f570a	Vandallar!
+252	&Text.NPC.DiscoverEscapeAttemptIgnore	a0d2a0fc3dde	Sinsi küçük...
+253	&Text.Inmate.Snitch.Prison	380cc43931c3	Burası tam bir harabe!
+254	&Text.NPC.Generic	97b0664a1222	Burası tüylerimi diken diken ediyor…
+255	&Text.Inmates.Showers	942719b7b105	Şu gardiyan seni dikizliyor
+256	&Text.Inmate.Snitch.Prison	3418e7280fa9	Şunun haline bak!
+257	&Text.GuardAlert.Disguise	1d682980c08a	Şu kalça kıvırmaya bak! Harika.
+258	&Text.GuardAlert.Item	cabf35eb4b96	Burnumun dibinde!
+259	&Text.Inmates.Gym	6eb26f8f14a2	Kopmama az kaldı
+260	&Text.NPC.Maintenance.Idle	5be09dd5536a	Annemden üç cevapsız arama... hmm
+261	&Text.GuardAlert.Theft	cad9c08b46ae	Seni salak hırsız!
+262	&Text.NPC.JobstaffLeaving	77bb833a3ce6	Sen tam bir gerizekalısın. O benim özgüven atölyemdi!
+263	&Text.Inmates.PlayerRep1	1ed27ee06eb6	Acınacak haldesin
+264	&Text.Guard.CharacterAttacking	4cb5d24da40a	İşin bitti!
+265	&Text.Guard.Heat	449b0185b6ff	İşin bitti $name!
+266	&Text.Inmates.Attacked	da777d4d5657	İşin bitti
+267	&Text.Guard.Heat	583d2b1077dc	Yandın sen $name!
+268	&Text.Inmates.Showers	0038d318986f	Kişisel alanımdasın
+269	&Text.Guards.InmatesBeingNaughtyDEMO	3fad66aacfde	Yaramazlık yapan ilk kişi sen değilsin... Son kişi de olmayacaksın!
+270	&Text.Inmates.PlayerRep1	f361eb233f17	Sen tam bir bela mikrobusun
+271	&Text.Inmates.Banter	442f5b87c82a	Alanıma girdin
+272	&Text.Visitor.Greet	539837e50017	Bil bakalım ne oldu…
+273	&Text.Guard.NaughtyLocation	198c88a368f6	Orada olmaman gerekiyor, $name!
+274	&Text.Inmates.Attacked	d0ebef34928d	Yanlış adama bulaştın!
+275	&Text.Guard.CharacterAttacking	3b76182621eb	Dayağı hak ettin!
+276	&Text.Inmates.Showers	8f35b576e3ed	Bakarken yakaladım seni...
+277	&Text.Inmates.FoodHall	fed0797a158d	Seninki benimkinden fazla!
+278	&Text.Inmates.Gift.RankHighValue	cd0d6b35f317	Beni büyüledin...
+279	&Text.NPC.JobstaffLeaving	25eab0eab794	Dediğim tek kelimeyi bile dinlemedin, değil mi? Hadi, kaybol
+280	Text.Player.YouSeemTooBusy	b99f6744a5b7	Zaten çok fazla iyiliğin var!
+281	&Text.Guard.Work	82b7de767656	Yapman gereken bir iş var $name!
+282	&Text.GuardAlert.Disguise	994de2630e6e	Bana anlatabilirsin...
+283	&Text.Guard.Stealing	a33455a4981e	Seni küçük hırsız!
+284	&Text.Inmates.PlayerRep2	05e6446f920c	İnce buz üstündesin!
+285	&Text.Guards.Gym	838bb9564634	Her şeyi yanlış yapıyorsun
+286	&Text.Guard.Naked	82f153c176be	Kendini rezil ediyorsun $name!
+287	&Text.Inmates.Showers	4fa52205fc9d	Tüylerimi diken diken ediyorsun
+288	&Text.NPC.MedicSolitary	2165cddd6359	Cezalandırılman lazım!
+289	&Text.GuardAlert.Disguise	72190087eceb	Yeni gelen sen olmalısın
+290	&Text.Inmates.Showers	f0232538334b	Güzel kokuyorsun
+291	&Text.Guard.SuspiciousOfCharacter	0e3c015e8720	Gergin görünüyorsun
+292	&Text.Guard.Suspicious	0e3c015e8720	Tedirgin görünüyorsun
+293	&Text.GuardAlert.DisguiseCaught	0657eedcc919	Seni TAM bir sahtekâr!
+294	&Text.Guard.Work	940b7c0390f7	Çalışıyor olman lazım $name!
+295	&Text.Guard.ContrabandInContainer	1cd9d59b12b0	Bu sende olmamalı!
+296	&Text.Guard.NaughtyLocation	5109b003bab7	Orada olmaman gerek, $name. Yürü!
+297	&Text.Guard.CharacterDamagingTiles	cba54e2ded16	Seni vandal!
+298	&Text.Guards.CombatEnded	33b918a0da07	Kaybettin!
+299	&Text.Inmates.CombatEnded	ede0163831fc	Kaybettin
+300	&Text.Inmates.PlayerRep1	5c209b1a0793	Ne cüretle
+301	&Text.Guards.InmatesBeingNaughtyDEMO	60a2bec45aef	Gülünç göründüğünün farkındasın, değil mi?
+302	&Text.Inmates.Banter	f0e04c90ba66	Masum olduğumu biliyorsun, değil mi?
+303	&Text.NPC.Chef	def887c462b7	Beni kızdırmak istemezsin!
+304	&Text.Inmates.Banter	4c975349cc25	Kahramanın üstüne gölge düşürüyorsun
+305	&Text.Inmates.GuardBanter	71724c31c97d	Sonun copumun yanlış ucunda biter!
+306	&Text.Guards.FoodHall	6b44e4fa4ecc	Onu yiyeceksin... hem de bayılarak!
+307	&Text.Guards.Gym	48c7f46f8833	Asla copumdan güçlü olamayacaksın!
+308	&Text.Guard.CharacterAttacking	41328ef9bff6	Bunu sen istedin…
+309	&Text.Inmates.Attacked	76585bd6829a	Bunu sen istedin!
+310	&Text.Guard.Heat	76585bd6829a	Kendin istedin!
+311	&Text.GuardAlert.Disguise	126a5051314b	Bu akşam içkiler senden, değil mi?
+312	&Text.Guard.CarryingContraband	33d887949311	Sen! Ceplerini boşalt
+313	&Text.Inmates.PlayerRep2	3583692e42e9	Her neyse...
+314	&Text.Visitor.Leave	131642093d57	Neyse, sıkıldım. Sonra görüşürüz
+315	&Text.Visitor.Leave	5855dc34564d	Neyse, taksi bekliyor…
+316	&Text.GuardAlert.Fighting	93051afdbb69	Hey! $name!
+317	&Text.Guard.Heat	97e26c7377a9	Hey, $name!
+318	&Text.Inmates.Showers	e87abe1a030f	Hey, bu gider tıkalı!
+319	&Text.Inmates.Gym	124bb57ad94c	Kanı pompalıyoruz
+320	&Text.Guards.RollCallMain	504fa80732af	Işıklar söndükten sonra salağın teki etrafta dolanıyordu
+321	&Text.Inmates.Gift.RankLowValue	172decf5a37b	Dalga mı geçiyorsun?
+322	&Text.NPC.Maintenance	2f421d526496	Bir. Memnun. Müşteri. Daha
+323	&Text.Inmates.Banter	e6ef915c6432	Sen benim sırtımı kaşı, ben de seninkini
+324	&Text.GuardAlert.Disguise	e6abb1e2c575	Dayak onları hizada tutar
+325	&Text.GuardAlert.Disguise	3e6cce46ccc7	Bir kucaklama iyi gelirdi...
+326	&Text.NPC.Medic	5f6f7a8c274b	Kalp masajına başlamaya üşendim!
+327	&Text.Inmates.FoodHall	90b2ca29244a	Doktoru çağırın...
+328	&Text.NPC.FavourAttention	d2800168b82b	Bir iyiliğe ihtiyacım var!
+329	&Text.Lockdown	e07529277c67	Biri yuvadan uçmuş
+330	&Text.Guards.RollCallMain	0498fb121bc6	Siz kurtçuklardan biri ÇOK iğrenç bir şey yaptı!
+331	&Text.NPC.Maintenance.Idle	442be5bb4cc1	Bir gün kendime bir iki arkadaş edineceğim
+332	&Text.Guards.Gym	e8fe71193d23	Bir gün benim kadar güçlü olacaksın... Aslında pek sanmam
+333	&Text.NPC.MedicSolitary	2e3775d2abed	Bu tecride mi? Emredersiniz!
+334	&Text.NPC.MedicSolitary	fa8754cfbea1	Doğru tecride!
+335	&Text.NPC.MedicSolitary	6d8f52b32eef	Yaramazlar tecride gider!
+336	&Text.ChatToGuard	9cc8724a4b95	Tecrite bir gezi ister misin?
+337	&Text.NPC.MedicSolitary	8f10d040e14a	Tecritte biraz soğu
+338	&Text.Guards.Showers	c50f76247065	İğrenç bir şey bu...
+339	&Text.Guards.FoodHall	55a8182dd60b	Dirsekler masadan!
+340	&Text.Inmates.Ignore	5b2a77524446	Kaçıyorsun ha?
+341	&Text.NPC.Counselor	f582007a5916	Rahatla, burası bir şifa ve hapis yeri
+342	&Text.Inmates.FoodHall	8091238d8b7b	Kadehleri kaldırın millet!
+343	&Text.Guards.RollCallMain	17990dcef404	Sizin önemli olduğunuz zamanları hatırlıyor musunuz? Ben de hatırlamıyorum
+344	&Text.NPC.Maintenance	1fd25d223292	İş tamam!
+345	&Text.Guards.EscapeAttempt	335e842867d9	Cidden mi?
+346	&Text.Inmates.PlayerRep2	7b0cacac71b1	Ciddi misin?
+347	&Text.Inmates.DetachedFromEquipment	2063fca74534	Cidden mi?!
+348	&Text.Guard.Stealing	3be635543832	Suçüstü yakaladım seni!
+349	&Text.Guard.CharacterDamagingTiles	91990ca7a60f	Yakaladım seni!
+350	&Text.Inmates.GuardBanter	4360ba7bf64f	Ortalık karışıyordu, ben de sıvıştım
+351	&Text.Inmates.JobChat	48283c8c1459	Mesele para değil
+352	&Text.Guards.RollCallMain	80258456aa19	Söylentiye göre biri firar planlıyormuş
+353	&Text.Guards.RollCallMain	7c71facdb69b	Söylentiye göre siz bir isyan planlıyormuşsunuz
+354	&Text.Inmates.Banter	e18fea130bab	Karşınızda en sevdiğiniz DJ Savour!
+355	&Text.Inmates.Showers	571f134bed1c	Seninle aramızda her şey bitti!
+356	&Text.Inmates.Banter	42c40fcd8c42	Mesele ne kadar sert vurabildiğin değil
+357	&Text.Guards.FoodHall	8de7c6bf0662	Yiyin mahkûmlar!
+358	&Text.NPC.Maintenance	cb1b14addc14	Bakımda mükemmellik!
+359	&Text.Inmates.Attacked	8cd690e84c82	Hey!
+360	&Text.GuardAlert.Theft	b48e08ae8799	Hey! Gördüm onu!
+361	&Text.Guards.InmatesBeingNaughtyDEMO	02bf64be85d4	Hey! Herkes gibi uslu duramaz mısın?
+362	&Text.Guards.Gym	f209ae79cf6d	Sakın bana bayılma
+363	&Text.Inmates.AttackedRunsAway	52328dd48e06	Yakalayabilirsen yakala
+364	&Text.Guards.Reported	01e8b8ae484e	Başarıyla kaydedildi
+365	&Text.NPC.Receptionist	0d02dd192c98	Mesai çizelgelerini doldurdun mu?
+366	&Text.NPC.Maintenance	facb2053ab60	Hallettim!
+367	&Text.NPC.Maintenance	b4e19ee2ae63	Tamam!
+368	&Text.Inmates.CombatEnded	b4e19ee2ae63	Bitti!
+369	&Text.Inmates.PlayerRep2	dd23294f5dab	Kötü kalpli
+370	&Text.Visitor.Banter	86ba4142b8c8	Şirket iflas etti
+371	&Text.NPC.Maintenance	4e68971b3a0d	İş bitti, tamamdır
+372	&Text.NPC.MedicCarrying	40fc674f2bc2	Gel seni bir yamayalım
+373	&Text.Guards.MaxPrisonAlertnessSpotted	1b6663367a6b	DESTEK İSTİYORUM
+374	&Text.Inmates.Banter	fa91d90b7486	Eşim bir kere bile ziyarete gelmedi
+375	&Text.Inmates.Banter	101b320ef2d8	Eşim bir kere bile yazmadı
+376	&Text.Inmates.Banter	a27289563117	Eşim bir kere bile aramadı
+377	&Text.NPC.Maintenance.Idle	cf9ca91645ba	Arkadaşlık abartılıyor
+378	&Text.Guards.FoodHall	4a3c33515351	Ya yersin ya DAYAK YERSİN!
+379	&Text.Guards.FoodHall	b49fa3e2f3ce	Botumu yemeyi mi tercih edersin?
+380	&Text.NPC.Maintenance.Idle	efe4ade712d5	Bu gece yalnız mısın?
+381	&Text.Inmates.Attacked	c8542e101063	Şeref için!
+382	&Text.NPC.JobstaffRandom	d803887a821c	Yeni işçilere her zaman yer var
+383	&Text.Guards.FoodHall	2373786c8d23	Çatalı ters tut salak!
+384	&Text.NPC.Warden	7daf2c8fb871	Dik dik bakmak ayıptır
+385	&Text.NPC.Receptionist	e21cf7965861	Esneme…
+386	&Text.Guard.Heat	c5bf429febf8	Oyun bitti $name!
+387	&Text.Guards.RollCallMain	5db61ae57bad	Bize dayak atmak için daha fazla sebep vermeyin…
+388	&Text.Guard.SpottedWantedCharacter	a2fdb6bdd7f1	Buldum seni!
+389	&Text.Guard.NaughtyLocation	db0d8e391ce1	Çekil oradan $name!
+390	&Text.Guard.Chat	90c4d9fd9c56	Olman gereken yere git $name
+391	&Text.NPC.MedicDismissFromInfirmary	30aad72f5a87	Hadi acele et
+392	&Text.Inmates.PlayerRep1	71f9255a73f0	Defol
+393	&Text.Guard.CharacterTardy	b945b7ce8db4	Kımılda $name!
+394	&Text.Guards.RollCallStart	83f0e5ffb95d	Şu işi bitirelim...
+395	&Text.Inmates.Attacked	466c747c026b	Hadi yapalım şunu!
+396	&Text.Visitor.Greet	8e5d343e869d	N'aber?
+397	&Text.Inmates.Showers	5f56a06549a5	Kişisel alanıma hoş geldin!
+398	&Text.Inmates.PlayerRep3	d4da564bb0bf	Birlikte daha güçlüyüz
+399	&Text.Inmates.FoodHall	17ead76dac6a	Sebzelerini unutma
+400	&Text.Guard.SpottedWantedCharacter	e357371bac40	Ben de tam seni arıyordum!
+401	&Text.Inmates.FoodHall	eb910bf8261c	Afiyet olsun, son yemeğin olabilir
+402	&Text.Inmate.Snitch.Character.Like	a0a0a6729adb	Özgürlüğün tadını çıkar
+403	&Text.NPC.MedicDismissFromSolitary	83dfc8de2dca	Keyfini çıkar!
+404	&Text.Guards.FoodHall	eaeead15cb92	Bedava yemeklerinizin tadını çıkarın, sizi hayvanlar!
+405	&Text.Guards.CombatEnded	42f933e0f6ec	Adalet yerini buldu
+406	&Text.Inmates.CombatEnded	a56124015f03	Ne demek
+407	&Text.Guards.RollCallStart	11100010a833	Önünüze bakın sizi aptallar!
+408	&Text.Guard.CharacterKnockedOut	984fedeef375	Kazandım!
+409	&Text.Inmates.MaxPrisonAlertness	12c028f07049	Tabanları yağla!
+410	&Text.Inmates.FoodHall	f90cfe4b4a75	Pudingini ver bana
+411	&Text.ChatToGuard	9363e7472337	Sana bir tane geçirmem için bir sebep ver...
+412	&Text.NPC.Medic	0e25e4a1b5d8	Her zaman yapacak bir şey vardır...
+413	&Text.NPC.MedicCarrying	f80121ee162d	Kurtarılacak hali kalmamış
+414	&Text.Guards.Gym	9e7f15dd0c7e	Kestirme yol yok
+415	&Text.NPC.JobstaffBanter	b6659615a2aa	Üç kuruşa çalışmaktan daha büyük tatmin yoktur!
+416	&Text.NPC.Counselor	d7e39f45d365	Hep böyle mi hissettin?
+417	&Text.ChatToGuard	e0cadd54b8cd	Ne çevirdiğini bilmediğimi sanma
+418	&Text.Inmates.GuardBanter	296235a42300	Burası kurumsallaşmış bir kâbus mu sanıyorsun? Haklısın!
+419	&Text.Inmates.PlayerRep0	136aa3dba9c9	Bana dik dik bakma
+420	&Text.Inmates.GuardBanter	21d06be37869	Bana mı bakıyorsun ahbap?
+421	&Text.Inmates.Banter	ea3c29626c23	Tam kurtuldum derken beni yine içeri çekiyorlar
+422	&Text.Guard.Heat	d762c3d82585	Müdahale ediyorum!
+423	&Text.Guard.SpottedWantedCharacter	0a895368d9d8	Şüpheliye müdahale ediliyor!
+424	&Text.GuardDog.Doggie	8f14571b6863	Grrrr
+425	&Text.Inmate.Disguise	f939f82fbad5	Selam!
+426	&Text.Guards.LockdownStart	369a0bfd78ff	PEKÂLÂ - Dinleyin millet. BU BİR SIKIYÖNETİM!
+427	&Text.NPC.Maintenance	dfdd27f51135	İş tıkırında
+428	&Text.NPC.DiscoverEscapeAttemptIgnore	0922df05d75f	İyi fikir...
+429	&Text.Inmate.Snitch.Character.Like	c86c782034d4	İyi fikir!
+430	&Text.NPC.JobstaffGreeting	6bb2ae336c4b	İyi günler, iş arayanlar!
+431	&Text.NPC.DiscoverEscapeAttemptIgnore	cbe6a95f0193	Aferin oğlum!
+432	&Text.GuardAlert.DisguiseBeating	7a765afc916c	Aferin evlat. Yardım lazım mı?
+433	&Text.Inmates.PlayerRep2	678f84e20c84	İyi espri
+434	&Text.NPC.MedicCarrying	ebd76b59d86a	Bunun geldiğini bir kilometreden gördüm
+435	&Text.Guard.SpottedWantedCharacter	0aee04275286	Şimdi yakaladım seni!
+436	&Text.Inmates.Banter	1d97ba4daf45	Az önce ballı bir dedikodu duydum
+437	&Text.Guards.Gym	30e0c24494b2	Sana durmanı söyledim mi?
+438	&Text.NPC.Generic	6c7fb80ef599	Az önce bir cep telefonu mu çaldı?!
+439	&Text.Guards.GetDownFromThere	28556837eb09	Oraya tırmanabileceğini söyledim mi $name?
+440	&Text.Guards.FoodHall	0e2eac607dd4	Keyfini çıkarabileceğini söyledim mi?
+441	&Text.Inmates.Banter	005c19791b33	İtirafçı oldum
+442	&Text.NPC.Maintenance.Idle	45093f5118da	Telefonda tek görüşebildiğim kişi annem!
+443	&Text.Guards.MaxPrisonAlertnessSpotted	b68633846f90	BULDUM ONLARI... HADİ HADİ HADİ!
+444	&Text.Inmates.Banter	7ac8ae678cfe	Onlara kapışmaya meydan okudum
+445	&Text.Inmates.Banter	94cee96bfbdd	Onlara dans düellosuna meydan okudum
+446	&Text.Inmates.Banter	c95661ea1cec	Arama geçmişimi silmeyi unuttum!
+447	&Text.Inmates.Showers	6554dfbe7b8e	Herkeste mi bu durum var?
+448	&Text.Guards.MaxPrisonAlertness	3930bd347d69	Köpekler koku aldı mı?!
+449	&Text.NPC.Medic	b4ee1fac06f7	Onu hiç buldular mı?
+450	&Text.GuardAlert.DisguiseCaught	1a0227c199cc	Hah, maske düşüyor işte!
+451	&Text.GuardAlert.Theft	b95dceb84107	Hah! Suçüstü!
+452	&Text.Inmates.PlayerRep2	55c3e5daec20	Ha?
+453	&Text.NPC.JobstaffGreeting	bf547a84d515	Merhaba, iş arayanlar!
+454	&Text.GuardAlert.DisguiseCaught	2c34caf8c988	Vay merhaba, serseri!
+455	&Text.Inmates.PlayerRep1	45b7ad18d2ed	Kapa çeneni
+456	&Text.Inmates.Showers	db552f5cd199	Sarıl bana
+457	&Text.GuardAlert.Disguise	ed6acceb250c	Dayan dostum
+458	&Text.Guards.RollCallMain	b1ec7ae75fb6	Size salak gibi mi görünüyoruz?
+459	&Text.Guards.MaxPrisonAlertnessSpotted	6b1642707fe2	NE PAHASINA OLURSA OLSUN DURDURUN ONLARI!
+460	&Text.Guards.Showers	67b0d6e23737	Ellerini kendine sakla!
+461	&Text.Inmates.Showers	993aceb9c527	Havluyu uzat
+462	&Text.Inmate.ProcessingItemJob	90a10848a869	Sıkı çalışmak sayesinde aklım tıkır tıkır, tıpkı bir çuval pire gibi!
+463	&Text.Inmates.PlayerRep0	77a0d7f2a0b3	Bir derdin mi var?
+464	&Text.Inmates.PlayerRep0	6fe5c91a42fc	Paramı getirdin mi?
+465	&Text.NPC.Maintenance.Idle	ff37dbf0779d	Beni mi çağırdın? Hayır mı? Hıı..
+466	&Text.GuardAlert.Disguise	0b53fc40a168	İşten çıkarmaları duydun mu?
+467	&Text.ChatToGuard	e46178442a10	İtiraf edeceğin bir şey var mı?
+468	&Text.NPC.FavourAttention	3e37f1ee51f9	Bir dakikan var mı?
+469	&Text.Guard.CharacterAttacking	903f2d4757c6	Sabrımı zorladın
+470	&Text.Visitor.Greet	e5123e72766b	Dedikoduyu duydun mu?
+471	&Text.Guards.Showers	c22623e20a3f	Bir yeri atlamışsın
+472	&Text.Inmates.JobChat	94905831a034	Bunun bir sanatı var
+473	&Text.Guards.Lockdown	4054d426d276	Biri mahkûmları yanlış mı saydı?!
+474	&Text.Visitor.Greet	f0c0f6b4027b	Bazı ilginç gelişmeler var
+475	&Text.NPC.MedicCarrying	abd602d6f9ae	Hak etti
+476	&Text.NPC.Medic	feed47601258	Onu kurtarabilirdim ama molamdaydım
+477	&Text.Inmates.PlayerRep1	879b285b1316	Uza
+478	&Text.Inmates.PlayerRep1	a399a705601f	Bas git
+479	&Text.GuardAlert.DisguiseBeating	6da8abefb576	Vurmaya devam et! Yeeeeaah
+480	&Text.Guard.InterjectFight	9105b929dc24	Afiyet olsun beyler!
+481	&Text.Inmates.FoodHall	62892b402776	Tadını çıkarın millet
+482	&Text.GuardAlert.Theft	4a341c62c9ef	HEY!
+483	&Text.Guard.CharacterSearchingDesk	8ac51a47b09b	Hey! Çık oradan!
+484	&Text.Inmates.Showers	81839f5ed624	Hey, bunu gördün mü?
+485	&Text.Inmates.FoodHall	074f3724af72	Hey bak, bir diş!
+486	&Text.Guards.LightsOut	1c375742a574	Hey, ışıkları kim kapattı?
+487	&Text.Guards.RollCallMain	a55eeec2a899	Bizim salak olduğumuzu düşünen el kaldırsın
+488	&Text.Chase.Missing.Doggie	bcc9ceb707df	Hah hah
+489	&Text.Inmates.PlayerRep1	b76da97bc6cf	Git annene ağla
+490	&Text.ChatToGuard	536b634c473d	Git başka yerde ağla
+491	&Text.Guards.Shakedown	217e8de62254	Hücre araması kurbanları şunlar...
+492	&Text.Guards.Showers	cefa8f3ab90e	Bugün sıcak su yok
+493	&Text.NPC.JobstaffRandom	a7fc8047bf6b	Bugün beyin fırtınası seansımız var… Ama merak etmeyin, canınız yanmayacak!
+494	&Text.Guards.Shakedown	024d62686e45	Bugün hücresi aranacaklar…
+495	&Text.Guards.EscapeAttemptDEMO	1ed3a03560c3	Burası dökülüyor!
+496	&Text.GuardAlert.Flood	11b90c745a41	Mekân dökülüyor diyorum sana!
+497	&Text.NPC.JobstaffRandom	4b190341a0ef	Rekabetçi maaşlar tam burada!
+498	&Text.Guards.Gym	a411b59fc35e	Bu spor salonu kokuyor... Aslında, SİZ kokuyorsunuz!
+499	&Text.Player.InvalidItemDrop	38a252ebf569	Bunu bırakacak yer yok burada!
+500	&Text.Inmates.GuardBanter	2422eff63348	Burada disiplin yok!
+501	&Text.Guards.MaxPrisonAlertnessSpotted	859d1e5a882e	İŞTE ORADALAR!
+502	&Text.NPC.Warden	206a0d6255f7	Burada birtakım iyileştirmeler yapılacak!
+503	&Text.Guards.RollCallMain	7f64f3bceac1	Burada bazı yeni kurallar olacak
+504	&Text.Inmates.JobChat	0066a39bef92	İstersen yardım et
+505	&Text.NPC.FavourAttention	9f3b2e8245dc	Bana bir iyilik yapar mısın?
+506	&Text.Guards.LockdownStart	11cac4bed775	KAPATIN ONLARI… HEPSİNİ KAPATIN!
+507	&Text.Inmates.GuardBanter	be9742d6c03d	Hmmm...
+508	&Text.Inmates.PlayerRep1	5f5084e500b1	Hmmmmm…
+509	&Text.NPC.MedicCarrying	c299081dc6c9	Kurtarılmaya değer olduğunu söyle bana
+510	&Text.Guards.Lockdown	e76b96964baa	Umarım bu *çok* uzun sürmez…
+511	&Text.Guard.InterjectFight	af60be34bc86	Bir sedye hazırlayın
+512	&Text.Inmates.Banter	9223c15a2593	Çıkarın beni buradan!
+513	&Text.Inmates.GuardBanter	763a2862760c	Çabuk çabuk! Bazılarımızın gidecek evi var!
+514	&Text.Inmates.Showers	f53f8bfc3b37	Bana asılmayı kes
+515	&Text.Inmates.Banter	37ff08226bc6	Ne dediğini duydun mu?
+516	&Text.Inmates.Banter	e8435ece893c	Ne dediğini duydun mu?
+517	&Text.Guard.InterjectFight	cf0e59afc486	Durdurun bu çılgınlığı!
+518	&Text.Guard.ContrabandInContainer	717cc78bd04e	Güzel kaçak mal!
+519	&Text.Guards.FoodHall	bf43287f99eb	Bizim köpekler daha iyi besleniyor
+520	&Text.Inmates.JobChat	63c087f07bff	Burada çalışıyorum!
+521	&Text.Guard.InterjectFight	c06a4310a600	Şunu bir toparlayayım
+522	&Text.Guard.SuspiciousOfCharacter	a96743f48af0	Gözüm üzerinde $name
+523	&Text.Guard.Suspicious	a96743f48af0	Seni izliyorum $name
+524	&Text.ChatToGuard	d54d07ea054c	Seni hizaya sokacağım
+525	&Text.Inmates.GuardBanter	99485240d337	Kanun benim!
+526	&Text.Inmates.JobChat	c65423b8d4c6	Bu işin adamı benim
+527	&Text.Inmates.Banter	8d4f30d777fd	Kapıyı çalan benim
+528	&Text.Inmates.Banter	83894d787608	Ben önemli biriyim
+529	&Text.Inmates.AttackedRunsAway	c126dbbe5544	Ben kaçar!
+530	&Text.NPC.Warden	e5aae08c9867	Odamda olacağım
+531	&Text.Inmates.Gift.RankLowValue	8eb497475606	Çöp kutusu değilim ben, haberin olsun
+532	&Text.Inmates.Banter	a0b0ba5b84ea	Tehlikede değilim, tehlike benim!
+533	&Text.Inmate.Disguise	c404d7ef062e	Ben masumum
+534	&Text.Inmates.Banter	085ceb8ad361	Burada asıl önemli olan benim!
+535	&Text.Guards.RollCallMain	f98b9360d6a7	Burada asıl önemli olan benim
+536	&Text.NPC.Maintenance.Idle	b860200f89f3	Sanırım bir kucaklamaya ihtiyacım var
+537	Text.Painting.NoBrush	60f2ffcc3c31	Hazır boya fırçası lazım!
+538	Text.NoGlovesOrMask	865ceea1afc1	Eldivenlerim ve maskem lazım!
+539	Text.NoHeavyDutyProtectors	f1495c719cec	Ağır iş koruyucusu lazım!
+540	&Text.Inmates.Gym	bab0331d05f3	Belimi kıracak bu
+541	&Text.Guard.InterjectFight	18baa8eba14f	Bunu nasıl bitirdiğimi izle
+542	&Text.Guard.CharacterAttacking	beb544435808	Seni bitireceğim!
+543	&Text.ChatToGuard	c6314c00d426	Seni bitiririm
+544	&Text.Inmates.Attacked	cc788c92e85e	Bir tane patlatacağım sana
+545	&Text.Guards.EscapeAttemptDEMO	4df361111f70	Bir saniye arkamı dönüyorum, BU mu oluyor?!
+546	&Text.Inmates.Banter	e2d89c58d90a	Gidip ufak tefek birini bulup kavga çıkaracağım
+547	&Text.NPC.Medic	95cf8527c1e2	Bu mekânda harcanıyorum...
+548	&Text.NPC.Maintenance.Idle	66e0c0910c57	Bütün gün o odaya tıkılınca kendimi çok yalnız hissediyorum...
+549	&Text.Inmates.Gym	1220617c9849	Kasıyorum
+550	&Text.Inmates.Banter	253852201067	Never gonna give you up
+551	&Text.Lockdown	a76fa0a13595	Burada çürüyüp gidiyorum!
+552	&Text.Lockdown	3c949b67c6de	Bunu sendikaya taşıyacağım!
+553	&Text.Guards.CombatEnded	984fedeef375	Kazandım!
+554	&Text.Inmates.CombatEnded	b2ba37e64064	Kazandım
+555	&Text.Guards.FoodHall	3d703645da03	Bence bugünlük yeterince yedin
+556	&Text.NPC.Maintenance.Idle	f7d32e1212f8	Sanırım bu koca hapishanedeki en yalnız kişi benim...
+557	&Text.NPC.Receptionist	b2b4bfc99689	Sanırım yanlış numara. Hoşça kal.
+558	&Text.NPC.Maintenance.Idle	e1859793fc33	Gözüme... bir şey kaçtı
+559	&Text.Guards.Reporting	006944c8d3c1	Rapor vermekten BIKTIM.
+560	&Text.ChatToGuard	2a29bc7e83c9	Seni çözdüm, yılan!
+561	&Text.Guard.SuspiciousOfCharacter	011c5a0b33d1	Gözüm üzerinde $name…
+562	&Text.Guard.Suspicious	011c5a0b33d1	Seni gözüm üzerinde $name…
+563	&Text.Guard.CharacterAttacking	b2b2aa880784	Senden bıktım artık
+564	&Text.Inmates.Banter	b04c6c4a34a7	Bu işten hiç hoşlanmadım
+565	&Text.Inmates.AttackedRunsAway	4d066178c7da	Bana bu kadarı yeter… Gitme vakti!
+566	&Text.Inmates.GuardBanter	d99f6557c2a5	Az önce şurada kankalarından birini dağıttım
+567	&Text.Visitor.Greet	3c6d57fc111f	Bazı haberlerim var…
+568	&Text.Inmates.GuardBanter	23eabbed8879	Sayıca azdım ama yine de kazandım
+569	&Text.Guards.Gym	67f33c16dfa1	Sizden daha sert köpek yavruları gördüm ben!
+570	&Text.Guards.Showers	51d7b6c7eb1b	Siz pisliklere sürekli bakmaktan bıktım...
+571	&Text.NPC.MedicCarrying	d00ade40183c	Şu an molada olmam lazımdı
+572	&Text.Inmates.Gym	43890e81effc	Hayatım boyunca bu kadar terleyen birini görmedim!
+573	&Text.Inmates.Attacked	dcb637a86376	Tanıdıklarım var!
+574	&Text.Inmates.PlayerRep3	0e24797c484d	Seni haberdar ederim
+575	&Text.Guards.Showers	06478cbcfbe9	Bu işten nefret ediyorum
+576	&Text.NPC.Janitor	79094cb3197e	Astronot olabilirdim…
+577	&Text.Inmates.GuardBanter	5208f2613f56	Onun tavırlarından bıktım!
+578	&Text.Guard.SentToContrabandDesk	41bb9544d5b1	Ondan ben kurtulurum…
+579	&Text.Inmates.GuardBanter	e2d08fe0c6cf	Hiç ritmi kaçırmam!
+580	&Text.NPC.Janitor	61602976da8b	Benim adım Hademe değil!
+581	&Text.Inmates.FoodHall	a252d578fb7f	Bırak da onu yemene yardım edeyim
+582	&Text.NPC.Warden	44b52f5a5059	Hâlâ umut var!
+583	&Text.Inmates.GuardBanter	e0d0aff88a13	Umarım bu akşam erken çıkarız
+584	&Text.Inmates.JobChat	e9e16cd61c26	Kırbaç şaklamalarını duyuyorum
+585	&Text.ChatToGuard	0798024eeb79	Saçını copumla tararım
+586	&Text.Guards.InmatesBeingNaughtyDEMO	9d689971d338	Ben de yaramazlık yapabilirim... Kaslarımı görmek ister misin?
+587	Text.Player.CantDropItemHere	2d8bf4e33b35	Bunu oraya bırakamam!
+588	&Text.Player.InvalidSoilDrop	4a7d82aaafd5	Bunu buraya bırakamam!
+589	&Text.NPC.Counselor	83adcea47106	Arkadaşın olabilirim, lütfen…
+590	&Text.Inmates.GuardBanter	dc0f6789718b	Bu mekândan çıkmak için sabırsızlanıyorum...
+591	Text.Crafting.LowIntellect	d56e2c3c6772	Çözemiyorum, zekâmı artırmam lazım!
+592	&Text.Guard.CharacterAttacking	7e8bc2257cb9	Geliyorum üstüne!
+593	&Text.Chase.Missing	f263ffcd61d0	Er geç hepsini hallederim
+594	&Text.NPC.Warden	60d60ad56aa8	Köpeklerimi üstüne salarım!
+595	&Text.NPC.Warden	1df8c2968818	Adamlarımı üstüne salarım!
+596	&Text.Inmates.Gym	5b25b1876218	Kas kazanıyorum
+597	&Text.Inmates.JobChat	53775094c267	Çabuk öğrenirim
+598	&Text.Inmates.Attacked	cd815e23ee8b	Seni söndüreceğim!
+599	&Text.Guard.CharacterAttacking	1ac2c39f6e60	Seni sileceğim!
+600	&Text.Inmates.Attacked	f88e4e8fc519	Seni silerim
+601	&Text.Inmates.Attacked	b4d2ace8c9b1	Seni yere seriyorum
+602	&Text.Inmates.Banter	53d6cb051760	Bütün hamlelerim yerinde
+603	&Text.Inmate.ProcessingItemJob	3eb0a1b461cb	Ellerimi kirletmekten çekinmem
+604	&Text.Inmates.Gym	627e8ad2db95	Trapez kası yapıyorum
+605	&Text.Inmate.Disguise	f94100b34bdd	Hiçbir şey yapmıyorum
+606	&Text.Inmates.Banter	8e34a7448b53	Onlara reddedemeyecekleri bir teklif yapacağım
+607	&Text.NPC.DiscoverEscapeAttemptIgnore	d2b3af5512d5	Tarzını beğendim!
+608	&Text.Guards.Showers	a419c8d964f9	Hepinizi bu kadar rahatsız etmemize bayılıyorum
+609	&Text.Guards.Reporting	0ee4caa78992	Bunu bildireyim, sonra anneme e-posta atarım
+610	&Text.Inmates.Showers	b40a1c8f6a49	Seni tanımak isterim
+611	&Text.NPC.Warden	3733fde6d2dd	Arkamı kollamam lazım
+612	&Text.Guards.Lockdown	836c49fbdf95	İtiraf etmeliyim… Güzel bir sıkıyönetime bayılırım!
+613	&Text.NPC.Generic	dcb1ddece2a1	Birazdan gitmem lazım, ocakta yumurtam var.
+614	&Text.Visitor.Leave	96430102d0df	Gitmem lazım
+615	&Text.NPC.Maintenance.Idle	20462afc320b	Daha çok dışarı çıkmam lazım...
+616	&Text.NPC.Maintenance.Idle	d46770c8e5e9	İnsanlara var olduğumu hatırlatmam lazım
+617	&Text.Inmates.Banter	eb46aa057762	Bana iyi bir kapışma lazım
+618	&Text.Visitor.Leave	7ee794124f9d	Neyse, ben kaçar
+619	&Text.Inmates.MaxPrisonAlertness	96210dfed45f	Yapacak işlerim var!
+620	&Text.Lockdown	bbef36cf800d	Gitmem gereken yerler var!
+621	&Text.Inmates.AttackedRunsAway	e33c49b01d60	Yetişmem gereken yerler var!
+622	&Text.Inmates.Banter	1c4f2c4b90be	Gitmem gereken yerler var
+623	&Text.Inmates.GuardBanter	44c7b7cd1ad4	Kafasını biraz yeniden ayarlamam gerekti!
+624	&Text.Player.NoStamina	d5be4171292a	Biraz dinlenmek iyi gelirdi…
+625	&Text.Guards.GoReport	f9741cb6194e	Gidip bunu kayda geçsem iyi olur…
+626	&Text.Guards.Showers	dff8e809293f	Üstündeki pisliği dövüp çıkaracağım
+627	&Text.ChatToGuard	94ed3d81a1de	Kafana biraz akıl sokacağım
+628	&Text.NPC.Janitor	553265727869	Hep arkanızı temizliyorum
+629	&Text.ChatToGuard	1411704dce33	Seni ıslah edeceğim
+630	&Text.Inmates.Banter	bba8a19d5689	Tuzak kokusu alıyorum
+631	&Text.Inmates.GuardBanter	a7fe29f197c3	Havada başkaldırı kokusu var
+632	&Text.Guards.RollCallMain	fae120b05c25	Size durumu anlatayım mahkûmlar
+633	&Text.Inmate.Disguise	cc6d27946860	Avukatım olmadan tek kelime etmem
+634	&Text.Inmates.FoodHall	18459ba55da7	Az pişmiş dedim kahretsin!
+635	&Text.Inmates.Gift.RankHighValue	d55136673ebd	Sana bir borcum var!
+636	&Text.Guard.Work	610387b54743	Çalıştığını görmüyorum $name!
+637	&Text.Guard.SuspiciousOfCharacter	6a955db89351	Seni görüyorum $name
+638	&Text.Guard.Suspicious	6a955db89351	Gözüm üzerinde $name
+639	&Text.Guard.SuspiciousOfCharacter	18a37caaae2b	Her şeyi görürüm…
+640	&Text.Guard.Suspicious	18a37caaae2b	Her şeyi görüyorum…
+641	&Text.Inmates.JobChat	464d163cab88	Ter içinde kaldım!
+642	&Text.Inmates.Gym	464d163cab88	Sırılsıklam terledim!
+643	&Text.NPC.Chef	c6c871f4fb1d	Bunu servis etmemeliyim…
+644	&Text.NPC.Janitor	9d1b99cb39a4	Birkaç kaygan zemin tabelası koysam iyi olur…
+645	&Text.NPC.MedicCarrying	1c8d1f51c527	Gülmemem lazım ama..
+646	&Text.Inmates.PlayerRep1	637c59bd7e35	Senin gibilerle düşüp kalkmam
+647	&Text.Inmates.MaxPrisonAlertness	0a7f808583a7	Bu olduğunda bayılıyorum!
+648	&Text.ChatToGuard	f59c92e47be6	Rütbem seninkinden yüksek
+649	&Text.Inmates.GuardBanter	d665f878da82	Ben kazanan taraf için savaşırım
+650	&Text.Inmates.Banter	64fe12eed7dd	Bir doge'a bakıp geleceğim!
+651	&Text.Inmates.Banter	fd02a771cc1d	Ağızlarının payını verdim
+652	&Text.NPC.Warden	8f4d6c9a3397	Sana iyilik yapıyorum
+653	&Text.Inmates.Ignore	3aab75f51509	Bunu görmemiş gibi yapacağım
+654	&Text.Inmates.DetachedFromEquipment	99b5b2285974	Bir yüzü asla unutmam
+655	&Text.Lockdown	141c600b895e	Telefon hakkımı istiyorum!
+656	&Text.Inmates.MaxPrisonAlertness	286207581bd6	Aklımı kaçırıyorum!
+657	&Text.ChatToGuard	7906b33c02c9	Sana vurmaktan korkmam
+658	&Text.Inmates.AttackedRunsAway	90da1ba2fe99	Seni şikâyet edeceğim!
+659	&Text.NPC.Warden	0f887dc6e994	Günahkârların arasında yürüyorum
+660	&Text.Inmates.Banter	ca61cada86b6	Ben de olsam varım derdim!
+661	&Text.Inmates.Showers	c9799b72b1f1	Nereye bakacağımı bilemiyorum!
+662	&Text.NPC.Counselor	0cf7648e4446	Biliyorum, seni yanlış anlıyorlar, biliyorum
+663	&Text.Inmates.Banter	ef3c5d70b684	Birkaç kafa yaracağım
+664	&Text.Inmates.Banter	4bde29dc307d	Burası beni delirtiyor
+665	&Text.Inmates.Gym	a8efe37c4c23	Burada kas yapıyorum
+666	&Text.Inmates.Gym	6cf1e589ac93	Seviye atlıyorum
+667	&Text.Visitor.Banter	c52f17834e1a	Terfi alıyorum
+668	&Text.ChatToGuard	c8ecb932a2c6	Göreceğin son kişi benim
+669	&Text.Guards.MaxPrisonAlertness	fb38e40564a3	Birilerinin canını yakacağım!
+670	&Text.Inmates.AttackedRunsAway	fc06336c943e	Bana zulmediliyor!
+671	&Text.Inmates.Showers	5685f6880264	Bahse girerim bu lafı herkese söylüyorsun
+672	&Text.Inmates.FoodHall	1245babed3b3	Bahse girerim köpekler bundan iyisini yiyordur
+673	&Text.Guards.Showers	874daa3767cb	Bahse girerim buna bayılıyorsunuzdur, değil mi?
+674	&Text.GuardAlert.DisguiseBeating	eec32372593e	Ver bakalım, bir de ben deneyeyim!
+675	&Text.Guards.MaxPrisonAlertness	fe6c5f96f9ba	İşimi kaybetmek istemiyorum!
+676	&Text.Inmates.PlayerRep1	e81a5c280b38	Seninle konuşurken görülmek istemiyorum
+677	&Text.Inmates.AttackedRunsAway	e4de919547a1	Ölmek istemiyorum!
+678	&Text.Guards.Showers	339ee40c106a	Hepinizi derli toplu görmek istiyorum!
+679	&Text.Inmates.FoodHall	32d6415e3fd8	Bir kadeh kaldırmak istiyorum..
+680	&Text.Inmates.JobChat	5052c000b390	Ben olsam beni işe alırdım
+681	&Text.NPC.Maintenance.Idle	8b217f8738c7	Unutuldum
+682	&Text.Guards.EscapeAttempt	57c53e501a4d	Biliyordum!
+683	&Text.Guard.SentToContrabandDesk	57c53e501a4d	Biliyordum!
+684	&Text.GuardAlert.DisguiseCaught	62928b9fb917	Sen olduğunu biliyordum!
+685	&Text.Guard.SentToContrabandDesk	180e62479a1b	Üstlerinde çakma bir şey olduğunu biliyordum!
+686	&Text.Guard.CharacterAttacking	e0c0a58d5e4d	Hah, başlıyoruz…
+687	&Text.Inmates.Banter	f74914f8de9d	Bütün doğru bağlantıları kuruyorum
+688	&Text.Visitor.Banter	80be6636687c	Çok uzaklara taşınıyorum
+689	&Text.Visitor.Banter	28890dcc2747	Eski sevgilimin yanına geri taşınıyorum
+690	&Text.Inmate.ProcessingItemJob	1ed035ee429a	İŞİMİ. ÇOK. SEVİYORUM!
+691	&Text.Inmates.PlayerRep1	3c06d712a25a	Gerizekalı tespit edildi
+692	&Text.Inmates.FoodHall	641784b2b337	Iyy..
+693	&Text.NPC.Janitor	d4163dd719dd	Sizi pis hayvanlar!
+694	&Text.NPC.Warden	8b2c0cfc0ac0	Midemi bulandırıyorsunuz
+695	&Text.Guards.RollCallStart	d332d908a968	Buraya gelene kadar amma oyalandınız!
+696	&Text.Guards.RollCallMain	03fe0f5856d9	Rahat yüzü gördünüz
+697	&Text.Guards.RollCallMain	1e69d6eaed76	Eğlence bitti
+698	&Text.Guards.Showers	9b3bf001a445	Midemi bulandırıyorsunuz...
+699	&Text.Inmates.MaxPrisonAlertness	6aca27d5d29c	Hepiniz hücreme buyurun!
+700	&Text.NPC.Warden	bc1fea2be055	Hepiniz benim için çocuk gibisiniz!
+701	&Text.Guards.Showers	30ae38997b4c	Hepiniz PİSLİKSİNİZ, üstünüz başınız da pislik…
+702	&Text.Guards.Gym	78489754dc56	Hepiniz acınacak haldesiniz!
+703	&Text.NPC.Counselor	96da83bfcf46	Burada hepiniz benim çocuklarımsınız
+704	&Text.Guards.RollCallMain	018981306f2f	Buradasınız çünkü kimse sizi istemiyor
+705	&Text.Guards.Gym	34857f14ab96	Hepiniz berbatsınız…
+706	&Text.Guards.Showers	842b5113c591	Siz asla temiz olmayacaksınız...
+707	&Text.Guards.Showers	f784d9a35b34	İğrençsiniz!
+708	&Text.Inmates.Banter	4bfff13bb392	Günleri sayılı
+709	&Text.NPC.Chef	5a544eab1600	Çöpe at..
+710	&Text.Chase.Missing	97b5f9a0662d	Bir anda buhar olup uçtu!
+711	&Text.Guard.InterjectFight	efc5293aebac	Reviri hazırlayın
+712	&Text.Guard.CharacterAttacking	59bfba4d99f8	Revirde bir yatak hazırlayın
+713	&Text.GuardAlert.Item	744bf5cde92c	İlginç…
+714	&Text.Guards.FoodHall	e546bcf82482	Ya onu yersin ya yumruğumu
+715	&Text.Inmates.FoodHall	18cc15d963ae	YE ŞU PEYNİRİ!
+716	&Text.Inmates.FoodHall	8e20ddb26afa	YE ŞU KARİDESİ!
+717	&Text.Inmates.FoodHall	58bfbbc52f92	Onu yemeyi düşünüyor musun?
+718	&Text.NPC.Warden	1755519f47c0	Yeterince sıcak ve rahat mısınız?
+719	&Text.Guard.ContrabandOnFloor	20d19e534cf3	Bu bir…?
+720	&Text.Inmates.Banter	9cf8d9152171	Bu gerçek hayat mı?
+721	&Text.Inmates.Showers	e47d9bc6f6dc	Bu şampuan hayvan dostu mu?
+722	&Text.Inmates.Showers	46f743e2bbcd	Bu şampuan kuru cilde iyi gelir mi?
+723	&Text.NPC.Maintenance.Idle	287fac53802f	Biraz arkadaşlık istemek çok mu?
+724	&Text.NPC.Medic	bf38291d0215	Nakavt olduktan sonra altına yapmışlarsa daha da beter...
+725	&Text.Lockdown	a20da18ed728	Biri mi kaçtı?
+726	&Text.Inmates.MaxPrisonAlertness	a20da18ed728	Biri kaçtı mı?
+727	&Text.ChatToGuard	8730e778258f	Umurumda bile değil
+728	&Text.Inmates.FoodHall	25e0f4f28c20	Sadece bir saç teli...
+729	&Text.Inmates.Gym	67f9f733fd7f	Evet!
+730	&Text.Inmates.MaxPrisonAlertness	8aff5108a050	Evet!
+731	&Text.Inmates.Banter	36959580caa5	Evet bekârım, neden sordun?
+732	&Text.Inmates.GuardBanter	11dcb204f24f	Evet, bu bir cop
+733	&Text.Inmates.Banter	884fb10da475	Evet evet evet evet evet evet
+734	&Text.Inmates.Banter	6bc3c14802f0	Evet evet şşş şşş şşş…
+735	&Text.Guards.MaxPrisonAlertness	edd2a6730bda	Her seferinde... HER SEFERİNDE... BİR SUÇLU VAR!
+736	&Text.Inmates.MaxPrisonAlertness	2b281efed79e	Birinin başı BÜYÜK belada
+737	&Text.NPC.Maintenance.Idle	4a8feb0c59f8	Kimse var mı?
+738	&Text.NPC.Janitor	38c7e6d201a9	Biri her yeri çiğnemiş!
+739	&Text.Guards.RollCallMain	ad4eb8d185d0	Biri yemekhaneden kaşık kaçırıyor
+740	&Text.Inmates.MaxPrisonAlertness	f12d48e44916	Biri onları fena kışkırtmış!
+741	&Text.Inmates.JobChat	628ac3d38f8c	Birinin yapması lazım
+742	&Text.Guard.CharacterEscaping	ac1cb56ec05c	Bir kaçış girişimi var!
+743	&Text.Inmates.Report	c403b1763a8f	Biri kaçmaya çalışıyor!
+744	&Text.NPC.MedicDismissFromInfirmary	c74ef51b70ff	Al, daha iyi mi?
+745	&Text.Inmates.MaxPrisonAlertness	9d88aceab123	İşte bu, oluyor!
+746	Text.JobQuota.C	4edc4b3c362f	EH BU DA OLDU - ARTIK İŞİM YOK!
+747	&Text.Inmates.Attacked	4317b8b7e99b	Demek iş buraya vardı...
+748	&Text.Guards.MaxPrisonAlertnessSpotted	0957c3e05875	ARTIK BİLİYORUZ!
+749	&Text.Inmates.MaxPrisonAlertness	a5c08f5e6d10	İsyan için uygun bir zaman mı?
+750	&Text.Guards.RollCallMain	04792c1ae583	Nöbetin şimdi başlıyor
+751	&Text.Inmates.MaxPrisonAlertness	b9da7d46a31f	Vuhuu! En sevdiğim kısım bu!
+752	&Text.Inmates.JobChat	d8d5ecb9e7cc	İş tatmini mi? Pöh
+753	&Text.Lockdown	d78a8e95af85	Her şeye bir son versem iyi olacak.
+754	&Text.NPC.Maintenance.Idle	71dd1c74c16e	Numaranı alabilir miyim?
+755	&Text.NPC.FavourAttention	e9937048f302	Bir dakika konuşabilir miyiz?
+756	&Text.GuardAlert.Flood	f716cf37ae72	Sormaya cesaret edebilir miyim?
+757	&Text.Inmate.Disguise	cd9a4e0d6e71	Yardım edebilir miyim?
+758	&Text.ChatToGuard	fd8df3325de2	Copumu sende deneyebilir miyim?
+759	&Text.Inmate.Snitch.Character.Like	87ab021a72a8	Ben de gelebilir miyim?
+760	&Text.NPC.Maintenance.Idle	f6c935d0ebe7	Biri bir şey kırsın da bana iş çıksın!
+761	&Text.Guards.FoodHall	68b5f08082e3	Onu yediğine inanamıyorum!
+762	&Text.Player.InventoryFull	f2c590d5fe01	Daha fazla eşya taşıyamam!
+763	&Text.Guards.CombatEnded	a5b6b1c4ec8d	Orada biraz aşırı güç kullanmış olabilirim!
+764	&Text.NPC.MedicSolitary	b0248484a858	Sana tecritte biraz serinleme vakti
+765	&Text.NPC.Counselor	cc72365ed8c5	Benimle istediğin zaman konuşabilirsin, ama şimdi değil
+766	&Text.NPC.Warden	af0e5ed32ae2	Hayran kalmakta serbestsin
+767	&Text.Guards.RollCallMain	44eee5419a81	Bir şey mi çiğniyorsun?
+768	&Text.Inmates.JobChat	297d7783b455	Ben hallederim...
+769	&Text.Inmates.Gym	808c3109c64c	Dert değil
+770	&Text.Guards.Gym	164996b8659e	Artık şaka yok
+771	&Text.NPC.Maintenance	b84cb87d7ca2	Farkı anlayamıyorum!
+772	&Text.Guards.Showers	c7aa325519a0	Eşinin seni terk etmesine şaşmamalı
+773	&Text.NPC.Chef	da1a192947f7	Ne yaptığım hakkında hiçbir fikrim yok
+774	&Text.Inmates.Banter	7cb70dbc45ef	Artık yarım yamalak iş yok
+775	&Text.Guards.Showers	45f584700d78	Havlu yok... Hepiniz 'Doğal Kuruma' yapın!
+776	&Text.Guards.Gym	d2634c0094cc	Utanma yok!
+777	&Text.Guards.Gym	19c251290fc5	Dinlenmeye vakit yok
+778	&Text.Guards.EscapeAttempt	fc29ca78cc13	Kimse benden kurnaz olamaz..
+779	&Text.Inmates.PlayerRep1	b0acff4b7489	Kimse seni sevmiyor
+780	&Text.NPC.Maintenance.Idle	2ad5043099db	Kimse anlamıyor
+781	&Text.Lockdown	3b738cf58f59	Hallet şunu!
+782	&Text.NPC.Warden	ab172a638c86	Mahkûmlar… Mahkûmlar tüylerimi ürpertiyor ya!
+783	&Text.NPC.Warden	3432cb5820f0	Mahkûmlar, mahkûmlar, mahkûmlar…
+784	&Text.NPC.Warden	6a6fee306385	Göz alabildiğine mahkûm
+785	&Text.GuardDog.Doggie	defa6dd17299	Hırrr
+786	&Text.Inmates.Attacked.Doggie	defa6dd17299	Hırrr
+787	&Text.NPC.MedicCarrying	c63829553c49	Ters düşmüş olmalı
+788	&Text.Guard.Heat	7134d5c6aa75	Gel buraya $name!
+789	&Text.Guard.Heat	84103a1495be	Gel buraya sen!
+790	&Text.Chase.Missing	5d543c88d5f2	Çık dışarı, nerede saklanıyorsan...
+791	&Text.NPC.FavourAttention	60b8f12791dd	Beri gel!
+792	&Text.Guard.Chat	84ee3cd59448	Elini çabuk tut $name
+793	&Text.Guard.CharacterTardy	52122bb3d089	Acele et, $name
+794	&Text.Guards.Gym	21c30dedae87	Duruşunu düzelt!
+795	&Text.Guards.MaxPrisonAlertness	c67d4fbfb4c8	Işığa gel ufaklık!
+796	&Text.Guard.CharacterTardy	8ec4a23fd530	Kıpırda $name…
+797	&Text.Guard.Chat	519aea2f6944	Hadi $name
+798	&Text.GuardAlert.Disguise	28c9219c446b	İşten sonra bizimle çıkıyor musun?
+799	&Text.NPC.Maintenance.Idle	2b6c51778cb6	Sonra dışarı oynamaya geliyor musun?
+800	&Text.Inmates.GuardBanter	f9d358cd5eb5	Hadi sizi çılgın mahkûmlar, elinizi çabuk tutun!
+801	&Text.NPC.Gardener	90659fcf435c	Ekin çemberleri kare olabilir mi?
+802	&Text.Inmates.Showers	8a809931e105	Güzelce bakıyorlar...
+803	&Text.NPC.MedicCarrying	d0a87d38a194	Bunu görmezden gelemez miyiz?
+804	&Text.NPC.Warden	bebf6d390f4c	Bir jakuzi taktırabilir miyiz?
+805	&Text.Inmates.AttackedRunsAway	5152245970a9	Hepimiz geçinip gidemez miyiz?
+806	&Text.Guards.FoodHall	c99b3b16a9c2	Daha fazla gürültü yapabilir misiniz, sizi köylüler?!
+807	&Text.Guards.FoodHall	dbd75c4e556c	Sakın yerime kusma!
+808	&Text.Guards.MaxPrisonAlertness	6793c168743f	Müdür kokusunu almadan hallet şunu...
+809	&Text.Guards.Showers	e52f829df668	Öpüşün barışın
+810	&Text.Inmates.Banter	6e0861a78036	Gülüyor muyum sence?
+811	&Text.NPC.Warden	30e5da530d78	La-la-laaaaa…
+812	&Text.NPC.Counselor	b7d89b667ad5	Yavaşça nefes al
+813	&Text.Guards.RollCallMain	d6ef3b107550	Sizi sıkıyor muyum? Öyleyse… GÜZEL.
+814	&Text.Guards.Inactive	ce85ef39c7ec	Çok sıkıldım…
+815	&Text.Inmates.PlayerRep1	1dae7cc212bf	Beni sıkıyorsun
+816	&Text.NPC.Maintenance.Idle	2392d355e402	Çok sıkıcı
+817	&Text.Lockdown	a0839d21380d	Sıkıcı. Çok sıkıcı. Hep çok sıkıcı!
+818	&Text.ChatToGuard	b5ffbaeace2a	Mırıldanmayı kes
+819	&Text.GuardTellingOffCarrying	a0bcdf5f1a9e	Bırak onu yoksa seni yere bırakırım!
+820	&Text.GuardTellingOffCarrying	0bc239ca540d	Bırak onu!
+821	&Text.GuardAlert.Theft	0bc239ca540d	Bırak!
+822	&Text.Guards.Showers	5f3f9a42b6f3	Bırak onu!
+823	&Text.Inmates.Showers	0ca4d8663801	Bırakma
+824	&Text.GuardAlert.Disguise	f23a859a4a99	Seni germelerine izin verme
+825	&Text.Guards.Lockdown	c2538121ae91	Köpekleri salın!
+826	&Text.Guards.RollCallMain	5335aea46d29	Bir şeyi açıklığa kavuşturalım...
+827	&Text.NPC.Janitor	5821a203bc98	Az önce sildiğim yerde yürümekten çekinme sakın!
+828	&Text.Inmates.MaxPrisonAlertness	cd6317b82607	Koş!
+829	&Text.Inmates.MaxPrisonAlertness	a8e6db132793	Canınızı kurtarın!
+830	&Text.NPC.Medic	17adea8464ef	Hayat... bir yolunu bulur
+831	&Text.Guard.InterjectFight	b482455d6e69	Leeroyyyyy Jennnkins!
+832	&Text.GuardTellingOffCarrying	911358096980	Onu yere bıraksan iyi olur!
+833	&Text.Guard.Stealing	f170880a9ff9	Geri koy onu seni hırsız!
+834	&Text.NPC.Gardener	8c042f1fa49b	Temeli atıyorum
+835	&Text.Inmates.Gym	98aa01bde50b	Bahsi yükseltelim!
+836	&Text.Inmates.Gym	a573fc6e4008	Çıtayı yükseltelim
+837	&Text.NPC.Maintenance.Idle	5784604dcaa0	Dün geceyi kaçırmam yazık oldu ama en azından çocuklar bir mesaj bıraktıklarını söylediler...
+838	&Text.Guards.FoodHall	4eb0a0ff1cef	Sesinizi kısın!
+839	&Text.Inmates.JobChat	23f0f7626d0e	Ustadan öğren
+840	&Text.Visitor.Banter	ba053ad2c300	Dün gece eve hırsız girdi
+841	&Text.Inmate.ProcessingItemJob	aacd9bfb385d	Günün sonunda sadece iş, değil mi?!
+842	&Text.Inmates.Showers	a22e6db2331e	We're no strangers to love
+843	&Text.Guards.FoodHall	8f0b0cc9e009	Senin yerinde olmak istemezdim...
+844	&Text.NPC.Chef	46f954ebe066	Onların yerinde olmak istemezdim
+845	&Text.Inmates.FoodHall	b065104e905f	Açlıktan ölmeyi tercih ederim
+846	&Text.Guards.Shakedown	55f347a391bb	Bugünün arama listesi…
+847	&Text.Inmates.PlayerRep2	07123e1f4823	lol
+848	&Text.Guard.CharacterKnockedOut	07123e1f4823	lol
+849	&Text.Inmates.CombatEnded	40ef7a3762e2	lol!
+850	&Text.Guards.LockdownStart	62bb52977ecd	HADİ BAKALIM MİLLET - SIKIYÖNETİM!
+851	&Text.Inmates.Showers	b1144dc5bd0b	Aklınıza bir şey getirmeyin..
+852	&Text.Guards.FoodHall	e59372d09113	Yavaşla
+853	&Text.Inmates.Banter	6c3e5fcdec19	Mutlu et beni! Bana güneş getir!
+854	&Text.NPC.JobstaffRandom	e69d12df31a6	Gurur duyabileceğin bir iş yap!
+855	&Text.Guards.Gym	3b55a10ef13e	Hakkını ver
+856	&Text.Inmates.PlayerRep1	c23fc4911f88	Devam et
+857	&Text.NPC.MedicDismissFromSolitary	13550d4ba18c	Gömleğini pantolonuna sok!
+858	&Text.Inmates.Showers	641b587195f7	Sırtımı ovalar mısın!
+859	&Text.ChatToGuard	ee50d37c0195	Bir şey mi başlatıyorsun?
+860	&Text.Guards.Lockdown	7c7978a13213	Coplar hazır beyler!
+861	&Text.Guards.Gym	b9a6383ca1df	Hazır olun enayiler!
+862	&Text.Inmates.JobChat	3c262fe12ec4	İşçi geçiyor!
+863	&Text.Inmates.Banter	f9340fa01926	Kral geliyor, yol açın!
+864	&Text.Inmates.Banter	8d65dc59b70e	Bana bakışı hoşuma gitmedi
+865	&Text.NPC.Maintenance	ed1a5a81b812	Sihir
+866	&Text.NPC.JobstaffBanter	7b53bbd98b1d	İçindeki dolandırıcıyı kapı dışarı edip bir kerecik de olsa dürüst olmaya ne dersin?
+867	&Text.Inmates.AttackedRunsAway	5f71bcdf89a3	Anne!
+868	&Text.Visitor.Greet	48a199cae7f4	Az önce onay geldi…
+869	&Text.Inmates.DetachedFromEquipment	938ae8d411eb	Bazı insanlar...
+870	&Text.NPC.JobstaffRandom	14ede8a8760f	Bazılarınız babanızın izinden gitmek isteyecek... ama ömür boyu hapiste kalmaya hazır mısınız?
+871	&Text.Inmates.JobChat	78d45310d4af	Bazen kendimi aşıyorum
+872	&Text.Guard.InterjectFight	c6ffdc0e9684	Parlama sırası bende!
+873	&Text.NPC.Warden	24752c38de87	Benim hapishanem, benim kurallarım
+874	&Text.ChatToGuard	2758bcbc2a9d	Copumun seninle bir çift lafı var
+875	&Text.ChatToGuard	849fabff4e57	Copum seni iyileştirir
+876	&Text.Guards.CombatEnded	9622fbdc3cd0	Copumu kırdım!
+877	&Text.Guard.CharacterDamagingTiles	464d87199ab4	O benim vergilerimle alındı seni küçük!…
+878	&Text.Inmates.Banter	bfa4b830da27	Davam tam bir maskaralıktı
+879	&Text.Inmates.Banter	be4dd0d718e6	Davam ayarlanmıştı
+880	&Text.Inmates.FoodHall	49a55c9b856f	Dişimi kırdı bu
+881	&Text.Guards.GoReport	9485ecdcffdd	Buralarda işim hiç bitmiyor!
+882	&Text.Inmates.Showers	37b483bd946c	Gözlerim, GÖZLERİM!
+883	&Text.Inmates.AttackedRunsAway	2ef7ca968e94	Aman tanrım
+884	&Text.Inmates.Showers	63f846869126	AMAN TANRIM!!! O DA NE ÖYLE?!
+885	&Text.Visitor.Banter	dcbd86fd36bf	Komşular boşandı
+886	&Text.NPC.MedicCarrying	22eed564b853	Tuvalet molamı böldü!
+887	&Text.Inmates.Showers	30ef0564a803	Benimki çalışmıyor!
+888	&Text.Inmate.Snitch.Character.Dislike	196cd6bf9c4d	Ciddi misin!?
+889	&Text.NPC.Maintenance.Idle	fca096ea6124	İnsanlar bana pek iyi gelmiyor
+890	&Text.Inmates.AttackedRunsAway	eb8021794d3b	Aklında tut!
+891	&Text.ChatToGuard	eb12b437628c	Hiçbir şey gözümden kaçmaz
+892	&Text.Inmates.Showers	a1ab5ec220c0	Üşüyorum, tamam mı?
+893	&Text.Inmates.CombatEnded	fcde988b9e3e	Benimle uğraşma…
+894	&Text.NPC.Receptionist	139ff1f824b2	Bir fincan çay ister misin?
+895	&Text.Guard.Heat	d9bde05cc4d1	Olduğun yerde kal $name!
+896	&Text.Guards.FoodHall	22bd8efed22c	Yarının menüsü daha da beter!
+897	&Text.Inmates.Gift.RankLowValue	a025c3b93868	Kaçak çöp dökmek ha?
+898	&Text.Inmates.FoodHall	b553b809c99b	Kapa çeneni ve ye
+899	&Text.Guards.RollCallStart	d0382a7f6ed3	Kapa çeneni!
+900	&Text.Guards.RollCallStart	e8f0d7f5f57e	Kapa çeneni ve bana dön!
+901	&Text.Guards.RollCallStart	d9eff0199bc1	Susun da başlayayım...
+902	&Text.Guards.Showers	92951cd33e24	Kapa çeneni ve temizlen
+903	&Text.Inmates.PlayerRep2	6bc4cdc77fed	Huysuz...
+904	&Text.Inmates.JobChat	a2db06c72c42	Odaklan... odaklan...
+905	&Text.Inmates.JobChat	81666189d1c0	Şartlı tahliye kurulunu etkilemem lazım!
+906	&Text.Chase.Missing	b217f596b8d6	Buralarda bir yerde olmalı...
+907	&Text.Inmates.GuardBanter	ceacacfb915e	Birinin dişlerini kırmam gerekirse kırarım
+908	&Text.GuardAlert.Disguise	1c5ba2bec012	Sadece onlara patronun kim olduğunu hatırlatmam lazım, o kadar
+909	&Text.Guard.InterjectFight	ee9c99d04c22	Ne sevinç!
+910	&Text.NPC.Medic	6ee50ba7f02b	Şimdi o numuneleri nereye koymuştum?
+911	&Text.Inmates.Showers	36b1ed1fbf15	Önce sen...
+912	&Text.Inmates.Gift.RankHighValue	57eb41e288c0	Ben de tam bundan arıyordum!
+913	&Text.Guards.RollCallStart	e788d463f574	Önüne dön!
+914	&Text.Inmates.FoodHall	4024c06f52ba	Sonra benimle bir şeyler içer misin?
+915	&Text.NPC.Maintenance	891719f593a8	Az kalsın
+916	&Text.Inmates.Gym	d93efc70b844	Bu karın kaslarını istiyorsun, değil mi?
+917	&Text.Inmates.Gym	3774efcd1393	Kıskandın mı?
+918	&Text.Guards.EscapeAttempt	2339cd4b7b36	Yok öyle yağma!
+919	&Text.Player.NoStamina	038221e84524	Yok, çok yorgunum!
+920	&Text.Player.ThanksForThat	1eff8a6a4683	Güzel!
+921	&Text.GuardAlert.Disguise	fbc1447ae3dc	Yeni ayakkabı mı?
+922	&Text.Inmates.Banter	3fb8d7cc1acf	Bu aralar ne kadar da kibirliler!
+923	&Text.NPC.MedicDismissFromInfirmary	0e839fd2ad26	Dikişleri kurcalama
+924	&Text.NPC.Janitor	cb1a2237770b	Kayma…
+925	&Text.Inmates.DetachedFromEquipment	4d297b0fa1ee	Hiç hoş değil…
+926	&Text.Player.NotEnoughMoney	9de5e296e22c	Para yetmiyor…
+927	&Text.Inmates.AttackedRunsAway	32fc4fba76c4	Bugün olmaz...
+928	&Text.Inmates.Banter	eedb81f9d6a6	Hiç havamda değilim…
+929	&Text.Inmates.Showers	67f95d2778b1	Şimdi olmaz, başım ağrıyor
+930	&Text.Inmates.Ignore	50d744eed520	Beni ilgilendirmez
+931	&Text.NPC.DiscoverEscapeAttemptIgnore	ce252da518d5	Beni ilgilendirmez
+932	&Text.Guards.EscapeAttempt	eda40c0ed459	Ben buradayken olmaz!
+933	&Text.Inmates.Banter	a68079b8a709	Bu konuda ne hissettiğimden emin değilim
+934	&Text.Inmates.FoodHall	8af6d983085f	Ben yemek yerken olmaz...
+935	&Text.Inmate.Snitch.Character.Dislike	0273690d4794	Ben buradayken olmaz! Gardiyanlar!
+936	&Text.Guards.Showers	e67de5abfc66	İnsanı uyandırmak için buz gibi bir duş gibisi yoktur!
+937	&Text.NPC.Maintenance.Idle	cbf550fdbb86	Hiçbir şey yapmamak çok yorucu
+938	&Text.Guards.FoodHall	dc148b9380d5	Hiçbir şeyi israf etmeyin!
+939	&Text.Inmates.PlayerRep3	f5a637211cc6	Bildirilecek bir şey yok
+940	&Text.Guards.RollCallMain	cc3098de33c0	Benim nöbetimde kimse kaçamaz
+941	&Text.NPC.Warden	cc3098de33c0	Ben nöbetteyken kimse kaçamaz
+942	&Text.Guard.Heat	9c855cad9554	Kaderini kabullen
+943	&Text.Guard.Stealing	a74dd0eb1562	Çek ellerini oradan!
+944	&Text.Inmates.FoodHall	45faa6dce72f	Dirseklerini yemeğimden çek!
+945	&Text.Inmates.Banter	a2bc09e828d6	Tut elimi
+946	&Text.NPC.Counselor	a19e75b23b07	Otur
+947	&Text.NPC.MedicCarrying	7c238278c3f1	Şampiyon gibi göğüs gerdi
+948	&Text.NPC.Maintenance.Idle	24036db8d1dc	Televizyonda hiçbir şey yok...
+949	&Text.NPC.Chef	551826414ce4	Biri daha yandı!
+950	&Text.Inmates.FoodHall	030ed8b7fcc4	Ham ham
+951	&Text.Inmates.Banter	b67a82ce18f4	Eh, bu beklenmedikti
+952	&Text.Inmates.FoodHall	68f8c5d3f526	Bunun içinde sadece birkaç sinek var
+953	&Text.Inmates.GuardBanter	899b0b7f1d15	Açıkçası hepiniz pisliksiniz...
+954	&Text.NPC.MedicCarrying	b3256f8d4d06	Ah... filmi durdurmuş muydum?
+955	&Text.NPC.Medic	f8303fde392a	Ah, olay yerinde öldüğü açıklandı
+956	&Text.Inmates.Showers	f96e9d253aa5	Ah, şu an sana dik dik bakıyorlar
+957	&Text.GuardAlert.Disguise	daf542b7a335	Oo merhaba, yabancı!
+958	&Text.Chase.Missing	3e8ee1b02393	Ah, bulacağım onları... BULACAĞIM ONLARI!
+959	&Text.GuardAlert.Flood	cc4c3025192d	Ah, buna inanamıyorum!
+960	&Text.ChatToGuard	2686503ce23b	Ah, ben bazı şeyler biliyorum...
+961	&Text.Visitor.Leave	16d9058ccbde	Aa, saat bu kadar olmuş mu?
+962	&Text.Visitor.BanterJoin	ca57b7521b22	Ha bir de…
+963	&Text.NPC.Gardener	12713164b45e	Ah, büyü artık!
+964	&Text.Guard.Flooding	4b0eb4f36c4e	Ah, hay…
+965	&Text.Inmates.Attacked	a6a744d6d60e	Ha?
+966	&Text.NPC.JobstaffLeaving	bc8c463b2bb6	İşin yoksa sen bir hiçsin…
+967	&Text.Guards.Reported	ad7d721b7964	Ben olmasam hiçbir iş görülmezdi!
+968	&Text.Inmates.PlayerRep2	8b742c36f3da	Peki...
+969	&Text.Guards.Gym	72723a8c00bd	Ninem bundan fazlasını kaldırıyor
+970	&Text.Visitor.Banter	ac1655061dc3	Sevgili ninem nalları dikti
+971	&Text.Inmates.Report	2e3ffe9e51b2	Aman tanrım! Gardiyanlar!
+972	&Text.Visitor.Banter	d3f1b5baea22	Dedem sonunda kuyruğu titretti
+973	&Text.Guards.LockdownStart	7c20170f6223	TOPLAYIN ONLARI ÇOCUKLAR - SIKIYÖNETİM VAR!
+974	&Text.Inmates.MaxPrisonAlertness	258e424e8cfd	Parti! Parti! Parti!
+975	&Text.Inmates.AttackedRunsAway	6249b53ccaf5	Arkanı kolla
+976	&Text.Inmates.PlayerRep0	6249b53ccaf5	Arkanı kolla
+977	&Text.NPC.Janitor	2e2851ffa79d	Adımına dikkat et
+978	&Text.Inmates.DetachedFromEquipment	11062457730a	Ayağını denk al
+979	&Text.Inmates.Banter	11062457730a	Ayağını denk al
+980	&Text.Inmates.PlayerRep2	11062457730a	Ayağını denk al
+981	&Text.Player.ActionInmate	55a0baa6e1bb	Kendine dikkat et ahbap!
+982	&Text.Inmates.Gym	b37278ee9b1a	Bana yardımcı olur musun?
+983	&Text.NPC.Warden	c1b87e0e0327	Ayakkabılarımı boyar mısın?
+984	&Text.NPC.JobstaffBanter	2c84424fbfd5	Bir dene! Bir günlük çalışmadan güzel şey yoktur
+985	&Text.NPC.FavourAttention	ff5648af4f11	Pişt!
+986	&Text.Guards.Gym	3db2ef708085	SİLAHLARI DOLDURUN MAHKÛMLAR!
+987	&Text.NPC.Maintenance	364176ecd9e1	Kaliteli işçilik!
+988	&Text.Visitor.Greet	cf3cb25a0e68	Bil bakalım ne oldu…
+989	&Text.Inmates.Banter	ae837a8c6009	Bil bakalım az önce ne duydum...
+990	&Text.Guards.LockdownStart	df8ec505db1c	Bil bakalım ne oldu? SIKIYÖNETİM!
+991	&Text.GuardAlert.DisguiseBeating	8d92e31a06ac	Sert adalet, BAYILIRIM!
+992	&Text.NPC.Chef	94bc0c46a8e9	Mutfağımdan defol!
+993	&Text.NPC.MedicDismissFromInfirmary	59dc5fcbc315	Defol buradan!
+994	&Text.Inmates.Banter	e536f081d0e2	Bana ihtimallerden bahsetme
+995	&Text.Inmates.Banter	0783f79e2661	Benden mi bahsediyorlar?
+996	&Text.Inmates.Banter	35f0f18872f6	Sen benimle mi konuşuyorsun?
+997	&Text.Guards.RollCallStart	7b426f41b480	Sıraya girin gerizekalılar!
+998	&Text.Inmates.FoodHall	07be2cfa8875	Göm şunu midene!
+999	&Text.NPC.Warden	eed22caa8d49	Kendinize gelin!
+1000	&Text.Guards.RollCallMain	dc03cb156eac	Kendinize gelin
+1001	&Text.Guards.CombatEnded	953f3b679ce8	Copa saygı göster
+1002	&Text.Inmates.Banter	e7cab42a6a10	İşte böyle...
+1003	&Text.Inmates.Banter	9d3007a3c4de	Bu kokuyu alıyor musun?
+1004	&Text.Inmates.FoodHall	e6ef1b66692c	Tuhaf kokuyor, değil mi?
+1005	&Text.Guards.Gym	cb5dfadb6b36	Sırtını dik tut
+1006	&Text.Inmates.AttackedRunsAway	d9ce90d61c3e	112'yi arayın!
+1007	&Text.Inmates.Showers	4bec608656df	Ara beni
+1008	&Text.Inmates.PlayerRep3	560a5b6f19a8	İhtiyacın olursa ara beni
+1009	&Text.NPC.MedicDismissFromInfirmary	e871ae317ef7	Dinlen de geçsin
+1010	&Text.Guards.RollCallMain	e54d302c20f1	Arkadakiler sessiz!
+1011	&Text.Guards.RollCallStart	581205b6144e	SESSİZ OLUN! HEPİNİZ!
+1012	&Text.Guard.CharacterStoodOnDesk	b796586ec499	Yere yat!
+1013	&Text.Guard.CharacterKnockedOut	4571864b6306	Sakin…
+1014	&Text.Guard.CharacterAttacking	acf969a02e80	Copuma merhaba de!
+1015	&Text.Inmates.Banter	2c3cc432284c	Kötü adama merhaba de
+1016	&Text.NPC.Counselor	2b0be7c6768d	Ne yaptığını anlat bana…
+1017	&Text.NPC.Counselor	91e9a0cb5636	Ne olduğunu anlat bana
+1018	&Text.Guards.CombatEnded	0c37e0d5e059	Sağlıkçı!
+1019	&Text.Inmates.PlayerRep2	fb579f160c16	Böyle hissetmene üzüldüm
+1020	&Text.Guards.Gym	377b3595bb0c	Kaldıramıyor musun?
+1021	&Text.Inmates.Gym	46ac91d68aee	Şu karın kaslarına bak!
+1022	&Text.Inmates.Showers	6d61414a820d	Başka yere bak
+1023	&Text.Inmates.Showers	6a3c5df5f244	Gözlerine dikkat et
+1024	&Text.Guard.ContrabandInContainer	e0ff4ae23438	Bak hele ne buldum!
+1025	&Text.Inmates.FoodHall	462b9a56c9f0	Bak benimkinde ne buldum!
+1026	&Text.NPC.Janitor	c3949872e88d	Sanki bir Danua yapmış gibi görünüyordu!
+1027	&Text.Guards.EscapeAttemptDEMO	c9faacb07d41	Şunun haline bakın... Mahkûmlara bile layık değil!
+1028	&Text.Guards.Gym	8ef324f6edfc	Halinize bakın... zavallılar!
+1029	&Text.Guards.Showers	417d268f8056	Halinize bakın!
+1030	&Text.NPC.Maintenance	5fc87d339144	İyi görünüyor
+1031	&Text.Guards.RollCallMain	80b893ab798b	Seninle konuşurken bana bak!
+1032	&Text.NPC.MedicCarrying	8c687436fef9	Hiç iyi görünmüyor…
+1033	&Text.Guards.RollCallMain	2655ef354b34	Biz söylemedikçe yüzümüze bile bakmayın
+1034	&Text.GuardAlert.Disguise	0d5dc2ecefec	Pek değmez gibi, değil mi?
+1035	&Text.NPC.MedicDismissFromSolitary	44e9ce80c7cb	Bana bir kartpostal yolla
+1036	&Text.Inmates.Attacked	ca72fbe1d580	Kötü seçim yaptın
+1037	&Text.ChatToGuard	ac1fb2f70bda	Benimle konuşurken ağzını kapat!
+1038	&Text.Inmates.FoodHall	767f63107196	Kulağıma çiğneyip durma
+1039	&Text.Guards.FoodHall	076e64bdc614	Tadı güzel değil mi? Ayy, ÇOK İYİ.
+1040	&Text.Guard.SentToContrabandDesk	4a343ba56835	Kaçak eşya bulundu!
+1041	&Text.Guard.ContrabandInContainer	c563c3cc22a4	Kaçak eşya ha!
+1042	&Text.NPC.Janitor	4bbedd0488de	Çevre kirletici!
+1043	&Text.Guards.MaxPrisonAlertnessSpotted	47001a2e2448	YAKALAYIN ONLARI!
+1044	&Text.Guards.MaxPrisonAlertnessSpotted	6ece02eb27d6	ÇABUK! TUTUN ONLARI!
+1045	&Text.NPC.Chef	1c1a6782d12b	Öbür aşçıyı duydun mu? Tası tarağı toplayıp gitti… öbür dünyaya.
+1046	&Text.Lockdown	33ce627843e4	Yine mi?
+1047	&Text.Guards.LightsOut	22313666bfde	Mahkûmları yorgana sarılmış görmek ne güzel!
+1048	&Text.GuardAlert.Disguise	b435a3d504f1	Güzel pantolon, ahbap!
+1049	&Text.Inmates.Gym	abc747bff2c7	Acı yoksa kazanç da yok
+1050	&Text.Guards.Reporting	aa33d672859b	Bunu doğru mu yazıyorum?!
+1051	&Text.Inmates.Showers	2cf3b7929460	Her yerimi ovala
+1052	&Text.Guards.MaxPrisonAlertness	54efb58fb77a	Coplar havada uçuşsun beyler!
+1053	&Text.Guard.CharacterKnockedOut	c06cd98aa543	Uyanınca görüşürüz!
+1054	&Text.Guards.RollCallStart	a2b29a6ee2b3	SESSİZLİK!
+1055	&Text.NPC.Chef	21512b8b509c	SERVİS!
+1056	&Text.NPC.Warden	9d748175112b	Çaydanlığı koy
+1057	&Text.Guards.Inactive	3d36b4871124	Off…
+1058	&Text.Inmate.Snitch.Prison	3d36b4871124	Of…
+1059	&Text.Guards.GoReport	484f51bdc062	Off... Gidip yapmam gereken HER ZAMAN bir şeyler var...
+1060	&Text.NPC.Generic	1cf548f0885b	Of… Ben buraya nasıl düştüm?!
+1061	&Text.Lockdown	057a01507869	Off.
+1062	&Text.Inmates.Banter	1dca3e1363a6	Yine bana asılıyorlar
+1063	&Text.Inmates.GuardBanter	99676d4cdd7e	Beni kıskaca aldılar
+1064	&Text.Inmates.Banter	0982bc4e3d2b	Çenesine bir tane yedi
+1065	&Text.Inmates.Banter	e87d69ce7032	Beni arkamdan bıçakladılar
+1066	&Text.Inmates.Banter	96df4ac01c09	Beni ispiyonladılar
+1067	&Text.Inmates.Banter	8b9f3f2c9072	Takım için kendini feda etti
+1068	&Text.NPC.Maintenance.Idle	75333fc29e41	Okudu, sadece cevap vermeye tenezzül etmedi...
+1069	&Text.Chase.Missing	06dd575da3b4	Sonsuza kadar kaçamazlar
+1070	&Text.Inmates.Banter	801a6e2b1f4c	Yerde bıraktım
+1071	&Text.Inmates.Banter	6ec93120ebdf	Yığın halinde bıraktım
+1072	&Text.Guards.MaxPrisonAlertness	42300c0e4e8b	Buralarda bir yerde olmalılar!
+1073	&Text.NPC.Receptionist	2fdbe2476048	Arkalarını hiç toplamıyorlar!
+1074	&Text.Inmates.Banter	396e23af3115	Yapamayacağını söyledi
+1075	&Text.NPC.Maintenance.Idle	aa52b469d6be	Çok sıkıcı olduğumu söylediler
+1076	&Text.NPC.Maintenance.Idle	42bd6fd7e767	Yine bensiz gittiler...
+1077	&Text.Inmates.Banter	ffe08cc848ae	Bunu söylediklerine pişman olacaklar
+1078	&Text.Inmates.Banter	1156352ba897	Ne olduğunu anlamayacaklar bile
+1079	&Text.Inmates.Banter	411c23a55a57	Koklarken yakalandılar!
+1080	&Text.Guard.CharacterKnockedOut	75c56fc48262	Cop kazandı
+1081	&Text.GuardAlert.Item	820b43fa8023	Vay vay vay…
+1082	&Text.ChatToGuard	9adced15eddc	Bu copu görüyor musun?
+1083	&Text.Inmates.Banter	7e9137108d10	Ne yaptığını gördün mü?
+1084	&Text.Inmates.Banter	29f075d815e4	Ne yaptığını gördün mü?
+1085	&Text.GuardAlert.Disguise	d3dc19be7b65	Harika görünüyorsun ahbap!
+1086	&Text.Guard.SuspiciousOfCharacter	7cf207be004e	Biraz şaibeli görünüyor…
+1087	&Text.Guard.Suspicious	7cf207be004e	Şüpheli görünüyor…
+1088	&Text.NPC.JobstaffRandom	04e420de7a46	Cezanı gururla çek, bir iş edin!
+1089	&Text.Inmate.Disguise	eb7d46a2d3c4	Sadece cezamı çekiyorum
+1090	&Text.NPC.Maintenance	857aef27605b	Yepyeni gibi!
+1091	&Text.Inmates.Gym	e769dcc8613d	Eskiden ben de öyle görünürdüm
+1092	&Text.Inmates.PlayerRep1	ec9a7861dafe	O kadar da ilginç değilsin
+1093	&Text.Guards.Inactive	f06f0ff1d1eb	Çok, çok sıkıldım…
+1094	&Text.Guards.RollCallMain	a19c426f9507	Durum bu, alış
+1095	&Text.Inmates.CombatEnded	a21389f65b53	İşte bundan bahsediyorum!
+1096	&Text.NPC.Gardener	876512bd3607	Çalılık işlerinden pek hoşlanmam
+1097	&Text.GuardAlert.DisguiseBeating	2a57cab062a7	Tam olması gerektiği gibi.
+1098	&Text.NPC.MedicDismissFromInfirmary	42808e430fea	Pekâlâ, yürü bakalım
+1099	&Text.Guard.CharacterAttacking	ef0f4c0bd3b6	Pekâlâ, senden bıktım artık!
+1100	&Text.Guards.Gym	7818d358fce5	Etkilenmem mi gerekiyor?
+1101	&Text.ChatToGuard	ceacadb602f8	Seni uyutmamı ister misin?
+1102	&Text.Guards.InmatesBeingNaughtyDEMO	dda07bcfd28f	Copumu çıkarıp seni bayılana kadar dövmemi ister misin?
+1103	&Text.Inmate.Snitch.Prison	5c55cc9db28f	Tayin istesem iyi olacak
+1104	&Text.NPC.Maintenance	ff2a89c188d4	Bu kadarı yeter...
+1105	&Text.Guard.Chat	e71eaae933b6	Senin bir yerde olman gerekmiyor mu $name
+1106	&Text.Guard.Heat	59f828f4f9c3	Eğlence bitti $name!
+1107	&Text.Inmates.Banter	a003e509de9d	Konuş elimle
+1108	&Text.ChatToGuard	3ed2e9ef9eae	Elime anlat
+1109	&Text.ChatToGuard	122ec9d07b78	Söyle hadi
+1110	&Text.Guard.Heat	1ce24e1c4998	Gazabımızı tat $name!
+1111	&Text.Guard.InterjectFight	3e8439418a1c	Ağır darbe üstüne ağır darbe üstüne ağır darbe üstüne ağır darbe!
+1112	&Text.Guards.LockdownStart	44d73da4b021	SIKIYÖNETİM PROTOKOLÜNÜ BAŞLATIN - İŞTE BU!
+1113	&Text.Guard.Naked	6b8ca235207f	Kaldır onu $name!
+1114	&Text.Player.ActionInmate	db4897a7fe4e	Kalksan iyi olur
+1115	&Text.Guard.Stealing	fa5ef65433c1	Yağma ha?
+1116	&Text.NPC.JobstaffRandom	3548459462b0	Kalemler! Sahip olabileceğin en iyi dostlardır!
+1117	&Text.Guards.RollCallStart	c41bc2076f62	Hazır ol!
+1118	&Text.NPC.MedicCarrying	e92261d36ce4	Sakın bana ölme!
+1119	&Text.NPC.Chef	cda9ee7d8ed3	Mikrodalgaya at!
+1120	&Text.Guards.Gym	091ec601284f	Biraz daha asıl!
+1121	&Text.Inmates.Banter	a0f07be0d566	Dans eder misin?
+1122	&Text.NPC.Chef	36bb82955d15	Hızlan!
+1123	&Text.Guards.Reporting	3ebf5e1c40c4	Bunu kayda geçelim…
+1124	&Text.Inmates.Gift.RankHighValue	67f68a72462b	Süper!
+1125	&Text.NPC.Receptionist	0f781f6ebcb9	Lütfen ziyaretçi defterini imzalar mısınız
+1126	&Text.NPC.Receptionist	71dd57bcdc07	Bunu ajandaya yaz!
+1127	&Text.NPC.JobstaffRandom	5ca5d0ccc080	Utanma, buyur gel
+1128	&Text.Guards.MaxPrisonAlertness	eaabb502e89c	Toplayın şu serserileri
+1129	&Text.Inmates.Showers	ee9bc1b2636d	Sonra benimle burada buluş
+1130	&Text.Guard.CharacterTardy	fa452c559066	Oyalanmayı kes $name!
+1131	&Text.Inmates.Attacked	afce8c46f151	Gerizekalı...
+1132	&Text.NPC.Warden	fcd98316a64a	Tövbe et!
+1133	&Text.NPC.Counselor	1b5b4f9fa2d3	Bunu duyduğuma üzüldüm
+1134	&Text.NPC.Receptionist	924808923825	Beklettiğim için kusura bakma
+1135	&Text.Guard.InterjectFight	d83e7c8e5510	Bunu bana bırak!
+1136	&Text.Guard.CharacterSearchingDesk	cb37e06e7783	Hey! Hırsız!
+1137	&Text.Guard.CharacterSearchingDesk	e955b54e28e5	Hey! O senin masan değil!
+1138	&Text.Guard.InterjectFight	8ab2a46273b3	Ultra kombo!
+1139	&Text.Visitor.BanterJoin	473d71a06a1f	Bu yetmezmiş gibi bir de…
+1140	&Text.Guard.CharacterKnockedOut	14ccd1bfa9d6	Ve yerde kal…
+1141	&Text.Visitor.BanterJoin	9eab1b1599b1	Bu yüzden de…
+1142	&Text.Visitor.BanterJoin	1f5b26c9a3c8	Üstüne üstlük…
+1143	&Text.Inmate.Snitch.Character.Like	e14e101fac03	Ve işte böyle… gitti!
+1144	&Text.NPC.MedicDismissFromInfirmary	84d9ebc80920	Artık beladan uzak dur
+1145	&Text.Guards.RollCallMain	fe071c4e580c	Bana göz devirme
+1146	&Text.Inmates.Showers	9acddaf33384	Neden olmasın?
+1147	&Text.Inmates.JobChat	9acddaf33384	Niye olmasın?
+1148	&Text.Inmates.Gym	9acddaf33384	Neden olmasın ki?
+1149	&Text.Inmates.FoodHall	9acddaf33384	Hem neden olmasın?
+1150	&Text.Inmates.Banter	9acddaf33384	Olmasın mı?
+1151	&Text.Inmates.Gift.RankHighValue	9acddaf33384	Neden olmasın?
+1152	&Text.Inmates.Ignore	9acddaf33384	Niye olmasın ki?
+1153	&Text.Guard.CharacterBound	e0b3ed4bf712	Sen ne yaptığını sanıyorsun?!
+1154	&Text.Guard.ContrabandOnFloor	b8132d8b2c4f	Peki o ne?!
+1155	&Text.Guard.SentToContrabandDesk	e51ddfd08ef2	Gitti gider!
+1156	&Text.GuardAlert.Item	6751cf40e678	Peki bu kime ait acaba?
+1157	&Text.NPC.Counselor	89725203dfa6	Peki bu sana ne hissettiriyor?
+1158	&Text.NPC.MedicCarrying	5efd8ba7dbf2	Biri daha toprağı öptü
+1159	&Text.NPC.JobstaffLeaving	f21ae0c5f810	Sıradan bir mahkûm olmaya geri dön
+1160	&Text.NPC.Warden	538cf683ba2a	Ninen nasıl?
+1161	&Text.Visitor.Banter	4f20c2b8cc38	Japon balığımız kaçtı
+1162	&Text.NPC.Medic	6c143a54d8d8	Emeğimizin hiç kıymeti bilinmiyor
+1163	&Text.Guard.SpottedWantedCharacter	a055243de6bc	Şüpheli görüş alanında!
+1164	&Text.Guards.Reporting	72a9b345506e	Şu raporu yazalım!
+1165	&Text.Guard.SuspiciousOfCharacter	88c48acb48f8	Şüpheli takip ediliyor
+1166	&Text.Guard.Suspicious	88c48acb48f8	Şüpheliyi takip ediyorum
+1167	&Text.Guards.MaxPrisonAlertnessSpotted	51578a70c315	TAKİPTEYİM!
+1168	&Text.NPC.Maintenance.Idle	4dfb58e35d5f	Beni unutma
+1169	&Text.Inmates.Gym	561fff0a8004	Nefes almayı unutma!
+1170	&Text.NPC.MedicDismissFromSolitary	1066c29f2fb7	Yazmayı unutma
+1171	&Text.Guards.CombatEnded	14e466e12b63	Haddini unutma…
+1172	&Text.Chase.Missing	4281fbdea9fc	Kaybettim onları…
+1173	&Text.Guard.CharacterAttacking	af857445cac0	Hedef imha ediliyor!
+1174	&Text.Inmates.PlayerRep1	8679b02e5d77	Çekil önümden
+1175	&Text.Guards.LockdownStart	6069549f2d0a	SIKIYÖNETİMİ BAŞLATIN!
+1176	&Text.Inmates.PlayerRep1	fb1225b0c0e4	Yürü git
+1177	&Text.Inmates.FoodHall	2c8b6908d78d	Bunu dene...
+1178	&Text.ChatToGuard	73b2497ac342	Dene hadi, yüreğin yetiyorsa
+1179	&Text.Guard.CharacterAttacking	abed5ace9a21	Al sana…
+1180	&Text.Guard.MissingTile	c4fc9d94b5c8	Kaçmaya mı çalışıyorsun?
+1181	&Text.Guard.CharacterDamagingTiles	73280e88eca8	Kaçmaya çalışıyorsun ha?
+1182	&Text.Guards.RollCallMain	9c5c1ea306bc	Sorun çıkarırsan dişlerini sökerim
+1183	&Text.Inmates.Ignore	19488058097e	Kaçışta bol şans
+1184	&Text.Inmate.Snitch.Character.Like	027a41c53b45	Dışarıda bol şans!
+1185	&Text.NPC.DiscoverEscapeAttemptIgnore	017033845f64	Bol şans diyorum
+1186	&Text.Inmates.Gift.RankHighValue	372c766c4fd2	Çok yaşa!
+1187	&Text.Player.ThanksForThat	3afdda2c098f	Teşekkürler!
+1188	&Text.NPC.JobstaffBanter	e1e0c265f56f	Belki bir gün benim yerimde olursun
+1189	&Text.NPC.Maintenance.Idle	3b224055346e	Sonra sinemaya gidebilirim... Tek başıma.
+1190	&Text.Lockdown	a18460c00d9c	Belki biri kaçmıştır!
+1191	&Text.Guards.Reported	a8cd5ade72ff	Olay kayda geçti!
+1192	&Text.Guards.Reported	8b4e00685db0	Olay bildirildi!
+1193	&Text.Guards.Reporting	e2869c6e6ce8	Olay bildiriliyor…
+1194	&Text.Inmates.PlayerRep2	b2985be4f691	Dikkatli ol şimdi
+1195	&Text.Guard.Heat	fe79b4dc7327	Sakın kaçmaya kalkma!
+1196	&Text.Guard.CharacterKnockedOut	82eddc89541f	Muhtemelen hak etmişti
+1197	&Text.Inmate.Disguise	2bd630eb5cb0	Ben değildim!
+1198	&Text.Guards.GoReport	738f717feca5	Müdür bunu duyana kadar bekle!
+1199	&Text.Lockdown	221f57c64641	Gardiyanlar saymayı bile bilmiyor!
+1200	&Text.Inmates.Report	96f607138912	Gardiyanlar!
+1201	&Text.Inmates.AttackedRunsAway	96f607138912	Gardiyanlar!
+1202	&Text.Inmates.Report	51b9a8c5b4dd	Gardiyanlar! Burada dolaplar dönüyor!
+1203	&Text.Inmates.Report	7be22446c0fc	Gardiyanlar! Biri kaçmaya çalışıyor!
+1204	&Text.Inmates.Report	ec4519f20ce8	Gardiyanlar! Çabuk gelin!
+1205	&Text.Inmates.Report	3ba704502d0d	Gardiyanlar! Bakın ne buldum!
+1206	&Text.Inmate.Snitch.Character.Dislike	3ba704502d0d	Gardiyanlar! Bakın ne buldum!
+1207	&Text.Inmates.Report	c6abda6a0356	Gardiyanlar! Şuna bakın!
+1208	&Text.Inmate.Snitch.Character.Dislike	c6abda6a0356	Gardiyanlar! Şuna bir bakın!
+1209	&Text.Inmates.Report	65315946bcd1	Gardiyanlar, KIRMIZI ALARM!
+1210	&Text.Lockdown	993ce3f78435	Gardiyanlar, saymayı öğrenin!
+1211	&Text.Inmates.AttackedRunsAway	51b1e932db8f	Neden kulak?
+1212	&Text.Inmate.Snitch.Character.Like	fa74ef43f72b	Bu neden benim aklıma gelmedi?
+1213	&Text.NPC.Janitor	88d1cadbf0f1	Köpekleri neden buraya sokuyorlar!?
+1214	&Text.Inmates.Banter	1347add24b43	Neden bu kadar ciddisin?
+1215	&Text.NPC.Chef	c85bbe0f1c79	Neden bu kadar tuzlusun?
+1216	&Text.Lockdown	722464bd25ad	Neden biz cezalandırılalım?
+1217	&Text.NPC.Maintenance.Idle	1183996f9272	Beni neden davet etmediler?
+1218	&Text.NPC.Warden	724f0bd3cab0	Kim neden kaçmak istesin ki?
+1219	&Text.Inmates.GuardBanter	04952277dc0c	Müdür ne derse o olur
+1220	&Text.Inmates.Gym	59f4813d86bb	Ama şu pazulara bak...
+1221	&Text.Inmates.PlayerRep3	a08c47f3f0cb	N'aber
+1222	&Text.Inmates.DetachedFromEquipment	ce6fe9923e15	Sen kendini ne sanıyorsun?
+1223	&Text.Inmates.Attacked	ce6fe9923e15	Kim olduğunu sanıyorsun?
+1224	&Text.Inmates.PlayerRep2	8f2e9fa1516f	Ben ne yaptım?
+1225	&Text.Guard.DamagedTile	454e69937c75	Ne düşünüyorlardı acaba?
+1226	&Text.Guard.SuspiciousOfCharacter	2ab4292acdf5	Ne çeviriyorsun $name?
+1227	&Text.Guard.Suspicious	2ab4292acdf5	Ne dolap çeviriyorsun $name?
+1228	&Text.Guards.GetDownFromThere	aaa0ce61334f	Ne halt ediyorsun $name? Aşağı!
+1229	&Text.Inmates.PlayerRep2	9cbeb17283aa	Ne oldu?
+1230	&Text.Guards.EscapeAttemptDEMO	c9480b92196f	Burada NE OLUYOR böyle?! Ne rezalet...
+1231	&Text.Guard.ContrabandInContainer	9871b37a1039	Bu da neyin nesi…
+1232	&Text.Inmates.Gift.RankLowValue	4bea913f40dd	Bu ne biçim hurda?
+1233	&Text.Guard.MissingTile	8ce8c28c07fb	Bu ne lan?
+1234	&Text.GuardAlert.Flood	9b3df18820a9	Bu da ne böyle!
+1235	&Text.Inmates.FoodHall	1e4a015d0297	Bu çamur da ne?
+1236	&Text.Guard.MissingTile	eb737c989880	Burada ne olmuş böyle?!
+1237	&Text.Inmates.MaxPrisonAlertness	91c063b961c8	Neler oluyor?
+1238	&Text.Lockdown	4d0348568caa	Şimdi ne var?!
+1239	&Text.Inmates.Showers	f999d319d1d7	Sonra ne yapıyorsun?
+1240	&Text.Guards.Gym	04e25b294435	Neden uğraşıyorsun bilmem
+1241	&Text.NPC.Maintenance	69d89118e20c	Ne dersin?
+1242	&Text.Inmates.PlayerRep0	9fe5979a43de	Ne bakıyorsun ha?
+1243	&Text.Inmates.FoodHall	6c64ed95a55f	Bunun besin değerleri ne?
+1244	&Text.Inmates.Gift.RankLowValue	5ace992bcfe3	Bununla ne yapmam gerekiyor?
+1245	&Text.Inmates.Gym	d65f65457ee5	Bu aralar kaç kaldırıyorsun?
+1246	&Text.Inmates.AttackedRunsAway	10dec04e7fbd	Ne yaptım ki?
+1247	&Text.Player.ActionInmate	7f56b908e855	Ne halt ediyorsun lan?
+1248	&Text.Guard.MissingTile	053215d053da	Plan neydi?
+1249	&Text.NPC.Receptionist	1c68d9775bad	Ne istiyorsun?!
+1250	&Text.ChatToGuard	d60f060c61be	Ne istiyorsun be?
+1251	&Text.Guard.CharacterStoodOnDesk	e4839295a8cb	Bu da ne?… YERE!
+1252	&Text.Guard.DugHole	355b81276a9e	Bu da ne?!
+1253	&Text.Guards.Showers	366f3cbd846d	O da NE öyle!?
+1254	&Text.Player.ActionInmate	d53a6caa10dd	Ne halt ediyorsun sen!?
+1255	&Text.Inmates.Showers	865c978c4420	Ne yani, sevgili miyiz?
+1256	&Text.GuardDog.Doggie	3ebaec6ba84c	Hav
+1257	&Text.Guard.NaughtyLocation	4408dfd20530	Çekil $name!
+1258	&Text.Guard.CharacterSearchingDesk	e9368cfae6ae	O masadan uzaklaş!
+1259	&Text.NPC.MedicCarrying	d47bca1d0147	Yoldan çekil
+1260	&Text.NPC.Counselor	8a9fb3c8845b	Ağlamak serbest
+1261	&Text.Player.ThanksForThat	1f4cba6ea3e8	Minnettarım!
+1262	&Text.Inmates.Attacked	ef909de3ca55	Benim kim olduğumu biliyor musun?
+1263	&Text.ChatToGuard	07fc2f54c97e	Yürümeye devam
+1264	&Text.NPC.Chef	15f6c5a03442	Hangi ucu hangisi?
+1265	&Text.NPC.Receptionist	e5d14370efe1	Kimi görmeye geldin?
+1266	&Text.Guards.Gym	0b7be60e17db	Kimi etkilemeye çalışıyorsun?
+1267	&Text.Guards.Showers	1900ccd56545	Az konuş, çok ovala!
+1268	&Text.NPC.Gardener	650563226e83	En azından hava güzel
+1269	&Text.NPC.Chef	b3edde7aa4dd	Şapka uyuyorsa...
+1270	&Text.Inmates.GuardBanter	fab0a4769c91	Hizadan çıkarsanız sizi çabucak hizaya sokarız
+1271	&Text.NPC.Maintenance.Idle	4e473339c25b	Bir dosta ihtiyacın olursa...
+1272	&Text.Inmates.JobChat	79321a5cf9f3	Bir işin olmasını istiyorsan...
+1273	&Text.NPC.Janitor	74ead8c7cba4	Keşke eldiven takmama izin verseler
+1274	&Text.Guards.Showers	668721a74e83	Size bakmak bile BENİ kirli hissettiriyor!
+1275	&Text.Guards.RollCallMain	ebc1439ed140	İçinizden biri hizadan çıkarsa copu yer
+1276	&Text.Inmates.Banter	ff2c784f6505	Böyle devam ederlerse yere sereceğim onları
+1277	&Text.Guards.RollCallMain	00b8ff8f73e5	Biz zıpla deyince siz 'ne kadar yükseğe?' dersiniz
+1278	&Text.Guards.RollCallMain	69eb78b56909	Müdüre ölüm tehdidi gönderen kişi cezalandırılacak
+1279	&Text.Inmates.FoodHall	9c5b640526ef	Bunu kim attı?
+1280	&Text.GuardAlert.Item	15d660aad75d	Bunu buraya kim bıraktı?
+1281	&Text.Guard.ContrabandOnFloor	e92023114389	Onu oraya kim bıraktı?
+1282	&Text.Inmates.FoodHall	64d87e599816	Bu çöpü kim pişirdi?
+1283	&Text.Guards.FoodHall	9e7ffdddc7ec	Sana böyle yemeyi kim öğretti?!
+1284	&Text.NPC.Maintenance.Idle	edc5de1faa5e	Bana 'kimsesiz garip' diyen kim?
+1285	&Text.Lockdown	bcf03f996865	Bundan KİM sorumlu?
+1286	&Text.GuardAlert.Item	a5c015d937b5	Bundan kim sorumlu?!
+1287	&Text.Inmates.Showers	0bafe3da6e95	Peki hangimiz onu yerden alacak?
+1288	&Text.Guards.MaxPrisonAlertness	e11772e1a086	Bize kim kafa tutmaya cüret eder?!
+1289	&Text.Inmates.DetachedFromEquipment	5b31fa3e140a	Kim bu…
+1290	&Text.NPC.MedicDismissFromSolitary	31233474794f	Fazla yalnız kalma
+1291	&Text.Guards.Gym	4cc5127b0de0	Ya kas yap ya da defol
+1292	&Text.NPC.Janitor	80b013e59719	Leş gibi
+1293	&Text.Guards.RollCallMain	36ed31b89243	Bize kafa tutarsanız size acımasızca davranılır!
+1294	&Text.Guard.SentToContrabandDesk	0f0874241864	Tahmin ettiğim gibi!
+1295	&Text.NPC.Maintenance.Idle	f77e7303208c	Boyanın kurumasını izlemek gibi!
+1296	&Text.NPC.Warden	05031c233e53	Herkes nasıl hissediyor?
+1297	&Text.ChatToGuard	e633f80b6f8e	Bana az önce ne dedin?
+1298	&Text.Inmates.Banter	2ad7a668a18e	Adımı söyle
+1299	&Text.Inmates.FoodHall	ce05d785da8e	Yemek nasıl gidiyor?
+1300	&Text.Lockdown	04eaad82d6d4	Bu daha ne kadar sürecek?!
+1301	&Text.NPC.Gardener	64151984c25c	Ne zamandır buradayım?
+1302	&Text.NPC.Warden	a88517110475	Nasıl gidiyor, suçlu?
+1303	&Text.Inmates.PlayerRep3	94c1c11aad61	N'aber, nasıl gidiyor?
+1304	&Text.Visitor.Greet	b86971f0953f	Nasıl gidiyor?
+1305	&Text.Inmates.Gym	deef8db5e05c	Formum nasıl?
+1306	&Text.Guard.DamagedTile	37d47b642385	Buraya nasıl davrandıklarına bak…
+1307	&Text.NPC.Maintenance	4ad232ee6e50	Nasıl görünüyor?
+1308	&Text.Inmates.MaxPrisonAlertness	ef5d42722918	Ne heyecan verici!
+1309	&Text.Inmates.DetachedFromEquipment	0c3a5f981c36	Ne kaba!
+1310	&Text.Inmates.FoodHall	d01665253ae8	Bunun karbonhidratı nasıl?
+1311	&Text.Inmates.Gym	ff55211bbcc7	Bunu nasıl açıyorsun?
+1312	&Text.Inmates.Banter	b9adab060b7c	Nasıl yani komik?
+1313	&Text.NPC.Janitor	217a2ceb2a70	Yine SENİN pisliğine dizime kadar battım!
+1314	&Text.Inmates.Banter	992c077c2524	Bir iki dudak patlatacağım
+1315	&Text.Inmates.PlayerRep1	78e36db6fd9d	Yerde mi bitirmek istiyorsun?
+1316	&Text.NPC.FavourAttention	8bc931bafadf	Biraz para kazanmak ister misin?
+1317	&Text.Guards.InmatesBeingNaughtyDEMO	f05f70b3df1c	Karanlık yüzümü görmek ister misin ahbap?
+1318	&Text.Inmates.JobChat	fa4f11767a2e	Beni izleyecek misin öyle?
+1319	&Text.Inmates.PlayerRep1	523cfda00f66	Dayak yemek ister misin?
+1320	&Text.NPC.Maintenance.Idle	e50b0b24edca	Sonra takılalım mı?
+1321	&Text.ChatToGuard	c31ccf19304d	Biraz tecrit mi istiyorsun?
+1322	&Text.Guards.Showers	8bb079a6583b	Size fazla iyi davranıyoruz... Midemi bulandırıyor
+1323	&Text.Guards.MaxPrisonAlertness	f201a2f03817	Başımız dertte…
+1324	&Text.NPC.Warden	9f17b2325f24	Daha fazla ödeneğe ihtiyacımız var
+1325	&Text.Guards.InmatesBeingNaughtyDEMO	b79ef90edc05	Sana karşı sabrımız tükendi!
+1326	&Text.Guards.RollCallMain	c4c2aba2057c	Açıkçası hepinizden bıktık
+1327	&Text.NPC.MedicCarrying	1cd6c9b758d6	Burada bir sorun olabilir
+1328	&Text.Guards.RollCallMain	7fb9105adcb0	Dayak atmak bizim için sorun değil
+1329	&Text.NPC.Receptionist	c210a8837692	Enerji içeceği satmıyoruz!
+1330	&Text.NPC.JobstaffBanter	042d35b4b106	Tam aradığımız kişisin!
+1331	&Text.NPC.Medic	447d3fbd466e	Elimizden geleni yaptık, değil mi?
+1332	&Text.ChatToGuard	68c222be974b	Bunu kolay yoldan da yapabiliriz, zor yoldan da
+1333	&Text.NPC.MedicCarrying	4b1c1a91b8ef	Ameliyat etmemiz gerekebilir
+1334	&Text.GuardAlert.Disguise	4e25c09c9398	Birbirimize kenetlenmeliyiz
+1335	&Text.NPC.Medic	334eb563a60c	Kesip almak zorunda kaldık
+1336	&Text.Guards.RollCallMain	bb5635570dec	Ayrıcalıklarını elinden alıyoruz
+1337	&Text.Inmates.AttackedRunsAway	3adcc843bfb9	Yine görüşeceğiz
+1338	&Text.Visitor.Leave	84542ef1433a	Bir dahaki sefere görüşürüz
+1339	&Text.Inmates.Banter	04fe1c76c4b4	Ben bitti deyince biter
+1340	&Text.Inmates.GuardBanter	57c4ded32b6e	Sizi hizada tutmak için buradayız!
+1341	&Text.Inmates.MaxPrisonAlertness	52eb370fcbb2	Artık aynanın öbür tarafındayız!
+1342	&Text.Inmates.GuardBanter	4cf4afd5d505	Burada 'iyi geçinmek' için bulunmuyoruz
+1343	&Text.GuardAlert.Disguise	2048c1436f31	Bunlara bir ders vermeliyiz
+1344	&Text.Guard.InterjectFight	60c28f309070	Bir de biz deneyelim!
+1345	&Text.Guards.Showers	1a8e213136e4	Sizin suyunuzun parasını bile biz ödüyoruz. Midemi bulandırıyor!
+1346	&Text.Guards.FoodHall	6957be3192a2	Ölmezsin...
+1347	&Text.GuardAlert.Disguise	ae5d8d4dd7a1	Hiç kolaylaşmıyor
+1348	&Text.NPC.MedicCarrying	7ee46195c81f	Kimsenin arayıp sormayacağı biri
+1349	&Text.Guards.FoodHall	f1c2f89726c2	Bezelye atmayı kesin!
+1350	&Text.Guards.Gym	f1e9daaf24dc	Alnını sil
+1351	&Text.Inmates.FoodHall	771169e0ab8b	Çöp kutusu nerede?
+1352	&Text.Inmates.Showers	ac4f4c99807e	Sabun nerede?
+1353	&Text.Guard.InterjectFight	8ed7e13728b4	Benim davetiyem nerede kaldı?
+1354	&Text.Guard.ContrabandOnFloor	8e9cfefe6503	O nereden çıktı?!
+1355	&Text.NPC.Janitor	64910763cea0	Bu koku nereden geliyor?
+1356	&Text.Chase.Missing	900681816fc6	Nereye gittiler?
+1357	&Text.Inmates.Banter	4c977573ac33	Nereye inmek istersin?
+1358	&Text.Inmates.Attacked	4c977573ac33	Nereye inmek istersiniz?
+1359	&Text.Inmates.Gift.RankHighValue	6ba0a6ea6f06	Vay, sağ ol!
+1360	&Text.GuardDog.Doggie	5af067b931b7	Hav
+1361	&Text.Love.Doggie	5af067b931b7	Hav
+1362	&Text.Chase.Missing.Doggie	5af067b931b7	Hav hav
+1363	&Text.Contraband.Doggie	e326be6e99ed	HAV HAV
+1364	&Text.NPC.Warden	5bf3746fef9f	Burayı açık tutmak için ciğerlerimi satarım!
+1365	&Text.Inmates.Banter	89ac50511732	Britanya'da hiç Hollanda karaağacı kalmadığını biliyor muydun?
+1366	&Text.Inmates.JobChat	8fcaab82b282	Faturaları ödüyor...
+1367	&Text.Guards.MaxPrisonAlertness	e7b26e8c47b6	Göster kendini
+1368	&Text.Guards.Gym	48dae95b3643	Utanmak yok!
+1369	&Text.Guards.Gym	d337a04272bb	GÖSTER BAKALIM!
+1370	&Text.Inmates.Gym	b7912342405f	Gazı kökleme vakti!
+1371	&Text.NPC.Warden	56c10741d640	Sırt masajı vakti
+1372	&Text.Guard.Heat	3015ccdc2dc0	Süren doldu $name!
+1373	&Text.NPC.MedicDismissFromSolitary	2fe0315023c5	Bunu bir düşünme vakti…
+1374	&Text.Guard.CharacterAttacking	b2d3dc1b819c	Seni yere serme vakti geldi
+1375	&Text.NPC.MedicDismissFromInfirmary	48d6afd684d4	Hesabı kapatma vakti
+1376	&Text.Inmates.Banter	0f8e4f0d2b04	Parmağımı çek
+1377	&Text.Guard.Naked	ea42fb5fbdc6	Üstüne bir şeyler giy $name!
+1378	&Text.Guard.CharacterKnockedOut	385f7b4880db	Hedef yerde!
+1379	&Text.Inmates.CombatEnded	8df54826cbbf	Hedef etkisiz
+1380	&Text.Guards.CombatEnded	8df54826cbbf	Hedef indirildi
+1381	&Text.Guard.Heat	90c9b935c23c	Hedef görüldü!
+1382	&Text.Guard.SpottedWantedCharacter	90c9b935c23c	Hedef görüş alanında!
+1383	&Text.Guards.MaxPrisonAlertnessSpotted	e360d6178e6e	HEDEF GÖRÜLDÜ
+1384	&Text.Player.ActionInmate	e25122c08543	Haddini fena aştın
+1385	&Text.Inmates.PlayerRep1	1d5895dead50	Kaybol
+1386	&Text.NPC.Gardener	7d3e7cceff22	Seni kuru erik!
+1387	&Text.GuardAlert.Disguise	a3895380c60a	Benim keyfime göre fazla sessiz
+1388	&Text.NPC.Medic	dd4831684bf7	Neyse ki düz çizgi verdi
+1389	&Text.Inmates.DetachedFromEquipment	82f11ea9d68b	Ne be?
+1390	&Text.NPC.Gardener	ccea26ecf2f2	Bana omuz silkme!
+1391	&Text.NPC.MedicCarrying	fbf5655294c4	Geçiyorum!
+1392	&Text.Inmates.Showers	413b695878dc	Geri çekil yoksa bir tane çakarım
+1393	&Text.NPC.Maintenance	1f3a49e71cbd	İşi yüzüne gözüne bulaştırdı
+1394	&Text.Guards.RollCallMain	808ee201e997	Kendinize gelin millet!
+1395	&Text.Inmates.Showers	5bf385f3c478	Biraz kay!
+1396	&Text.Inmates.Showers	5b96dbca5f42	Biraz kay tatlım
+1397	&Text.Inmates.FoodHall	d40e38b1b07c	İki çatal…
+1398	Text.JobQuota.B	f2c52cb89851	Bir ihtar daha; $ATTEMPTS_LEFT kota daha kaçırırsam işsiz kalırım!
+1399	&Text.Guards.InmatesBeingNaughtyDEMO	db3a80fb82c7	Sana eski usul bir dayak attırma bana!
+1400	&Text.Inmates.PlayerRep1	aebf1d83fa0d	Bana bir tane patlattırma
+1401	Text.Engineer.EquipItem	66837858e0f6	Havya ve Koruyucu Gözlük lazım
+1403	&Text.NPC.JobstaffGreeting	8e5d343e869d	N'aber?
+1404	&Text.NPC.JobstaffGreeting	f0c0f6b4027b	Bazı ilginç gelişmeler var
+1405	&Text.NPC.JobstaffGreeting	cf3cb25a0e68	Bil bakalım ne oldu…
+1406	&Text.NPC.JobstaffGreeting	b86971f0953f	Nasıl gidiyor?
+1407	&Text.NPC.JobstaffGreeting	daf542b7a335	Oo merhaba, yabancı!
+1410	&Text.NPC.JobstaffBanter	5d6299b0e7c9	Eh, bu biraz garip oldu
+1411	&Text.NPC.JobstaffBanter	c051303109b4	Yine mi bu?
+1412	&Text.NPC.JobstaffBanter	918eabe20e76	Şunun haline bak…
+1413	&Text.NPC.JobstaffBanter	05e6446f920c	İnce buz üstündesin!
+1414	&Text.NPC.JobstaffBanter	83f0e5ffb95d	Şu işi bitirelim...
+1415	&Text.NPC.JobstaffBanter	06478cbcfbe9	Bu işten nefret ediyorum
+1416	&Text.NPC.JobstaffBanter	d0a87d38a194	Bunu görmezden gelemez miyiz?
+1417	&Text.NPC.JobstaffBanter	2686503ce23b	Ah, ben bazı şeyler biliyorum...
+1418	&Text.NPC.JobstaffBanter	ce6fe9923e15	Sen kendini ne sanıyorsun?
+1419	&Text.NPC.JobstaffBanter	2fe0315023c5	Bunu bir düşünme vakti…
+1420	&Text.NPC.JobstaffBanter	9d012d29c128	Sakin ol
+1421	&Text.NPC.JobstaffBanter	1ed27ee06eb6	Acınacak haldesin
+1422	&Text.NPC.JobstaffBanter	136aa3dba9c9	Bana dik dik bakma
+1423	&Text.NPC.JobstaffBanter	45b7ad18d2ed	Kapa çeneni
+1424	&Text.NPC.JobstaffBanter	77a0d7f2a0b3	Bir derdin mi var?
+1425	&Text.NPC.JobstaffBanter	5f5084e500b1	Hmmmmm…
+1426	&Text.NPC.JobstaffBanter	e81a5c280b38	Seninle konuşurken görülmek istemiyorum
+1427	&Text.NPC.JobstaffBanter	3c06d712a25a	Gerizekalı tespit edildi
+1428	&Text.NPC.JobstaffBanter	1dae7cc212bf	Beni sıkıyorsun
+1429	&Text.NPC.JobstaffBanter	07123e1f4823	lol
+1430	&Text.NPC.JobstaffBanter	ec9a7861dafe	O kadar da ilginç değilsin
+1431	&Text.NPC.JobstaffBanter	7818d358fce5	Etkilenmem mi gerekiyor?
+1432	&Text.NPC.JobstaffBanter	820b43fa8023	Vay vay vay…
+1433	&Text.NPC.JobstaffBanter	377b3595bb0c	Kaldıramıyor musun?
+1441	&Text.NPC.JobstaffLeaving	96430102d0df	Gitmem lazım
+1442	&Text.NPC.JobstaffLeaving	7ee794124f9d	Neyse, ben kaçar
+1443	&Text.NPC.JobstaffLeaving	96210dfed45f	Yapacak işlerim var!
+1449	&Text.NPC.Generic	ad7d721b7964	Ben olmasam hiçbir iş görülmezdi!
+1450	&Text.NPC.Generic	8bbd354699cd	Ben mahkûm muyum?
+1451	&Text.NPC.Generic	cebfc2ec53d5	Seninle muhabbet etmeye gelmedim
+1452	&Text.NPC.Generic	bd1c8f66dca2	Buradaki koşullar düpedüz iğrenç!
+1453	&Text.NPC.Generic	380cc43931c3	Burası tam bir harabe!
+1454	&Text.NPC.Generic	2063fca74534	Cidden mi?!
+1455	&Text.NPC.Generic	8e5d343e869d	N'aber?
+1456	&Text.NPC.Generic	55c3e5daec20	Ha?
+1457	&Text.NPC.Generic	e21cf7965861	Esneme…
+1458	&Text.NPC.Generic	3583692e42e9	Her neyse...
+1459	&Text.NPC.Generic	f19aa0594a17	*Esner*
+1460	&Text.NPC.Generic	ae5d8d4dd7a1	Hiç kolaylaşmıyor
+1461	&Text.NPC.Generic	a08c47f3f0cb	N'aber
+1463	Text.Player.NoStaminaInteract	3dbee9ad1277	Enerjim tükendi!
+1464	Text.Player.TryGiftContrabandToGuard	26dfea5d28c6	Bu benim için aptalca olurdu...
+1465	Text.Player.EmptyContainer	5f365f808ef6	Kutu boş!

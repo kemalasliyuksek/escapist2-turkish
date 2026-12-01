@@ -1,0 +1,77 @@
+row	id	en_sha	tr
+4	&Text.NPC.Warden	0ef8a668c12e	Mahkûmlar ne kadar şanslı olduklarının farkında değil…
+5	&Text.NPC.Warden	65cb07ca00a0	Dışarısı soğuk görünüyor!
+6	&Text.NPC.Warden	f956568f7fb0	Yılın ne güzel bir zamanı.
+7	&Text.NPC.Warden	c25bcd74984c	Uslu çocuklar listesindeyimdir herhalde.
+8	&Text.NPC.Warden	749791abe064	Biraz tiyatronun çözemeyeceği sorun yoktur!
+9	&Text.NPC.Warden	b81dcf354b25	O yapımcı her kuruşuna değer!
+10	&Text.NPC.Warden	9ceafda440d5	Metni yazarken bir yandan da eleştirisini yapıyorum!
+11	&Text.NPC.Warden	0b8c322f692c	Bir kitap da yazdım, haberin olsun.
+12	&Text.NPC.Warden	311fd6bf96c4	Keşke rol yapabilen birini tutuklasak.
+13	&Text.NPC.Warden	845953c02bc0	Yeteneklerim burada harcanıyor, gerçekten…
+16	&Text.Guards.RollCallStart	b49c50f98463	Sormadan söyleyeyim… Hayır, onlar senin için değil.
+17	&Text.Guards.RollCallStart	cc5fb7e15d4e	Pekâlâ.
+18	&Text.Guards.RollCallStart	d4c09e5bf7de	Önünüze bakın, konuşmak yok!
+19	&Text.Guards.RollCallStart	37e684ec9155	Herkes kulağını açsın!
+20	&Text.Guards.RollCallStart	b8f6cb662d8e	Yılın hangi zamanı olduğu fark etmez.
+23	&Text.Guards.RollCallMain	e32bfeff01e8	Ağaçlardaki çikolatalar yalnızca personel için.
+24	&Text.Guards.RollCallMain	a0ab1b40fd3e	Yılın en güzel zamanı. Güya.
+25	&Text.Guards.RollCallMain	330945e4447d	Bana kalırsa ben zaten izindeyim.
+26	&Text.Guards.RollCallMain	fcd5d8da5b4d	Umarım Noel oyununu dört gözle bekliyorsunuzdur.
+27	&Text.Guards.RollCallMain	de8292428492	Dışarısı buz gibi.
+28	&Text.Guards.RollCallMain	4b1e90f8eef3	Süsleri çalmayı bırakın, lütfen…
+29	&Text.Guards.RollCallMain	6a2c8ec7f90b	Sıkı giyinin.
+32	&Text.NPC.Generic	58d9efa95639	O oyun sahnelenirken hastalık izni alabilirim…
+33	&Text.NPC.Generic	ad7d721b7964	Ben olmasam hiçbir iş görülmezdi!
+34	&Text.NPC.Generic	8bbd354699cd	Ben mahkûm muyum?
+35	&Text.NPC.Generic	05854792ed3f	Seninle muhabbet etmeye gelmedim.
+36	&Text.NPC.Generic	2063fca74534	Cidden mi?!
+37	&Text.NPC.Generic	8e5d343e869d	N'aber?
+38	&Text.NPC.Generic	55c3e5daec20	Ha?
+39	&Text.NPC.Generic	e21cf7965861	Esneme…
+40	&Text.NPC.Generic	3583692e42e9	Her neyse...
+41	&Text.NPC.Generic	f19aa0594a17	*Esner*
+42	&Text.NPC.Generic	2f10ff4c003d	Hiç kolaylaşmıyor.
+43	&Text.NPC.Generic	a08c47f3f0cb	N'aber
+44	&Text.NPC.Generic	2623a1d63985	Provalar insanı utandırıyor.
+45	&Text.NPC.Generic	8bdee5402d37	O mahkûmların rol yapmaya çalışmasını izlemek için sabırsızlanıyorum!
+46	&Text.NPC.Generic	144a63624e6b	O yapımcı yoğurdumu çalıp duruyor.
+49	&Text.Director.Banter	587fb7a0b7c6	Ve alkış! Seyirci çıldırıyor!
+50	&Text.Director.Banter	ed16a71696cc	#1 ve 2, 3 ve 4…
+51	&Text.Director.Banter	b46f4e738f54	Bana %110 vermelisiniz!
+52	&Text.Director.Banter	a4a7820963ab	Ve... Zıpla ve gülümse!
+53	&Text.Director.Banter	6edd45cd0464	Atımızı kim oynayacak?!
+54	&Text.Director.Banter	da581ca9dcd3	"Ey beri gel, yalvarırım sana…."
+55	&Text.Director.Banter	41c3457128fc	Ah, ne kadar iyiyim!
+56	&Text.Director.Banter	a452e81a3e99	Devrilen bir ağacın zarafeti ve duruşuyla oynuyorsun!
+57	&Text.Director.Banter	cfa0f3c69320	Bu, kariyerimde ufak bir pürüz sadece.
+58	&Text.Director.Banter	4ebfd9dc1859	Yapmaya değerse pullarla yapmaya değer!
+59	&Text.Director.Banter	7f839bbda163	Sırada kostümlü provalar var millet!
+60	&Text.Director.Banter	fe2c506cf671	Doğuştan yetenekliyim!
+61	&Text.Director.Banter	d1431b7ddaa4	Metni gören var mı?
+62	&Text.Director.Banter	fe0970bf6179	Bir tiyatro atı yapmak o kadar da zor olamaz, değil mi?
+63	&Text.Director.Banter	75f62bd11d07	Buna yetenek denir, belki duymuşsundur?
+66	&Text.Guard.Banter	a027f8382da0	Tek yaptıkları 'metinleri' üzerinde çalışıyormuş gibi kasılmak.
+67	&Text.Guard.Banter	3de2b51368b6	Bana rol yapabilir miyim diye soran oldu mu?
+68	&Text.Guard.Banter	80c82b6301d7	Harika bir Cin olurdum… sorsalardı.
+69	&Text.Guard.Banter	26351f8731e7	Havai fişeklere para bulunsun diye primimiz iptal edildi.
+70	&Text.Guard.Banter	cc37f4b7c208	Bunu yapmak için hava çok soğuk.
+71	&Text.Guard.Banter	019a88cf1b67	Sadece eve gitmek istiyorum.
+72	&Text.Guard.Banter	54a9d1de21e1	Bu ne kadar çabuk biterse o kadar iyi.
+73	&Text.Guard.Banter	6b5adc90ce24	Buralarda hiçbir şey olmuyor.
+74	&Text.Guard.Banter	174bfef248fe	Sıcak bir yere tayin olmak istiyorum.
+75	&Text.Guard.Banter	76d829f91a9f	*iç çeker*
+76	&Text.Guard.Banter	127eb1e40cfd	Hediye almaya başlasam iyi olacak.
+77	&Text.Guard.Banter	59e86ff9eff0	Müdür kaloriferi yine mi kıstı?
+78	&Text.Guard.Banter	00ad027fc14c	Fazladan hediye paketi kâğıdın var mı?
+79	&Text.Guard.Banter	459d09bda3f4	Yurt dışına gitmeliydim.
+80	&Text.Guard.Banter	5848076f7bce	Neşelen biraz!
+83	&Text.Guards.Gym	4731c03e8fbd	Evet, soğuk… biliyoruz.
+84	&Text.Guards.Gym	26c8bd08e3df	Biz de burada olmak istemiyoruz…
+85	&Text.Guards.Gym	66a5c2ff61b6	Bu sadece spor salonu bir… "Tiyatro"ya dönüştürüldüğü süre için.
+86	&Text.Guards.Gym	15c538ecdc8b	Birkaç hafta daha, sonra bu eşyaları yeniden içeri taşıyabiliriz.
+87	&Text.Guards.Gym	f1e9daaf24dc	Alnını sil
+88	&Text.Guards.Gym	48dae95b3643	Utanmak yok!
+89	&Text.Guards.Gym	d337a04272bb	GÖSTER BAKALIM!
+90	&Text.Guards.Gym	818c129a1fa7	Uyanık kal! Soğuğun seni almasına izin verme.
+91	&Text.Guards.Gym	de7bb9d2d851	İstediğin kadar şikâyet edebilirsin.

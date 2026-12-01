@@ -1,0 +1,17 @@
+row	id	en_sha	tr
+5	Text.Escape.Helicopter.Stage1.Wrong	1bb2805e580c	Pilotu buradan atmak için bir Sahte Silah üretmemiz gerekecek!
+13	Text.Escape.Helicopter.TooFewPlayers	f8482235a4b2	Bu şeyi tek başıma uçuramam!
+14	Text.Escape.Helicopter.ProximityDialogue	50cf3c0b5711	Kimseyi geride bırakamam!
+18	Text.Escape.Helicopter.Stage1.Wrong	1a37c3880c24	Bunun kontrolünü ele geçirmek için bir Sahte Silah üretmemiz gerekecek!
+26	Text.Escape.TakeControl.TooFewPlayers	fd083e75562d	Bunu tek başıma süremem!
+27	Text.Escape.TakeControl.ProximityDialogue	c1cea3090695	Köprüüstünü ele geçirmek için hepimizin burada olması lazım!
+29	Text.Escape.TakeControl.DealWithGuards	508fe36585d9	Gardiyanları halletmemiz lazım!
+32	Text.Escape.Scuba.Stage1.Wrong	1bb1064b1530	Bir Derme Çatma Solunum Cihazı üretmem lazım…
+39	Text.Escape.Scuba.TooManyPlayers	d6699c2850ff	Bunu ancak tek başıma yapabilirim..
+42	Text.Escape.Scuba.Interact	071e55e5b397	Dal
+44	Text.Escape.JetSki.Stage1.Succeed	9a5b217e964c	Şimdi biraz Cıvata lazım…
+45	Text.Escape.JetSki.Stage1.Wrong	92047660b79a	Biraz Hortum lazım…
+46	Text.Escape.JetSki.Stage2.Succeed	84a323584256	Süper! Artık bu tekneden inebilirim!
+47	Text.Escape.JetSki.Stage2.Wrong	a62b070610b7	Biraz cıvata bulmam lazım…
+52	Text.Escape.JetSki.TooManyPlayers	aa4ff2bca4ae	Buna sığmak için fazla kalabalığız…
+55	Text.Escape.JetSki.Interact	79a9ad18dd1d	Jet Ski'yi Tamir Et
